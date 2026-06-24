@@ -1,0 +1,39 @@
+# MALDCA — Python dependencies
+# Install: pip install -r requirements.txt
+#
+# External services required:
+#   - Ollama  (local LLM server)  →  https://ollama.ai
+#     After install: ollama pull llama3.1:8b
+#     Start server:  ollama serve
+
+# ── LangGraph / LangChain ─────────────────────────────────────────────────
+langgraph>=0.2.28
+langchain>=0.2.0
+langchain-core>=0.2.0
+
+# ── LLM (Ollama HTTP client — no LangChain wrapper needed) ───────────────
+requests>=2.31.0        # used directly for Ollama HTTP API
+
+# ── Embeddings + Translation (HuggingFace) ───────────────────────────────
+transformers>=4.38.0
+sentence-transformers>=2.7.0
+torch>=2.0.0
+sentencepiece>=0.1.99   # required by Helsinki-NLP opus-mt tokenizers
+sacremoses>=0.0.53       # required by some opus-mt models
+
+# ── Document retrieval ────────────────────────────────────────────────────
+pdfplumber>=0.10.0
+beautifulsoup4>=4.12.0
+lxml>=4.9.0              # faster BS4 parser
+
+# ── Language detection ────────────────────────────────────────────────────
+langdetect>=1.0.9
+
+# ── Data / Math ───────────────────────────────────────────────────────────
+numpy>=1.24.0
+pandas>=2.0.0
+scipy>=1.11.0
+scikit-learn>=1.3.0      # TF-IDF for Wang baseline
+
+# ── Utilities ─────────────────────────────────────────────────────────────
+python-dotenv>=1.0.0

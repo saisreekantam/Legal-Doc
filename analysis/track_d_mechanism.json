@@ -1,0 +1,904 @@
+{
+  "bins": {
+    "administrative\u2013administrative": {
+      "n": 231,
+      "mean": 0.7526549783549784,
+      "median": 0.7545,
+      "std": 0.08466645431325083
+    },
+    "cross-mechanism": {
+      "n": 110,
+      "mean": 0.34038,
+      "median": 0.3274,
+      "std": 0.10665534460171272
+    },
+    "judicial\u2013judicial": {
+      "n": 10,
+      "mean": 0.52084,
+      "median": 0.5377000000000001,
+      "std": 0.07321953594802717
+    }
+  },
+  "guard_pairs": [
+    {
+      "c1": "Australia",
+      "c2": "Kuwait",
+      "ma": "administrative",
+      "mb": "judicial",
+      "mdcs": 0.2821,
+      "fpr": true
+    },
+    {
+      "c1": "Canada",
+      "c2": "Kuwait",
+      "ma": "administrative",
+      "mb": "judicial",
+      "mdcs": 0.3489,
+      "fpr": false
+    },
+    {
+      "c1": "Dominica",
+      "c2": "Iceland",
+      "ma": "judicial",
+      "mb": "administrative",
+      "mdcs": 0.3242,
+      "fpr": true
+    },
+    {
+      "c1": "Dominica",
+      "c2": "IsleOfMan",
+      "ma": "judicial",
+      "mb": "administrative",
+      "mdcs": 0.3288,
+      "fpr": false
+    },
+    {
+      "c1": "Dominica",
+      "c2": "Slovenia",
+      "ma": "judicial",
+      "mb": "administrative",
+      "mdcs": 0.2538,
+      "fpr": true
+    },
+    {
+      "c1": "Estonia",
+      "c2": "Kuwait",
+      "ma": "administrative",
+      "mb": "judicial",
+      "mdcs": 0.2763,
+      "fpr": true
+    },
+    {
+      "c1": "HongKong",
+      "c2": "Kuwait",
+      "ma": "administrative",
+      "mb": "judicial",
+      "mdcs": 0.2587,
+      "fpr": true
+    },
+    {
+      "c1": "Iceland",
+      "c2": "Kazakhstan",
+      "ma": "administrative",
+      "mb": "judicial",
+      "mdcs": 0.395,
+      "fpr": false
+    },
+    {
+      "c1": "Iceland",
+      "c2": "Kuwait",
+      "ma": "administrative",
+      "mb": "judicial",
+      "mdcs": 0.3297,
+      "fpr": true
+    },
+    {
+      "c1": "Iceland",
+      "c2": "Poland",
+      "ma": "administrative",
+      "mb": "judicial",
+      "mdcs": 0.4708,
+      "fpr": false
+    },
+    {
+      "c1": "Iceland",
+      "c2": "Vietnam",
+      "ma": "administrative",
+      "mb": "judicial",
+      "mdcs": 0.2275,
+      "fpr": false
+    },
+    {
+      "c1": "India",
+      "c2": "Kuwait",
+      "ma": "administrative",
+      "mb": "judicial",
+      "mdcs": 0.3199,
+      "fpr": true
+    },
+    {
+      "c1": "Ireland",
+      "c2": "Kuwait",
+      "ma": "administrative",
+      "mb": "judicial",
+      "mdcs": 0.3133,
+      "fpr": true
+    },
+    {
+      "c1": "IsleOfMan",
+      "c2": "Kazakhstan",
+      "ma": "administrative",
+      "mb": "judicial",
+      "mdcs": 0.4272,
+      "fpr": false
+    },
+    {
+      "c1": "IsleOfMan",
+      "c2": "Kuwait",
+      "ma": "administrative",
+      "mb": "judicial",
+      "mdcs": 0.3396,
+      "fpr": true
+    },
+    {
+      "c1": "IsleOfMan",
+      "c2": "Poland",
+      "ma": "administrative",
+      "mb": "judicial",
+      "mdcs": 0.4414,
+      "fpr": false
+    },
+    {
+      "c1": "IsleOfMan",
+      "c2": "Vietnam",
+      "ma": "administrative",
+      "mb": "judicial",
+      "mdcs": 0.2193,
+      "fpr": true
+    },
+    {
+      "c1": "Italy",
+      "c2": "Kuwait",
+      "ma": "administrative",
+      "mb": "judicial",
+      "mdcs": 0.3584,
+      "fpr": true
+    },
+    {
+      "c1": "Kazakhstan",
+      "c2": "Slovenia",
+      "ma": "judicial",
+      "mb": "administrative",
+      "mdcs": 0.3769,
+      "fpr": true
+    },
+    {
+      "c1": "Kuwait",
+      "c2": "Malaysia",
+      "ma": "judicial",
+      "mb": "administrative",
+      "mdcs": 0.3033,
+      "fpr": true
+    },
+    {
+      "c1": "Kuwait",
+      "c2": "Netherlands",
+      "ma": "judicial",
+      "mb": "administrative",
+      "mdcs": 0.2716,
+      "fpr": true
+    },
+    {
+      "c1": "Kuwait",
+      "c2": "SaudiArabia",
+      "ma": "judicial",
+      "mb": "administrative",
+      "mdcs": 0.2845,
+      "fpr": true
+    },
+    {
+      "c1": "Kuwait",
+      "c2": "Serbia",
+      "ma": "judicial",
+      "mb": "administrative",
+      "mdcs": 0.3032,
+      "fpr": true
+    },
+    {
+      "c1": "Kuwait",
+      "c2": "Slovenia",
+      "ma": "judicial",
+      "mb": "administrative",
+      "mdcs": 0.2623,
+      "fpr": true
+    },
+    {
+      "c1": "Kuwait",
+      "c2": "SouthAfrica",
+      "ma": "judicial",
+      "mb": "administrative",
+      "mdcs": 0.2841,
+      "fpr": true
+    },
+    {
+      "c1": "Kuwait",
+      "c2": "Switzerland",
+      "ma": "judicial",
+      "mb": "administrative",
+      "mdcs": 0.3404,
+      "fpr": false
+    },
+    {
+      "c1": "Kuwait",
+      "c2": "Taiwan",
+      "ma": "judicial",
+      "mb": "administrative",
+      "mdcs": 0.2962,
+      "fpr": true
+    },
+    {
+      "c1": "Kuwait",
+      "c2": "Turkey",
+      "ma": "judicial",
+      "mb": "administrative",
+      "mdcs": 0.2985,
+      "fpr": true
+    },
+    {
+      "c1": "Kuwait",
+      "c2": "UAE",
+      "ma": "judicial",
+      "mb": "administrative",
+      "mdcs": 0.281,
+      "fpr": true
+    },
+    {
+      "c1": "Kuwait",
+      "c2": "UDRP",
+      "ma": "judicial",
+      "mb": "administrative",
+      "mdcs": 0.2618,
+      "fpr": true
+    },
+    {
+      "c1": "Kuwait",
+      "c2": "UK",
+      "ma": "judicial",
+      "mb": "administrative",
+      "mdcs": 0.326,
+      "fpr": true
+    },
+    {
+      "c1": "Kuwait",
+      "c2": "USA",
+      "ma": "judicial",
+      "mb": "administrative",
+      "mdcs": 0.281,
+      "fpr": true
+    },
+    {
+      "c1": "Poland",
+      "c2": "Slovenia",
+      "ma": "judicial",
+      "mb": "administrative",
+      "mdcs": 0.4854,
+      "fpr": false
+    },
+    {
+      "c1": "Slovenia",
+      "c2": "Vietnam",
+      "ma": "administrative",
+      "mb": "judicial",
+      "mdcs": 0.1632,
+      "fpr": true
+    },
+    {
+      "c1": "Australia",
+      "c2": "Dominica",
+      "ma": "administrative",
+      "mb": "judicial",
+      "mdcs": 0.27,
+      "fpr": true
+    },
+    {
+      "c1": "Australia",
+      "c2": "Kazakhstan",
+      "ma": "administrative",
+      "mb": "judicial",
+      "mdcs": 0.4058,
+      "fpr": false
+    },
+    {
+      "c1": "Australia",
+      "c2": "Poland",
+      "ma": "administrative",
+      "mb": "judicial",
+      "mdcs": 0.5594,
+      "fpr": false
+    },
+    {
+      "c1": "Australia",
+      "c2": "Vietnam",
+      "ma": "administrative",
+      "mb": "judicial",
+      "mdcs": 0.1722,
+      "fpr": true
+    },
+    {
+      "c1": "Canada",
+      "c2": "Dominica",
+      "ma": "administrative",
+      "mb": "judicial",
+      "mdcs": 0.3423,
+      "fpr": false
+    },
+    {
+      "c1": "Canada",
+      "c2": "Kazakhstan",
+      "ma": "administrative",
+      "mb": "judicial",
+      "mdcs": 0.4449,
+      "fpr": false
+    },
+    {
+      "c1": "Canada",
+      "c2": "Poland",
+      "ma": "administrative",
+      "mb": "judicial",
+      "mdcs": 0.4476,
+      "fpr": false
+    },
+    {
+      "c1": "Canada",
+      "c2": "Vietnam",
+      "ma": "administrative",
+      "mb": "judicial",
+      "mdcs": 0.2343,
+      "fpr": false
+    },
+    {
+      "c1": "Dominica",
+      "c2": "Estonia",
+      "ma": "judicial",
+      "mb": "administrative",
+      "mdcs": 0.445,
+      "fpr": false
+    },
+    {
+      "c1": "Dominica",
+      "c2": "HongKong",
+      "ma": "judicial",
+      "mb": "administrative",
+      "mdcs": 0.2621,
+      "fpr": true
+    },
+    {
+      "c1": "Dominica",
+      "c2": "India",
+      "ma": "judicial",
+      "mb": "administrative",
+      "mdcs": 0.3184,
+      "fpr": false
+    },
+    {
+      "c1": "Dominica",
+      "c2": "Ireland",
+      "ma": "judicial",
+      "mb": "administrative",
+      "mdcs": 0.3191,
+      "fpr": true
+    },
+    {
+      "c1": "Dominica",
+      "c2": "Italy",
+      "ma": "judicial",
+      "mb": "administrative",
+      "mdcs": 0.3662,
+      "fpr": true
+    },
+    {
+      "c1": "Dominica",
+      "c2": "Malaysia",
+      "ma": "judicial",
+      "mb": "administrative",
+      "mdcs": 0.3114,
+      "fpr": true
+    },
+    {
+      "c1": "Dominica",
+      "c2": "Netherlands",
+      "ma": "judicial",
+      "mb": "administrative",
+      "mdcs": 0.2595,
+      "fpr": true
+    },
+    {
+      "c1": "Dominica",
+      "c2": "SaudiArabia",
+      "ma": "judicial",
+      "mb": "administrative",
+      "mdcs": 0.289,
+      "fpr": true
+    },
+    {
+      "c1": "Dominica",
+      "c2": "Serbia",
+      "ma": "judicial",
+      "mb": "administrative",
+      "mdcs": 0.2949,
+      "fpr": true
+    },
+    {
+      "c1": "Dominica",
+      "c2": "SouthAfrica",
+      "ma": "judicial",
+      "mb": "administrative",
+      "mdcs": 0.271,
+      "fpr": true
+    },
+    {
+      "c1": "Dominica",
+      "c2": "Switzerland",
+      "ma": "judicial",
+      "mb": "administrative",
+      "mdcs": 0.3357,
+      "fpr": true
+    },
+    {
+      "c1": "Dominica",
+      "c2": "Taiwan",
+      "ma": "judicial",
+      "mb": "administrative",
+      "mdcs": 0.2855,
+      "fpr": true
+    },
+    {
+      "c1": "Dominica",
+      "c2": "Turkey",
+      "ma": "judicial",
+      "mb": "administrative",
+      "mdcs": 0.2887,
+      "fpr": false
+    },
+    {
+      "c1": "Dominica",
+      "c2": "UAE",
+      "ma": "judicial",
+      "mb": "administrative",
+      "mdcs": 0.2881,
+      "fpr": true
+    },
+    {
+      "c1": "Dominica",
+      "c2": "UDRP",
+      "ma": "judicial",
+      "mb": "administrative",
+      "mdcs": 0.2673,
+      "fpr": true
+    },
+    {
+      "c1": "Dominica",
+      "c2": "UK",
+      "ma": "judicial",
+      "mb": "administrative",
+      "mdcs": 0.3165,
+      "fpr": false
+    },
+    {
+      "c1": "Dominica",
+      "c2": "USA",
+      "ma": "judicial",
+      "mb": "administrative",
+      "mdcs": 0.2828,
+      "fpr": true
+    },
+    {
+      "c1": "Estonia",
+      "c2": "Kazakhstan",
+      "ma": "administrative",
+      "mb": "judicial",
+      "mdcs": 0.3746,
+      "fpr": true
+    },
+    {
+      "c1": "Estonia",
+      "c2": "Poland",
+      "ma": "administrative",
+      "mb": "judicial",
+      "mdcs": 0.3659,
+      "fpr": true
+    },
+    {
+      "c1": "Estonia",
+      "c2": "Vietnam",
+      "ma": "administrative",
+      "mb": "judicial",
+      "mdcs": 0.3466,
+      "fpr": false
+    },
+    {
+      "c1": "HongKong",
+      "c2": "Kazakhstan",
+      "ma": "administrative",
+      "mb": "judicial",
+      "mdcs": 0.343,
+      "fpr": true
+    },
+    {
+      "c1": "HongKong",
+      "c2": "Poland",
+      "ma": "administrative",
+      "mb": "judicial",
+      "mdcs": 0.508,
+      "fpr": false
+    },
+    {
+      "c1": "HongKong",
+      "c2": "Vietnam",
+      "ma": "administrative",
+      "mb": "judicial",
+      "mdcs": 0.1558,
+      "fpr": true
+    },
+    {
+      "c1": "India",
+      "c2": "Kazakhstan",
+      "ma": "administrative",
+      "mb": "judicial",
+      "mdcs": 0.4142,
+      "fpr": false
+    },
+    {
+      "c1": "India",
+      "c2": "Poland",
+      "ma": "administrative",
+      "mb": "judicial",
+      "mdcs": 0.4672,
+      "fpr": false
+    },
+    {
+      "c1": "India",
+      "c2": "Vietnam",
+      "ma": "administrative",
+      "mb": "judicial",
+      "mdcs": 0.2143,
+      "fpr": true
+    },
+    {
+      "c1": "Ireland",
+      "c2": "Kazakhstan",
+      "ma": "administrative",
+      "mb": "judicial",
+      "mdcs": 0.3979,
+      "fpr": true
+    },
+    {
+      "c1": "Ireland",
+      "c2": "Poland",
+      "ma": "administrative",
+      "mb": "judicial",
+      "mdcs": 0.4984,
+      "fpr": false
+    },
+    {
+      "c1": "Ireland",
+      "c2": "Vietnam",
+      "ma": "administrative",
+      "mb": "judicial",
+      "mdcs": 0.2092,
+      "fpr": true
+    },
+    {
+      "c1": "Italy",
+      "c2": "Kazakhstan",
+      "ma": "administrative",
+      "mb": "judicial",
+      "mdcs": 0.4627,
+      "fpr": true
+    },
+    {
+      "c1": "Italy",
+      "c2": "Poland",
+      "ma": "administrative",
+      "mb": "judicial",
+      "mdcs": 0.4577,
+      "fpr": false
+    },
+    {
+      "c1": "Italy",
+      "c2": "Vietnam",
+      "ma": "administrative",
+      "mb": "judicial",
+      "mdcs": 0.253,
+      "fpr": false
+    },
+    {
+      "c1": "Kazakhstan",
+      "c2": "Malaysia",
+      "ma": "judicial",
+      "mb": "administrative",
+      "mdcs": 0.3878,
+      "fpr": false
+    },
+    {
+      "c1": "Kazakhstan",
+      "c2": "Netherlands",
+      "ma": "judicial",
+      "mb": "administrative",
+      "mdcs": 0.3831,
+      "fpr": false
+    },
+    {
+      "c1": "Kazakhstan",
+      "c2": "SaudiArabia",
+      "ma": "judicial",
+      "mb": "administrative",
+      "mdcs": 0.3692,
+      "fpr": true
+    },
+    {
+      "c1": "Kazakhstan",
+      "c2": "Serbia",
+      "ma": "judicial",
+      "mb": "administrative",
+      "mdcs": 0.4057,
+      "fpr": false
+    },
+    {
+      "c1": "Kazakhstan",
+      "c2": "SouthAfrica",
+      "ma": "judicial",
+      "mb": "administrative",
+      "mdcs": 0.358,
+      "fpr": true
+    },
+    {
+      "c1": "Kazakhstan",
+      "c2": "Switzerland",
+      "ma": "judicial",
+      "mb": "administrative",
+      "mdcs": 0.4383,
+      "fpr": false
+    },
+    {
+      "c1": "Kazakhstan",
+      "c2": "Taiwan",
+      "ma": "judicial",
+      "mb": "administrative",
+      "mdcs": 0.3798,
+      "fpr": false
+    },
+    {
+      "c1": "Kazakhstan",
+      "c2": "Turkey",
+      "ma": "judicial",
+      "mb": "administrative",
+      "mdcs": 0.3942,
+      "fpr": false
+    },
+    {
+      "c1": "Kazakhstan",
+      "c2": "UAE",
+      "ma": "judicial",
+      "mb": "administrative",
+      "mdcs": 0.3675,
+      "fpr": true
+    },
+    {
+      "c1": "Kazakhstan",
+      "c2": "UDRP",
+      "ma": "judicial",
+      "mb": "administrative",
+      "mdcs": 0.3467,
+      "fpr": true
+    },
+    {
+      "c1": "Kazakhstan",
+      "c2": "UK",
+      "ma": "judicial",
+      "mb": "administrative",
+      "mdcs": 0.4162,
+      "fpr": false
+    },
+    {
+      "c1": "Kazakhstan",
+      "c2": "USA",
+      "ma": "judicial",
+      "mb": "administrative",
+      "mdcs": 0.3636,
+      "fpr": true
+    },
+    {
+      "c1": "Malaysia",
+      "c2": "Poland",
+      "ma": "administrative",
+      "mb": "judicial",
+      "mdcs": 0.5511,
+      "fpr": false
+    },
+    {
+      "c1": "Malaysia",
+      "c2": "Vietnam",
+      "ma": "administrative",
+      "mb": "judicial",
+      "mdcs": 0.2049,
+      "fpr": true
+    },
+    {
+      "c1": "Netherlands",
+      "c2": "Poland",
+      "ma": "administrative",
+      "mb": "judicial",
+      "mdcs": 0.4303,
+      "fpr": false
+    },
+    {
+      "c1": "Netherlands",
+      "c2": "Vietnam",
+      "ma": "administrative",
+      "mb": "judicial",
+      "mdcs": 0.2319,
+      "fpr": false
+    },
+    {
+      "c1": "Poland",
+      "c2": "SaudiArabia",
+      "ma": "judicial",
+      "mb": "administrative",
+      "mdcs": 0.539,
+      "fpr": false
+    },
+    {
+      "c1": "Poland",
+      "c2": "Serbia",
+      "ma": "judicial",
+      "mb": "administrative",
+      "mdcs": 0.5183,
+      "fpr": false
+    },
+    {
+      "c1": "Poland",
+      "c2": "SouthAfrica",
+      "ma": "judicial",
+      "mb": "administrative",
+      "mdcs": 0.563,
+      "fpr": false
+    },
+    {
+      "c1": "Poland",
+      "c2": "Switzerland",
+      "ma": "judicial",
+      "mb": "administrative",
+      "mdcs": 0.5045,
+      "fpr": false
+    },
+    {
+      "c1": "Poland",
+      "c2": "Taiwan",
+      "ma": "judicial",
+      "mb": "administrative",
+      "mdcs": 0.55,
+      "fpr": false
+    },
+    {
+      "c1": "Poland",
+      "c2": "Turkey",
+      "ma": "judicial",
+      "mb": "administrative",
+      "mdcs": 0.5717,
+      "fpr": false
+    },
+    {
+      "c1": "Poland",
+      "c2": "UAE",
+      "ma": "judicial",
+      "mb": "administrative",
+      "mdcs": 0.5256,
+      "fpr": false
+    },
+    {
+      "c1": "Poland",
+      "c2": "UDRP",
+      "ma": "judicial",
+      "mb": "administrative",
+      "mdcs": 0.5163,
+      "fpr": false
+    },
+    {
+      "c1": "Poland",
+      "c2": "UK",
+      "ma": "judicial",
+      "mb": "administrative",
+      "mdcs": 0.4354,
+      "fpr": false
+    },
+    {
+      "c1": "Poland",
+      "c2": "USA",
+      "ma": "judicial",
+      "mb": "administrative",
+      "mdcs": 0.5307,
+      "fpr": false
+    },
+    {
+      "c1": "SaudiArabia",
+      "c2": "Vietnam",
+      "ma": "administrative",
+      "mb": "judicial",
+      "mdcs": 0.1941,
+      "fpr": true
+    },
+    {
+      "c1": "Serbia",
+      "c2": "Vietnam",
+      "ma": "administrative",
+      "mb": "judicial",
+      "mdcs": 0.1889,
+      "fpr": true
+    },
+    {
+      "c1": "SouthAfrica",
+      "c2": "Vietnam",
+      "ma": "administrative",
+      "mb": "judicial",
+      "mdcs": 0.167,
+      "fpr": true
+    },
+    {
+      "c1": "Switzerland",
+      "c2": "Vietnam",
+      "ma": "administrative",
+      "mb": "judicial",
+      "mdcs": 0.2281,
+      "fpr": true
+    },
+    {
+      "c1": "Taiwan",
+      "c2": "Vietnam",
+      "ma": "administrative",
+      "mb": "judicial",
+      "mdcs": 0.1856,
+      "fpr": true
+    },
+    {
+      "c1": "Turkey",
+      "c2": "Vietnam",
+      "ma": "administrative",
+      "mb": "judicial",
+      "mdcs": 0.1784,
+      "fpr": true
+    },
+    {
+      "c1": "UAE",
+      "c2": "Vietnam",
+      "ma": "administrative",
+      "mb": "judicial",
+      "mdcs": 0.1756,
+      "fpr": true
+    },
+    {
+      "c1": "UDRP",
+      "c2": "Vietnam",
+      "ma": "administrative",
+      "mb": "judicial",
+      "mdcs": 0.1724,
+      "fpr": true
+    },
+    {
+      "c1": "UK",
+      "c2": "Vietnam",
+      "ma": "administrative",
+      "mb": "judicial",
+      "mdcs": 0.2099,
+      "fpr": true
+    },
+    {
+      "c1": "USA",
+      "c2": "Vietnam",
+      "ma": "administrative",
+      "mb": "judicial",
+      "mdcs": 0.1785,
+      "fpr": true
+    }
+  ]
+}

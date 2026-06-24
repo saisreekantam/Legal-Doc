@@ -1,0 +1,6 @@
+{
+  "bertscore_auc": 0.3823085628064882,
+  "bertscore_mean": 0.6283531371514681,
+  "bertscore_spearman_judge": -0.2493799298794223,
+  "n_valid_pairs": 351
+}

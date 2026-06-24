@@ -1,0 +1,6 @@
+__pycache__/
+*.pyc
+.DS_Store
+.claude/settings.local.json
+*.db-journal
+WhatsApp Image 2026-05-10 at 10.18.23.jpeg

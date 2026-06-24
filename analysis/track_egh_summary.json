@@ -1,0 +1,59 @@
+{
+  "track_e": {
+    "pearson_r": -0.1664916508384243,
+    "p_value": 0.4162816985076442,
+    "slope": -0.005177597047566977,
+    "n": 26,
+    "udrp_scores": {
+      "Iceland": 0.7183,
+      "IsleOfMan": 0.7063,
+      "Kuwait": 0.2618,
+      "Slovenia": 0.7843,
+      "Australia": 0.8649,
+      "Canada": 0.7324,
+      "Dominica": 0.2673,
+      "Estonia": 0.5543,
+      "HongKong": 0.8334,
+      "India": 0.7675,
+      "Ireland": 0.8181,
+      "Italy": 0.6726,
+      "Kazakhstan": 0.3467,
+      "Malaysia": 0.8447,
+      "Netherlands": 0.7045,
+      "Poland": 0.5163,
+      "SaudiArabia": 0.8855,
+      "Serbia": 0.8118,
+      "SouthAfrica": 0.8357,
+      "Switzerland": 0.691,
+      "Taiwan": 0.8748,
+      "Turkey": 0.7864,
+      "UAE": 0.8647,
+      "UK": 0.701,
+      "USA": 0.8746,
+      "Vietnam": 0.1724
+    }
+  },
+  "track_g": {
+    "dim_means": {
+      "FE": 0.6973646723646724,
+      "PS": 0.43294729344729344,
+      "OS": 0.7079840455840456,
+      "CC": 0.5017396011396011,
+      "NF": 0.9158572649572649
+    },
+    "weights": {
+      "FE": 0.35,
+      "PS": 0.25,
+      "OS": 0.2,
+      "CC": 0.1,
+      "NF": 0.1
+    }
+  },
+  "track_h": {
+    "total_pairs": 351,
+    "flagged": 65,
+    "flag_rate_pct": 18.51851851851852,
+    "cross_mech_flagged": 64,
+    "same_mech_flagged": 1
+  }
+}

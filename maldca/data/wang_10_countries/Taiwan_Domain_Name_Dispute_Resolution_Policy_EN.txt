@@ -1,0 +1,814 @@
+TAIWAN NETWORK INFORMATION CENTER (TWNIC)
+DOMAIN NAME DISPUTE RESOLUTION POLICY
+Source: https://www.twnic.tw/dnservice/drp/policy.php?lang=zh-tw
+
+================================================================================
+PART I: DOMAIN NAME DISPUTE RESOLUTION POLICY
+================================================================================
+
+Adopted by the 12th Domain Name Committee on March 8, 2001 (Republic of China Year 90)
+Amended by the 15th Domain Name Committee on December 4, 2001
+Amended by the 70th Domain Name Committee on July 7, 2010
+Amended by the 107th Domain Name Committee on November 13, 2018
+
+--------------------------------------------------------------------------------
+Article 1 – Purpose
+--------------------------------------------------------------------------------
+To resolve disputes arising between registrants who have registered domain names
+with the Taiwan Network Information Center (TWNIC) or accredited registrars and
+third parties, this Domain Name Dispute Resolution Policy (hereinafter "this
+Policy") is hereby established.
+
+--------------------------------------------------------------------------------
+Article 2 – Definitions
+--------------------------------------------------------------------------------
+The terms used in this Policy are defined as follows:
+
+1. Domain Name: Refers to names issued under the country code top-level domain
+   (ccTLD) ".tw" and ".台灣" (Taiwan) pursuant to relevant regulations published
+   by TWNIC.
+
+2. Registry: Refers to the Taiwan Network Information Center (TWNIC).
+
+3. Registrar: Refers to an entity that has signed an agreement with the Registry
+   and is responsible for domain name registration.
+
+4. Dispute Resolution Provider: Refers to a neutral institution recognized by the
+   Registry to handle domain name disputes.
+
+5. Registrant: Refers to a person who has registered a domain name in accordance
+   with the relevant regulations published by the Registry and is entitled to use
+   that domain name.
+
+6. Complainant: Refers to a person who files a complaint with a Dispute Resolution
+   Provider pursuant to this Policy regarding a domain name dispute.
+
+7. Parties: Refers to either the Registrant or the Complainant.
+
+8. Expert: Refers to an individual selected and published by a Dispute Resolution
+   Provider as qualified to handle domain name disputes.
+
+9. Expert Panel: Refers to a panel composed of Experts to handle domain name
+   disputes.
+
+10. Working Day: Refers to normal working days of the Registry or Dispute
+    Resolution Provider, excluding Saturdays, Sundays, public holidays announced
+    by the government, and other designated holidays by the Registry or the
+    Dispute Resolution Provider.
+
+--------------------------------------------------------------------------------
+Article 3 – Registrant's Disclosure Obligations
+--------------------------------------------------------------------------------
+When applying for registration, renewal, or modification of domain name
+registration data, the Registrant shall notify the Registrar and ensure the
+accuracy of the following, and shall bear sole responsibility for any infringement
+of others' rights:
+
+1. The representations in the application are complete and accurate.
+
+2. To the best of the Registrant's knowledge, the registered domain name does not
+   infringe upon the rights of others.
+
+3. The domain name is not registered or used for improper purposes.
+
+4. The domain name is not registered or used intentionally in violation of
+   applicable laws and regulations.
+
+--------------------------------------------------------------------------------
+Article 4 – Cancellation and Transfer of Domain Names
+--------------------------------------------------------------------------------
+In any of the following circumstances, the Registry may cancel or transfer a
+registered domain name:
+
+1. Upon receipt of written instructions from the Registrant or their authorized
+   agent. (Except as provided in Article 14.)
+
+2. Upon receipt of a final court judgment or a document with equivalent legal
+   effect.
+
+3. Upon receipt of a decision from a Dispute Resolution Provider.
+
+The Registry may also cancel or transfer a registered domain name in accordance
+with relevant registration policies agreed to by the Registrant or as otherwise
+required by law.
+
+--------------------------------------------------------------------------------
+Article 5 – Principles for Accepting and Processing Complaints
+--------------------------------------------------------------------------------
+A Complainant may file a complaint with a Dispute Resolution Provider on any of
+the following grounds:
+
+1. The domain name is identical or confusingly similar to a trademark, service
+   mark, personal name, business name, or other identifier of the Complainant.
+
+2. The Registrant has no rights or legitimate interests in the domain name.
+
+3. The Registrant registered or is using the domain name in bad faith.
+
+In determining the existence of the above grounds, all evidence and other
+information submitted by both parties shall be considered. Any of the following
+circumstances may indicate that the Registrant has rights or legitimate interests
+in the domain name:
+
+1. Before receiving notice of the dispute from a third party or the Dispute
+   Resolution Provider, the Registrant was using, or had demonstrably prepared to
+   use, the domain name or a corresponding name in good faith in connection with
+   the offering of goods or services.
+
+2. The Registrant has been commonly known by the domain name.
+
+3. The Registrant is making a legitimate, non-commercial, or fair use of the
+   domain name without intent to mislead consumers or to tarnish a trademark,
+   service mark, personal name, business name, or other identifier for commercial
+   gain.
+
+The following circumstances may indicate bad faith registration or use:
+
+1. The Registrant registered or acquired the domain name primarily for the purpose
+   of selling, renting, or otherwise transferring the domain name to the
+   Complainant or a competitor for valuable consideration in excess of documented
+   out-of-pocket costs directly related to the domain name.
+
+2. The Registrant registered the domain name to prevent the Complainant from
+   registering the domain name using their trademark, service mark, personal name,
+   business name, or other identifier.
+
+3. The Registrant registered the domain name primarily to disrupt the business
+   activities of a competitor.
+
+4. The Registrant intentionally attempted to attract, for commercial gain,
+   Internet users to its website or other online location by creating a likelihood
+   of confusion with the Complainant's trademark, service mark, personal name,
+   business name, or other identifier.
+
+The Complainant shall select one of the Dispute Resolution Providers recognized
+by the Registry to file the complaint.
+
+--------------------------------------------------------------------------------
+Article 6 – Basis for Processing
+--------------------------------------------------------------------------------
+The Dispute Resolution Provider shall handle disputes in accordance with this
+Policy. The procedures for dispute resolution shall be governed by Supplemental
+Rules separately established by the Registry.
+
+--------------------------------------------------------------------------------
+Article 7 – Consolidated Proceedings
+--------------------------------------------------------------------------------
+When multiple domain name disputes exist between the same Registrant and
+Complainant, either party may apply to the Expert Panel that originally handled
+the dispute for consolidated proceedings. If all or part of the disputes fall
+within the scope of this Policy, the Expert Panel may decide to consolidate the
+proceedings.
+
+--------------------------------------------------------------------------------
+Article 8 – Fees
+--------------------------------------------------------------------------------
+The fees for processing the dispute shall be borne by the Complainant. However,
+if the Registrant chooses a three-member Expert Panel pursuant to Article 6 of
+the Supplemental Rules, the fees shall be shared equally between both parties.
+
+--------------------------------------------------------------------------------
+Article 9 – Remedies
+--------------------------------------------------------------------------------
+The remedies available to the Complainant are limited to cancellation of the
+Registrant's domain name or transfer of the domain name to the Complainant.
+
+The Dispute Resolution Provider shall transmit the Expert Panel's decision to the
+Registry.
+
+The Expert Panel's decision shall be published in its entirety on a publicly
+accessible website. However, if the Expert Panel determines there is justifiable
+reason not to publish the full text, only a portion may be published.
+
+--------------------------------------------------------------------------------
+Article 10 – Court Proceedings
+--------------------------------------------------------------------------------
+The provisions of this Policy do not prevent any party from submitting a lawsuit
+to a court regarding the domain name.
+
+When the Expert Panel issues a decision to cancel or transfer the Registrant's
+domain name, the Dispute Resolution Provider shall transmit the decision to the
+Registry and both parties.
+
+If, within ten (10) working days from the date of receipt by the Registry, the
+Registrant does not submit evidence of having initiated a court proceeding as
+required under Item 12, Paragraph 4, Article 3 of the Supplemental Rules, the
+Registry shall implement the decision.
+
+If the Registrant submits such evidence within the above period, the Registry
+shall temporarily withhold implementation of the decision. However, if either
+party submits the following documents to the Registry, it shall act in accordance
+with their content:
+
+1. A notarized settlement agreement between the parties.
+
+2. Documents proving the withdrawal of the lawsuit, a final court judgment, or
+   documents with equivalent legal effect.
+
+--------------------------------------------------------------------------------
+Article 11 – Implementation
+--------------------------------------------------------------------------------
+If the Expert Panel issues a decision to cancel the domain name, the Registry
+shall, on the day after the expiration of the waiting period in the preceding
+Article, delete the registration information for that domain name. The domain
+name shall then be frozen for thirty (30) days before being released for
+registration.
+
+If the Expert Panel issues a decision to transfer the domain name, the Registry
+shall, on the day after the expiration of the waiting period, notify the
+Complainant to complete the relevant registration information and pay the
+management fee within thirty (30) days. If not completed within this period, the
+Registry shall delete the registration information and freeze the domain name for
+three (3) days before releasing it for registration.
+
+If the Complainant is unable to complete the registration and payment within the
+above period, they may notify the Registry in writing to extend the deadline.
+Such an extension shall not exceed thirty (30) days and may only be granted once.
+
+--------------------------------------------------------------------------------
+Article 12 – Scope of Application
+--------------------------------------------------------------------------------
+Disputes arising between a Registrant and another party that are not governed by
+this Policy shall not be subject to this Policy.
+
+--------------------------------------------------------------------------------
+Article 13 – Neutrality of the Registry
+--------------------------------------------------------------------------------
+The Registry shall not intervene in disputes between Registrants and other parties
+concerning domain name registration and use.
+
+During dispute resolution proceedings, the Registry shall not participate in any
+manner other than providing information related to domain name registration and
+use as required by the Dispute Resolution Provider. The Registry shall implement
+the Expert Panel's decision without assuming any liability for the outcome.
+
+--------------------------------------------------------------------------------
+Article 14 – Principle of Status Quo
+--------------------------------------------------------------------------------
+The Registry may not cancel or transfer a domain name registration except as
+provided in Article 4, Article 10 Paragraphs 3 and 4 (proviso), and Article 14
+Paragraph 2 of this Policy.
+
+--------------------------------------------------------------------------------
+Article 15 – Transfer of Disputed Domain Names
+--------------------------------------------------------------------------------
+In any of the following circumstances, the Registrant may not transfer the domain
+name to another party:
+
+1. During dispute resolution proceedings or within twenty (20) days after their
+   conclusion.
+
+2. During court or arbitration proceedings. (Except where the transferee agrees
+   in writing to be bound by the court's judgment or arbitration award.)
+
+Any transfer in violation of the above provisions may be cancelled by the Registry.
+
+--------------------------------------------------------------------------------
+Article 16 – Amendments to This Policy
+--------------------------------------------------------------------------------
+The Registry may amend this Policy as necessary in light of developments in the
+Internet and the domain name system.
+
+Amendments shall be published on the Registry's website at least thirty (30) days
+before taking effect.
+
+Complaints filed before the effective date of any amendment shall be processed
+under the pre-amendment rules. Complaints filed on or after the effective date
+shall be processed under the amended rules, regardless of when the dispute arose.
+
+A Registrant who objects to amendments may only request cancellation of the
+domain name registration; fees already paid will not be refunded. The amended
+Policy shall be binding on such Registrant until the cancellation takes effect.
+
+--------------------------------------------------------------------------------
+Article 17 – Applicable Law
+--------------------------------------------------------------------------------
+Matters not addressed by this Policy shall be governed by the laws of the
+Republic of China (Taiwan).
+
+This Policy shall be interpreted by the Registry.
+
+--------------------------------------------------------------------------------
+Article 18 – Effective Date
+--------------------------------------------------------------------------------
+This Policy shall take effect thirty (30) days after its promulgation.
+
+
+================================================================================
+PART II: SUPPLEMENTAL RULES FOR DOMAIN NAME DISPUTE RESOLUTION
+================================================================================
+
+Adopted by the 12th Domain Name Committee on March 8, 2001
+Amended by the 15th Domain Name Committee on December 4, 2001
+Amended by the 19th Domain Name Committee on July 23, 2002
+Amended by the 59th Domain Name Committee on September 23, 2008
+Amended by the 65th Domain Name Committee on August 25, 2009
+Amended by the 112th Domain Name Committee on December 3, 2020
+
+--------------------------------------------------------------------------------
+Article 1 – Purpose
+--------------------------------------------------------------------------------
+These Supplemental Rules are established pursuant to Article 6, Paragraph 2 of
+the Domain Name Dispute Resolution Policy (hereinafter "the Policy").
+
+--------------------------------------------------------------------------------
+Article 2 – Methods of Communication
+--------------------------------------------------------------------------------
+The Dispute Resolution Provider shall transmit the complaint to the Registrant
+by reasonable and practicable means. Transmission by any of the following methods
+shall be deemed delivered:
+
+1. By mail and fax to the Registrant's address and fax number in the Registrar's
+   database.
+
+2. By email to the email addresses of the Registrant, administrative contact,
+   technical contact, billing contact in the Registry's database, and to
+   postmaster@[registrant's domain name].
+
+3. To the address provided by the Registrant to the Dispute Resolution Provider
+   and any Registrant address or email address provided by the Complainant
+   pursuant to Article 3, Paragraph 5, Item 5.
+
+All other communications required under these Rules shall be made by the method
+chosen by each party pursuant to Article 3, Paragraph 5, Item 3 or Article 5,
+Paragraph 2, Item 3. If no method is selected, one of the following shall be
+used:
+
+1. Fax with transmission confirmation.
+2. Postal mail or courier service.
+3. Internet transmission with a record of delivery.
+
+All communications between parties and the Expert Panel shall be made through
+persons designated by the Dispute Resolution Provider.
+
+All communications shall be in the language specified in Article 11. Emails shall
+be in plain text format.
+
+Parties may notify the Dispute Resolution Provider and Registry of updates to
+their contact information.
+
+Unless otherwise specified in these Rules or as otherwise determined by the Expert
+Panel, communications shall be deemed received on:
+
+1. The date shown on the fax transmission confirmation.
+2. The date shown on the delivery receipt from postal or courier service.
+3. The date shown in the Internet transmission record, provided the transmission
+   can be proven.
+
+Unless otherwise specified, deadlines shall be calculated from the earliest
+delivery date under the preceding paragraph.
+
+All communications shall comply with the following:
+
+1. The Expert Panel's communications to one party shall be copied to the other
+   party and the Dispute Resolution Provider.
+
+2. The Dispute Resolution Provider's communications to one party shall be copied
+   to the other party.
+
+3. When any party communicates with the other party, Expert Panel, or Dispute
+   Resolution Provider, copies shall be provided to all relevant parties as
+   appropriate.
+
+The sender shall maintain records of transmissions for inspection or reporting.
+Upon receiving a non-delivery notice, the sender shall promptly notify the Expert
+Panel (or the Dispute Resolution Provider if no Expert Panel has been appointed
+yet) and await further instructions.
+
+--------------------------------------------------------------------------------
+Article 3 – Filing a Complaint
+--------------------------------------------------------------------------------
+To initiate domain name dispute resolution proceedings, the Complainant shall
+file a written complaint with a Dispute Resolution Provider recognized by the
+Registry in accordance with the Policy and these Supplemental Rules.
+
+If the Registry suspends a Dispute Resolution Provider's authority to accept cases
+due to capability issues or other reasons, that Provider may not accept new
+complaints.
+
+In such cases, the Complainant may file with another Dispute Resolution Provider.
+
+The Complainant shall submit the complaint in the format prescribed by the
+Dispute Resolution Provider's supplementary rules, including an electronic copy.
+
+The complaint shall include:
+
+1. A statement of the matters for which the Complainant requests the Dispute
+   Resolution Provider to act, pursuant to the Policy and these Rules.
+
+2. The name of the Complainant and their representative, along with email
+   addresses or other contact information.
+
+3. The chosen method of communication (email or postal mail), including contact
+   person, method, address, or email address.
+
+4. A selection of a one-member or three-member Expert Panel. If a three-member
+   panel is chosen, the names and contact details of three candidate Experts shall
+   be listed from the Dispute Resolution Provider's published list.
+
+5. Information known about the Registrant prior to the commencement of
+   proceedings, including: address, email address, phone number, fax number, and
+   representative information, for use by the Dispute Resolution Provider in
+   delivering the complaint under Article 2, Paragraph 1.
+
+6. The disputed domain name(s).
+
+7. The name of the Registrar responsible for the domain name registration.
+
+8. The trademark, service mark, personal name, business name, or other identifier
+   involved in the dispute, the goods or services it designates, and an
+   explanation of its use.
+
+9. A statement of the complaint grounds under Article 5, Paragraph 1 of the
+   Policy, in the format prescribed by the Dispute Resolution Provider.
+
+10. The remedy requested under the Policy.
+
+11. A description of any other legal proceedings related to the disputed domain
+    name.
+
+12. A statement that the Complainant may initiate court proceedings if
+    dissatisfied with a decision to cancel or transfer the domain name.
+
+13. The following declarations, signed by the Complainant or their representative:
+    (a) "The Complainant agrees that all requests and remedies shall be directed
+        solely against the Registrant, and waives all claims and remedies against
+        the Dispute Resolution Provider, Experts, Registrars, Registry, and their
+        related persons."
+    (b) "The information in this complaint is, to the best of the Complainant's
+        knowledge, complete and accurate, and the complaint is filed without any
+        improper purpose."
+
+14. Supporting evidentiary documents.
+
+--------------------------------------------------------------------------------
+Article 4 – Transmission of the Complaint
+--------------------------------------------------------------------------------
+The Dispute Resolution Provider shall confirm whether the complaint complies with
+the Policy and these Rules. If compliant, within three (3) days of receiving
+payment of the fee specified in Article 19, the Provider shall transmit the
+complaint to the Registrant pursuant to Article 2, Paragraph 1.
+
+If the complaint is found to be non-compliant, the Provider shall immediately
+notify the Complainant, who shall correct the deficiencies within five (5) days.
+Failure to do so within this period shall be deemed a withdrawal of the complaint,
+though the Complainant may refile.
+
+The commencement date of proceedings is the date the complaint is transmitted to
+the Registrant pursuant to Article 2, Paragraph 1.
+
+The Dispute Resolution Provider shall promptly notify the Complainant, Registrant,
+Registrar, and Registry of the commencement date.
+
+--------------------------------------------------------------------------------
+Article 5 – Response
+--------------------------------------------------------------------------------
+The Registrant shall submit a written response to the Dispute Resolution Provider
+within twenty (20) working days of the commencement date, in the format prescribed
+by the Provider, including an electronic copy.
+
+The response shall include:
+
+1. Responses and rebuttals to the statements and allegations in the complaint, and
+   reasons for the Registrant's right to retain and use the domain name.
+
+2. The name of the Registrant and their representative, along with email addresses
+   or other contact information.
+
+3. The chosen method of communication (email or postal mail), including contact
+   person, method, address, or email address.
+
+4. If the Complainant chose a one-member Expert Panel, the Registrant's request
+   (if any) for a three-member Expert Panel.
+
+5. If a three-member panel is requested by either party, the names and contact
+   details of three candidate Experts from the Provider's published list.
+
+6. A description of any other legal proceedings related to the disputed domain
+   name.
+
+7. The Registrant's or their representative's signature, along with the
+   declaration: "The information in this response is, to the best of the
+   Registrant's knowledge, complete and accurate, and the response is filed
+   without any improper purpose."
+
+8. Supporting evidentiary documents.
+
+If the Registrant requests a three-member Expert Panel under Item 4 above, the
+applicable fee must be paid when submitting the response. Failure to pay shall
+result in a one-member Expert Panel being used.
+
+The Dispute Resolution Provider may, upon the Respondent's request, extend the
+deadline for submitting the response, unless the Complainant provides written
+consent.
+
+The Dispute Resolution Provider shall transmit the response to the Complainant
+within three (3) days of receipt.
+
+If the Registrant fails to submit a response within the specified period, the
+Expert Panel shall, absent exceptional circumstances, issue a decision based on
+the complaint alone.
+
+--------------------------------------------------------------------------------
+Article 6 – Selection of Expert Panel and Decision Deadline
+--------------------------------------------------------------------------------
+The Dispute Resolution Provider shall publish a list of Experts and their
+qualifications.
+
+If neither party requests a three-member Expert Panel pursuant to Article 3,
+Paragraph 5, Item 4 or Article 5, Paragraph 2, Item 4, the Provider shall select
+one Expert from its list within five (5) days of receiving the response or the
+deadline for filing the response.
+
+If either party requests a three-member Expert Panel, the Provider shall select
+three Experts in accordance with Paragraph 5 of this Article.
+
+If the Registrant requests a three-member panel in the response, the Complainant
+shall, within five (5) days of the Provider transmitting the response, nominate
+three Experts from the Provider's list, from which the Provider shall select one.
+
+When a three-member panel is requested by either party, the Provider shall select
+one Expert from each party's nominations. If this is not possible within five (5)
+working days, the Provider shall select from its own published list.
+
+The Provider shall submit a list of five Experts and select the third Expert after
+balancing both parties' preferences. Parties may submit their preferences within
+five (5) days of receiving the proposed list.
+
+Unless there are special circumstances, the Provider shall promptly notify both
+parties, the Expert Panel, and the Registry of the selected panel and the expected
+decision date.
+
+--------------------------------------------------------------------------------
+Article 7 – Impartiality and Independence
+--------------------------------------------------------------------------------
+Experts must maintain impartiality and independence.
+
+Before accepting appointment or during proceedings, if any circumstances arise
+that may affect an Expert's impartiality or independence, the Expert shall
+promptly disclose this to the Dispute Resolution Provider, which shall designate
+a replacement.
+
+--------------------------------------------------------------------------------
+Article 8 – Communications Between Parties and Expert Panel
+--------------------------------------------------------------------------------
+Parties and their representatives may not communicate directly with the Expert
+Panel. All communications between parties and the Expert Panel or Dispute
+Resolution Provider shall be made through personnel designated by the Provider.
+
+--------------------------------------------------------------------------------
+Article 9 – Transmission of Documents to Expert Panel
+--------------------------------------------------------------------------------
+The Dispute Resolution Provider shall promptly transmit all relevant documents to
+the Expert Panel upon the completion of the panel's appointment.
+
+If the Expert Panel consists of three members, transmission shall occur after the
+last Expert is appointed.
+
+--------------------------------------------------------------------------------
+Article 10 – Authority of the Expert Panel
+--------------------------------------------------------------------------------
+The Expert Panel shall conduct proceedings in an appropriate manner in accordance
+with the Policy and these Rules.
+
+The Expert Panel shall ensure that both parties are treated equally and that each
+party has a fair opportunity to present their case.
+
+The Expert Panel shall conduct proceedings expeditiously. In special circumstances,
+time limits under these Rules or set by the panel may be extended at the request
+of a party or at the panel's discretion.
+
+The admissibility, relevance, materiality, and weight of evidence shall be
+determined by the Expert Panel.
+
+When a party requests consolidated proceedings for multiple domain name disputes,
+the Expert Panel shall decide in accordance with the Policy and these Rules.
+
+--------------------------------------------------------------------------------
+Article 11 – Language
+--------------------------------------------------------------------------------
+All proceedings under the Policy and these Rules shall be conducted in Chinese
+(Traditional), unless otherwise determined by the Expert Panel.
+
+The Expert Panel may require all or part of the procedural documents to be
+translated into Traditional Chinese.
+
+--------------------------------------------------------------------------------
+Article 12 – Supplemental Submissions
+--------------------------------------------------------------------------------
+In addition to the complaint and response, the Expert Panel may, if deemed
+necessary, request parties to submit supplemental statements or documents.
+
+--------------------------------------------------------------------------------
+Article 13 – Proceedings Conducted on the Papers
+--------------------------------------------------------------------------------
+Dispute resolution proceedings shall, in principle, be conducted on the basis of
+written submissions only. However, the Expert Panel may determine otherwise if
+deemed necessary.
+
+--------------------------------------------------------------------------------
+Article 14 – Default
+--------------------------------------------------------------------------------
+If a party fails to comply with the provisions, requirements, deadlines, or
+directives of these Rules or the Expert Panel, the panel may issue a default
+decision or take other appropriate action, absent exceptional circumstances.
+
+--------------------------------------------------------------------------------
+Article 15 – Expert Panel's Decision
+--------------------------------------------------------------------------------
+The Expert Panel shall decide based on the statements and documents submitted by
+the parties, in accordance with the Policy, these Rules, and other applicable
+regulations.
+
+Unless there are special circumstances, the Expert Panel shall notify the Dispute
+Resolution Provider of its decision within fourteen (14) working days of the date
+notified pursuant to Article 6, Paragraph 7.
+
+If the panel consists of three Experts, decisions shall be made by majority vote.
+
+Decisions shall be in writing and shall include the operative decision, reasons,
+the date of the decision, and the names of the Experts, signed by the Experts.
+
+The decision and any dissenting opinions shall follow the format specified in the
+Provider's supplementary rules. All dissenting opinions shall be appended to the
+decision.
+
+If the Expert Panel determines that the dispute falls outside the scope of Article
+5, Paragraph 1 of the Policy, or that the complaint is an abuse of the dispute
+resolution process, such findings shall be stated in the decision.
+
+--------------------------------------------------------------------------------
+Article 16 – Notification of Decision
+--------------------------------------------------------------------------------
+When the Expert Panel issues a decision to cancel or transfer the domain name, the
+Dispute Resolution Provider shall transmit the full text of the decision to both
+parties and the Registry within three (3) days of receipt.
+
+--------------------------------------------------------------------------------
+Article 17 – Termination of Proceedings
+--------------------------------------------------------------------------------
+The Complainant may withdraw the complaint before the Expert Panel issues its
+decision. However, after the Registrant has submitted a response, the Registrant's
+consent is required.
+
+If both parties reach a settlement before the Expert Panel issues its decision,
+the proceedings shall terminate upon notification to the Dispute Resolution
+Provider.
+
+Before issuing a decision, the Expert Panel may terminate proceedings if it
+determines that continuation is unnecessary or impossible, unless a party objects
+within the time limit set by the panel and the panel approves the objection.
+
+--------------------------------------------------------------------------------
+Article 18 – Relationship with Court Proceedings
+--------------------------------------------------------------------------------
+If court proceedings related to the dispute are initiated before or during the
+dispute resolution process, the Expert Panel may, at its discretion, suspend,
+terminate, or continue the complaint proceedings.
+
+Parties shall promptly notify the Dispute Resolution Provider and the Expert Panel
+(pursuant to Article 8) of any such court proceedings.
+
+--------------------------------------------------------------------------------
+Article 19 – Fees
+--------------------------------------------------------------------------------
+The Complainant shall pay fees to the Dispute Resolution Provider within the
+deadline specified in the Provider's supplementary rules.
+
+If the Complainant selects a one-member Expert Panel but the Registrant requests
+a three-member panel under Article 5, Paragraph 2, Item 4 of these Rules, the
+Registrant shall pay half of the required fees to the Provider.
+
+In all other cases, the Complainant shall bear the full cost of dispute resolution.
+
+The Dispute Resolution Provider may, pursuant to its supplementary rules, request
+additional fees from or refund partial fees to the Complainant after the Expert
+Panel is constituted.
+
+If the Complainant fails to pay the fees under Paragraph 1, the Provider shall not
+initiate proceedings.
+
+If the Complainant fails to pay within ten (10) days of the Provider's receipt of
+the complaint, the complaint shall be deemed withdrawn and proceedings shall
+terminate.
+
+If the Expert Panel deems oral hearings or other special proceedings necessary, it
+may collect the resulting costs with the consent of the parties.
+
+--------------------------------------------------------------------------------
+Article 20 – Exclusion of Liability
+--------------------------------------------------------------------------------
+Except in cases of intentional wrongful conduct, the Dispute Resolution Provider
+and Expert Panel shall not be liable to either party for any action or omission
+taken in accordance with the Policy and these Rules.
+
+--------------------------------------------------------------------------------
+Article 21 – Supplementary Rules of the Dispute Resolution Provider
+--------------------------------------------------------------------------------
+To supplement these Rules, each Dispute Resolution Provider shall establish and
+publish supplementary rules on a publicly accessible website, covering fees,
+formats for complaints and responses, methods of communication with the Provider
+and Expert Panel, and formats for other documents.
+
+Such supplementary rules may not conflict with the Policy or these Rules.
+
+--------------------------------------------------------------------------------
+Article 22 – Amendments
+--------------------------------------------------------------------------------
+The Registry may amend these Rules at any time, provided that amendments are
+published on the Registry's website at least thirty (30) days before taking effect.
+
+Proceedings in progress at the time of any amendment shall continue to be governed
+by the pre-amendment Rules.
+
+
+================================================================================
+PART III: SUPPLEMENTAL EXPLANATIONS
+(Domain Name Dispute Resolution Policy and Supplemental Rules Explanatory Notes)
+================================================================================
+
+Last Updated: November 29, 2018
+
+1. Q: If the Registrant's information is incomplete, may the Dispute Resolution
+   Provider still accept the complaint?
+
+   A: Before filing the complaint, the Complainant may query TWNIC's WHOIS
+   database for relevant information to provide to the Provider. As long as the
+   information is sufficient for the Provider to identify the Registrant, the
+   complaint may be accepted, though the Provider may still request the
+   Complainant to supplement the information. The Provider may also confirm
+   Registrant data directly with TWNIC.
+
+2. Q: Regarding Article 10 of the Policy — if the Registrant submits evidence of
+   court proceedings within ten (10) working days, will the Registry withhold
+   implementing the decision?
+
+   A: Yes. If the Registrant submits evidence of court proceedings within the
+   ten (10) working day period, the Registry will temporarily suspend
+   implementation of the Expert Panel's decision.
+
+3. Q: How does the Dispute Resolution Provider notify the parties and Registry
+   of a decision to cancel or transfer a domain name (per Article 16 of the
+   Supplemental Rules)?
+
+   A: Within three (3) days of receiving the Expert Panel's decision, the
+   Provider shall notify both parties and the Registry by registered mail. When
+   the Registry implements the decision, it will simultaneously notify the parties
+   by email and official written notice.
+
+4. Q: If court or arbitration proceedings are in progress, a Registrant cancels
+   the domain name, and an uninvolved third party registers it — what happens?
+
+   A: Although Article 15 of the Policy prohibits transfer during court or
+   arbitration proceedings, if the Registry was unaware of such proceedings and
+   a third party in good faith registered the domain name after cancellation, their
+   registration is considered valid. Any party with a dispute against that
+   registration must file a new lawsuit or new dispute resolution proceedings.
+
+5. Q: If the Complainant chooses a one-member panel but the Registrant selects a
+   three-member panel and then fails to pay half the required fees, what happens?
+
+   A: Pursuant to the spirit of Article 5, Paragraph 3 of the Supplemental Rules,
+   failure to pay the required fees shall result in a one-member Expert Panel
+   being used to handle the dispute.
+
+6. Q: If both parties settle before the Expert Panel issues its decision, must
+   they notify the Dispute Resolution Provider, which then notifies the Expert
+   Panel to terminate proceedings?
+
+   A: Given the parties' own interests, they will inevitably notify the Provider.
+   The settlement agreement does not require notarization.
+
+7. Q: If the Expert Panel finds the complaint to be without merit and the status
+   quo should be maintained, should both parties and TWNIC be notified?
+
+   A: The matter shall be handled in accordance with Article 16 of the
+   Supplemental Rules.
+
+8. Q: If an attorney is engaged to assist with the proceedings, is there a
+   prescribed format for the power of attorney?
+
+   A: Neither the Policy nor the Supplemental Rules prescribes a standard format
+   for powers of attorney. Parties may draft their own, and Dispute Resolution
+   Providers may also develop standard forms for parties to use.
+
+9. Q: If both parties reach a settlement (with a written settlement agreement)
+   before the Registrant submits a response, must dispute resolution proceedings
+   still continue?
+
+   A: If both parties have settled, it is unnecessary to proceed with selection
+   of the Expert Panel. Whether fees are to be refunded shall be handled in
+   accordance with each Dispute Resolution Provider's supplementary rules.
+
+10. Q: After dispute resolution proceedings commence, may changes be made to
+    domain name registration information?
+
+    A: After the commencement date, if the Registrant needs to update registration
+    data, change DNS settings, or change the Registrar, they shall apply in writing
+    to their Registrar.
+
+================================================================================
+END OF DOCUMENT
+================================================================================
+Translated from Chinese source at: https://www.twnic.tw/dnservice/drp/policy.php
+Translation prepared April 2026.

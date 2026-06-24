@@ -1,0 +1,21 @@
+============================================================
+  MALDCA Batch Run Summary
+  2026-06-02 19:34
+============================================================
+
+Total pairs run:       1
+  Successful:          1
+  Failed:              0
+  Mechanism guard:     0 pairs (0%)
+  Semantic FPR flag:   0 pairs
+  Total wall time:     447s
+
+Convergence Tier Distribution:
+  strong convergence           0  
+  moderate convergence         1  █
+  partial convergence          0  
+  limited convergence          0  
+  structural divergence        0  
+
+Ranked Pairs (highest → lowest MDCS):
+  Canada       vs UDRP          0.7281  (moderate convergence)

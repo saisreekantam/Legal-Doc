@@ -1,0 +1,81 @@
+[
+  {
+    "country1": "Canada",
+    "country2": "UDRP",
+    "mdcs_result": {
+      "mdcs": 0.7281,
+      "mdcs_raw": 0.7281,
+      "dimensions": {
+        "fe": 0.95,
+        "ps": 0.3,
+        "os": 0.7917,
+        "cc": 0.7765,
+        "nf": 0.8461
+      },
+      "mechanism_guard_fired": false,
+      "mechanism_penalty": 1.0,
+      "wang_cosine": 0.6252,
+      "fpr": 0.0,
+      "is_semantic_false_positive": false,
+      "severity": "none",
+      "dimension_detail": {
+        "fe": {
+          "dispute_provider_type": 1.0,
+          "three_element_conjunctive_test": 1.0,
+          "binding_on_registrar": 1.0,
+          "mandatory_submission_for_registrant": 1.0,
+          "complainant_must_have_trademark": 1.0,
+          "panel_decides": 1.0,
+          "arbitration_rules_apply": 1.0,
+          "scope_ccTLD_only": 0.0
+        },
+        "ps": {
+          "response_deadline_days": 0.5,
+          "panel_decision_days": 0.5,
+          "single_member_panel_available": 0.0,
+          "three_member_panel_available": 0.0,
+          "complainant_can_select_size": 0.0,
+          "respondent_can_select_size": 0.0,
+          "filing_method_online": 1.0,
+          "registrar_lockdown_during_proceeding": 1.0
+        },
+        "os": {
+          "remedy_transfer": 1.0,
+          "remedy_cancellation": 1.0,
+          "court_appeal_available": 1.0,
+          "mutual_jurisdiction_clause": 0.5,
+          "remedy_financial_penalty": 0.5,
+          "remedy_costs_awarded": 0.0,
+          "default_decision_if_no_response": 0.0,
+          "implementation_waiting_period_days": 0.3333
+        },
+        "cc": {
+          "bad_faith_factors_enumerated": 1.0,
+          "legitimate_interest_defenses_listed": 1.0,
+          "bona_fide_offering_defense": 0.0,
+          "commonly_known_by_name_defense": 1.0,
+          "noncommercial_fair_use_defense": 1.0,
+          "reverse_domain_hijacking_provision": 0.0,
+          "abuse_of_process_provision": 1.0,
+          "coverage_ratio": 0.8182,
+          "direct_mean_score": 0.6252,
+          "semantic_cc": 0.7217,
+          "attr_cc": 0.8
+        },
+        "nf": {
+          "doc1_SHALL": 0.0344,
+          "doc1_MAY": 0.0687,
+          "doc1_MUST_NOT": 0.0038,
+          "doc2_SHALL": 0.1727,
+          "doc2_MAY": 0.2909,
+          "doc2_MUST_NOT": 0.0545,
+          "euclidean_distance": 0.2666
+        }
+      }
+    },
+    "explanation": "The MDCS score of 0.7281 indicates moderate convergence between Canada\u2019s policy and UDRP, with high functional equivalence (0.950) and outcome similarity (0.792), but low procedural similarity (0.300). This reflects alignment in core objectives and remedies, yet divergences in procedural mechanisms. The high normative force (0.846) underscores shared legal authority, though implementation nuances persist.  \n\nBoth systems require the UDRP three-element conjunctive test for bad faith and employ administrative/arbitration panels to resolve disputes, ensuring procedural consistency. Additionally, both permit domain transfer or cancellation as remedies, reinforcing parallel approaches to redress.  \n\nKey divergences include Canada\u2019s absence of a *bona fide offering* defense, a UDRP-specific safeguard against overbroad claims, and procedural differences in panel composition (UDRP allows single- or three-member panels, absent in Canada). Canada\u2019s 30-day implementation wait period versus UDRP\u2019s 10-day timeline also affects dispute resolution efficiency, reflecting divergent balances between procedural rigor and expediency. These structural differences significantly influence procedural fairness and enforceability outcomes.\n\n---\n\nMALDCA Convergence Report: Canada vs UDRP\n============================================================\n\nMDCS Score:   0.7281  (moderate convergence)\nRaw Score:    0.7281\nWang Cosine:  0.6252  (section-level LaBSE baseline)\nFPR:          0.0000\nSeverity:     NONE\n\nDimension Breakdown:\n  Functional Equivalence  (w=0.35): 0.950  [high]\n  Procedural Similarity   (w=0.25): 0.300  [low]\n  Outcome Similarity      (w=0.20): 0.792  [high]\n  Conceptual Coverage     (w=0.10): 0.776  [high]\n  Normative Force         (w=0.10): 0.846  [high]\n\nKey Policy Divergences:\n  \u2022 Bona fide offering defense: present in UDRP, absent in Canada\n  \u2022 Single-member panel option: present in UDRP, absent in Canada\n  \u2022 Three-member panel option: present in UDRP, absent in Canada\n  \u2022 Implementation wait period: Canada=30 days vs UDRP=10 days\n\nKey Policy Convergences:\n  \u2713 Both require the UDRP three-element conjunctive test\n  \u2713 Both use administrative/arbitration panel proceedings\n  \u2713 Both offer domain transfer as a remedy\n  \u2713 Both offer domain cancellation as a remedy\n  \u2713 Both enumerate specific bad faith factors\n  \u2713 Both list legitimate interest defenses\n  \u2713 Both allow court appeal of panel decisions\n  \u2713 Both use a panel/arbitrator (not court) for decisions\n  \u2713 Both bind the domain registrar to implement decisions\n  \u2713 Both publish decisions publicly\n",
+    "errors": [],
+    "cache_hit": false,
+    "elapsed_seconds": 447.1
+  }
+]

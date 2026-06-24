@@ -1,0 +1,24 @@
+{
+  "n_pairs": 351,
+  "n_same_mechanism": 241,
+  "n_cross_mechanism": 110,
+  "correlations": {
+    "maldca_spearman_rho": 0.8225225258768281,
+    "maldca_pearson_r": 0.9050742387037487,
+    "labse_spearman_rho": 0.25946915667523424,
+    "labse_pearson_r": 0.2885232206789663,
+    "mdcs_raw_spearman_rho": 0.812712020767514
+  },
+  "kappa": {
+    "judge_vs_groundtruth": 0.7816824755092521,
+    "maldca_vs_judge": 0.8749356664951107,
+    "labse_vs_judge": 0.21316486651722033
+  },
+  "auc_vs_judge_labels": {
+    "maldca": 0.9903404049366783,
+    "labse": 0.6563281439057838
+  },
+  "mean_judge_same_mechanism": 0.9585062240663901,
+  "mean_judge_cross_mechanism": 0.12,
+  "mannwhitney_judge_p": 5.558747168007236e-66
+}

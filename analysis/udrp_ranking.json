@@ -1,0 +1,184 @@
+[
+  {
+    "rank": 1,
+    "country": "SaudiArabia",
+    "mdcs_vs_udrp": 0.8855,
+    "tier": "strong convergence",
+    "mechanism": "administrative"
+  },
+  {
+    "rank": 2,
+    "country": "Taiwan",
+    "mdcs_vs_udrp": 0.8748,
+    "tier": "strong convergence",
+    "mechanism": "administrative"
+  },
+  {
+    "rank": 3,
+    "country": "USA",
+    "mdcs_vs_udrp": 0.8746,
+    "tier": "strong convergence",
+    "mechanism": "administrative"
+  },
+  {
+    "rank": 4,
+    "country": "Australia",
+    "mdcs_vs_udrp": 0.8649,
+    "tier": "strong convergence",
+    "mechanism": "administrative"
+  },
+  {
+    "rank": 5,
+    "country": "UAE",
+    "mdcs_vs_udrp": 0.8647,
+    "tier": "strong convergence",
+    "mechanism": "administrative"
+  },
+  {
+    "rank": 6,
+    "country": "Malaysia",
+    "mdcs_vs_udrp": 0.8447,
+    "tier": "strong convergence",
+    "mechanism": "administrative"
+  },
+  {
+    "rank": 7,
+    "country": "SouthAfrica",
+    "mdcs_vs_udrp": 0.8357,
+    "tier": "strong convergence",
+    "mechanism": "administrative"
+  },
+  {
+    "rank": 8,
+    "country": "HongKong",
+    "mdcs_vs_udrp": 0.8334,
+    "tier": "strong convergence",
+    "mechanism": "administrative"
+  },
+  {
+    "rank": 9,
+    "country": "Ireland",
+    "mdcs_vs_udrp": 0.8181,
+    "tier": "strong convergence",
+    "mechanism": "administrative"
+  },
+  {
+    "rank": 10,
+    "country": "Serbia",
+    "mdcs_vs_udrp": 0.8118,
+    "tier": "strong convergence",
+    "mechanism": "administrative"
+  },
+  {
+    "rank": 11,
+    "country": "Turkey",
+    "mdcs_vs_udrp": 0.7864,
+    "tier": "moderate convergence",
+    "mechanism": "administrative"
+  },
+  {
+    "rank": 12,
+    "country": "Slovenia",
+    "mdcs_vs_udrp": 0.7843,
+    "tier": "moderate convergence",
+    "mechanism": "administrative"
+  },
+  {
+    "rank": 13,
+    "country": "India",
+    "mdcs_vs_udrp": 0.7675,
+    "tier": "moderate convergence",
+    "mechanism": "administrative"
+  },
+  {
+    "rank": 14,
+    "country": "Canada",
+    "mdcs_vs_udrp": 0.7324,
+    "tier": "moderate convergence",
+    "mechanism": "administrative"
+  },
+  {
+    "rank": 15,
+    "country": "Iceland",
+    "mdcs_vs_udrp": 0.7183,
+    "tier": "moderate convergence",
+    "mechanism": "administrative"
+  },
+  {
+    "rank": 16,
+    "country": "IsleOfMan",
+    "mdcs_vs_udrp": 0.7063,
+    "tier": "moderate convergence",
+    "mechanism": "administrative"
+  },
+  {
+    "rank": 17,
+    "country": "Netherlands",
+    "mdcs_vs_udrp": 0.7045,
+    "tier": "moderate convergence",
+    "mechanism": "administrative"
+  },
+  {
+    "rank": 18,
+    "country": "UK",
+    "mdcs_vs_udrp": 0.701,
+    "tier": "moderate convergence",
+    "mechanism": "administrative"
+  },
+  {
+    "rank": 19,
+    "country": "Switzerland",
+    "mdcs_vs_udrp": 0.691,
+    "tier": "moderate convergence",
+    "mechanism": "administrative"
+  },
+  {
+    "rank": 20,
+    "country": "Italy",
+    "mdcs_vs_udrp": 0.6726,
+    "tier": "moderate convergence",
+    "mechanism": "administrative"
+  },
+  {
+    "rank": 21,
+    "country": "Estonia",
+    "mdcs_vs_udrp": 0.5543,
+    "tier": "partial convergence",
+    "mechanism": "administrative"
+  },
+  {
+    "rank": 22,
+    "country": "Poland",
+    "mdcs_vs_udrp": 0.5163,
+    "tier": "partial convergence",
+    "mechanism": "judicial"
+  },
+  {
+    "rank": 23,
+    "country": "Kazakhstan",
+    "mdcs_vs_udrp": 0.3467,
+    "tier": "structural divergence",
+    "mechanism": "judicial"
+  },
+  {
+    "rank": 24,
+    "country": "Dominica",
+    "mdcs_vs_udrp": 0.2673,
+    "tier": "structural divergence",
+    "mechanism": "judicial"
+  },
+  {
+    "rank": 25,
+    "country": "Kuwait",
+    "mdcs_vs_udrp": 0.2618,
+    "tier": "structural divergence",
+    "mechanism": "judicial"
+  },
+  {
+    "rank": 26,
+    "country": "Vietnam",
+    "mdcs_vs_udrp": 0.1724,
+    "tier": "structural divergence",
+    "mechanism": "judicial"
+  }
+]
