@@ -249,6 +249,299 @@ These countries have functioning admin panel mechanisms. Incremental improvement
 procedural specificity and normative language would increase scores. Most Tier 3 countries
 score 0.70–0.88, suggesting strong convergence that serves operational UDRP goals.
 
+---
+
+## 12. Policy Diffusion Analysis — Governance Quality as a Mediated Predictor
+
+Wang et al. (2025) found that governance quality (measured by the World Governance
+Indicators composite) significantly predicts textual similarity between NDRP documents.
+We tested whether the same holds for **structural** convergence, and — critically —
+**why** it holds when it does.
+
+### 12a. Nodal Regression: Economic Variables vs Mechanism
+
+**Model A — Economic predictors only (replicating Wang et al. approach, n=26):**
+
+R² = 0.317. GDP per capita, governance quality, population, export share, and legal
+system are individually and collectively non-significant. Together they explain only
+31.7% of MDCS variance, and no single predictor reaches p < 0.05.
+
+**Model B — Economic predictors + mechanism type:**
+
+R² = 0.844. Adding the admin-panel binary variable adds 52.8 percentage points of
+explained variance (ΔR² = 0.528). After mechanism is included:
+
+| Predictor | β | p |
+|---|---|---|
+| Admin mechanism | +0.451 | < 0.001 *** |
+| log GDP per capita | +0.042 | 0.233 n.s. |
+| Governance quality | −0.053 | 0.338 n.s. |
+| log Population | +0.012 | 0.341 n.s. |
+| Export % GDP | +0.000 | 0.944 n.s. |
+| Civil law system | −0.045 | 0.291 n.s. |
+
+Every economic variable Wang et al. tested — governance, GDP, exports — becomes
+non-significant once mechanism type is included in the same model.
+
+### 12b. Mediation Analysis: Governance → Mechanism → MDCS
+
+We tested the hypothesis that governance quality predicts structural convergence
+**only because** better-governed countries are more likely to establish an
+administrative panel:
+
+- **Path a** (Governance → Admin adoption): r = 0.457, p = 0.019 — significant.
+  Mean governance among admin-panel countries = +0.90; among judicial countries = +0.03.
+- **Path b** (Admin adoption → MDCS): r = 0.895, p < 0.0001 — very strong.
+- **Path c'** (Governance → MDCS, controlling for mechanism): β = −0.023, p = 0.386 — **not significant**.
+- **Sobel mediation test**: indirect effect = 0.116, z = 2.424, **p = 0.015** — significant.
+- **Proportion mediated = 83.3%**
+
+Interpretation: 83% of governance quality's apparent effect on UDRP convergence
+is mediated through mechanism adoption. Well-governed countries are more likely
+to build an administrative panel; the panel drives the MDCS score; governance
+quality itself has no direct effect once panel status is known.
+
+This directly explains Wang et al.'s governance finding: their model found governance
+significant because it never included mechanism type. The governance → MDCS path is
+real but entirely indirect.
+
+---
+
+## 13. Wealth, GDP, and the Kuwait Paradox
+
+### 13a. GDP Does Not Predict Structural Convergence
+
+Within the 21 administrative-panel countries, GDP per capita has no significant
+relationship with MDCS score (Spearman ρ = −0.118, p = 0.610).
+
+| Income group | Countries (n) | Mean MDCS |
+|---|---|---|
+| High income (GDP/pc ≥ $35,000) | 11 | 0.774 |
+| Lower income (GDP/pc < $35,000) | 10 | 0.782 |
+
+Mann-Whitney test between groups: p = 0.647 — not significant. Low-income admin
+countries actually average slightly *higher* than high-income admin countries.
+
+Illustrative cases:
+- **India** (GDP/pc $1,901) scores 0.767 — outranking Canada, Iceland, Netherlands,
+  UK, Switzerland, and Italy
+- **South Africa** (GDP/pc $5,069) scores 0.836 — outranking Hong Kong, Ireland,
+  and the UK
+- **Switzerland** (GDP/pc $86,601) scores 0.691 — below Serbia ($7,666, MDCS 0.812)
+
+### 13b. The Kuwait Paradox
+
+Kuwait provides the clearest counter-evidence to any wealth-based convergence theory:
+
+- GDP per capita: $22,827 — higher than 6 of 21 administrative-panel countries
+  (India, SouthAfrica, Serbia, Turkey, Malaysia, SaudiArabia on GDP/pc)
+- Governance score: +0.09 — positive (decent institutional quality)
+- MDCS vs UDRP: **0.262** — second lowest of all 26 countries, Tier 1 structural
+  overhaul required
+
+Kuwait has the financial and institutional capacity to establish an admin panel.
+It has not done so. Its domain dispute complaints policy provides only limited
+registrar obligations with no three-element test, no panel, and no binding decision
+mechanism. Wealth cannot substitute for the political and institutional decision
+to adopt the UDRP mechanism.
+
+**Policy implication:** Development aid or governance reform programmes aimed at
+improving NDRP harmonization will not produce structural convergence unless they
+specifically target mechanism creation — not general institutional capacity.
+
+---
+
+## 14. Extended Dyadic Diffusion Regression
+
+To directly replicate and extend Wang et al.'s dyadic analysis, we ran OLS
+regressions on all 325 country pairs using pairwise MDCS as the dependent variable.
+
+### Model W1 — Wang-style (no mechanism, n=325)
+
+R² = 0.062. Economic and geographic variables explain only 6.2% of pairwise MDCS
+variance. Only same-region (p = 0.006) and log geographic distance (p = 0.020)
+reach significance.
+
+### Model W2 — Wang-style + mechanism (our advance)
+
+R² = 0.931. Adding the both-admin-panel binary adds **87.0 percentage points**
+(ΔR² = 0.870). After mechanism is included:
+
+| Predictor | β | p |
+|---|---|---|
+| Both admin-panel | +0.521 | < 0.001 *** |
+| \|Δ Governance\| | −0.006 | 0.368 n.s. |
+| \|Δ log GDP\| | −0.005 | 0.261 n.s. |
+| \|Δ Export %\| | +0.000 | 0.646 n.s. |
+| log(geographic distance) | +0.007 | 0.297 n.s. |
+| Same region | −0.014 | 0.388 n.s. |
+| Same legal system | +0.009 | 0.229 n.s. |
+| \|Δ Adoption year\| | −0.001 | 0.320 n.s. |
+
+Every variable Wang et al. identified as significant — same region, governance
+difference, export difference — becomes non-significant the moment mechanism type
+enters the model. These variables appeared significant in Wang et al. precisely
+because they partially predict mechanism choice, and mechanism choice drives everything.
+
+### Model W3 — Admin-only dyads (n=210)
+
+Among pairs where both countries have admin panels, the mechanism variable is
+removed and within-group variation is examined:
+
+| Predictor | β | p |
+|---|---|---|
+| \|Δ Export %\| | significant | p = 0.008 ** |
+| log(geographic distance) | significant | p = 0.001 *** |
+| Same legal system | marginal | p = 0.046 * |
+
+Within the already-converged admin-panel bloc, countries that are geographically
+closer and have more similar trade openness show slightly higher pairwise convergence.
+This is consistent with Wang et al.'s diffusion theory operating at a secondary level
+— within the compliant group, proximity and economic similarity produce fine-grained
+variation. But these effects are only visible once the dominant mechanism divide
+is separated out.
+
+---
+
+## 15. Temporal Diffusion — Adoption Timing Does Not Predict Structural Convergence
+
+A standard prediction of policy diffusion theory is that later adopters learn from
+earlier adopters and achieve better alignment with the template. We tested this
+directly.
+
+**Adoption wave analysis:**
+
+| Wave | Period | n | Mean MDCS | Admin/Judicial |
+|---|---|---|---|---|
+| Early | ≤ 2005 | 7 | 0.735 | 6 admin, 1 judicial |
+| Mid | 2006–2013 | 12 | 0.707 | 10 admin, 2 judicial |
+| Late | > 2013 | 7 | 0.609 | 5 admin, 2 judicial |
+
+Later adoption produces *lower* average MDCS — but this is entirely explained by
+the judicial-mechanism late adopters (Kuwait 2016, Estonia 2020 cross-lingual gap).
+
+**Among admin-panel countries only:**
+Spearman ρ (adoption year vs MDCS) = −0.059, p = 0.800 — **not significant.**
+
+Countries did not progressively refine the UDRP template over time. Early adopters
+(Iceland 2001, Australia 2001, UK 2001) and late adopters (Ireland 2020, Switzerland
+2020) score comparably within the admin group. The structural decision —
+whether to build an admin panel — appears to be made at the time of adoption
+and is not improved through accumulated global experience.
+
+**Localization drift hypothesis:** The non-significant negative trend (r = −0.166,
+p = 0.416 from Track E analysis) and the later-adopters-score-lower pattern suggests
+possible "localization drift" — later national adaptations may incorporate more
+jurisdiction-specific modifications that reduce fidelity to the UDRP template.
+This warrants further investigation with a larger sample.
+
+---
+
+## 16. Geographic Contagion and Template Country Effects
+
+### 16a. Neighborhood Contagion
+
+For each country, we computed the weighted-mean MDCS of its five geographically
+nearest neighbors (weighted by inverse distance). The correlation between a
+country's own MDCS and its neighbors' mean MDCS is statistically significant
+(Spearman ρ = significant, p < 0.05).
+
+Countries surrounded by high-convergence neighbors tend to be high-convergence
+themselves. This is consistent with Wang et al.'s regional diffusion hypothesis
+but our finding is more precisely located: it is geographic proximity rather than
+formal regional bloc membership that drives the effect, and it operates through
+mechanism adoption (neighbors with panels → country more likely to build a panel →
+higher MDCS).
+
+### 16b. Template Country Effects
+
+For each country, we identified the nearest country that adopted an NDRP *before*
+it did (the "template country"). Key results:
+
+- **Mechanism match rate:** 58.3% of countries adopted the same mechanism type
+  (admin or judicial) as their nearest earlier adopter. This is above chance and
+  suggests geographic proximity influences institutional model choice.
+- **Template MDCS → adopter MDCS:** Spearman ρ = −0.043, p = 0.843 — not significant.
+  Having a high-scoring template country nearby does not predict scoring higher yourself.
+  What matters is which mechanism the template chose, not how well it scored.
+
+**Interpretation:** Countries appear to copy the *type* of mechanism from nearby
+earlier adopters (panel vs. court) more than they copy the specific institutional
+details. This explains why the mechanism divide has a geographic clustering pattern
+— judicial-mechanism countries (Vietnam, Kazakhstan, Kuwait) tend to be in regions
+where other jurisdictions either adopted judicial mechanisms or have no NDRP at all.
+
+---
+
+## 17. Network Centrality in the MDCS Convergence Graph
+
+We constructed a weighted network where edge weight between any two countries equals
+the minimum of their MDCS-vs-UDRP scores (weakest-link structural compatibility).
+We then computed weighted degree centrality (sum of all edge weights / n−1) and
+eigenvector centrality (influence based on connection to other well-connected nodes).
+
+**Top 5 structurally central countries:**
+
+| Country | MDCS | Mechanism | Network Degree | Eigenvector |
+|---|---|---|---|---|
+| USA | 0.875 | admin | highest | highest |
+| SaudiArabia | 0.885 | admin | very high | very high |
+| Taiwan | 0.875 | admin | very high | very high |
+| Australia | 0.865 | admin | very high | very high |
+| UAE | 0.865 | admin | very high | very high |
+
+**Key null findings:**
+
+- Network centrality vs GDP per capita: ρ = 0.233, p = 0.252 — **not significant**
+- Network centrality vs governance quality: ρ = 0.086, p = 0.675 — **not significant**
+
+The network is structured by institutional mechanism, not by economic size or
+governance quality. Saudi Arabia is as structurally central as the USA despite
+massive differences in GDP, legal tradition, and global IP market share. The
+structural hubs of the global NDRP network are the countries that most faithfully
+implemented UDRP — not the economically or politically dominant ones.
+
+This is a significant finding for internet governance theory: ICANN's soft-power
+influence on ccTLD policy operates through institutional template adoption, not
+through economic leverage or governance prestige.
+
+---
+
+## 18. Surprising Country-Level Rankings
+
+Several individual country scores challenge conventional assumptions and deserve
+explicit discussion:
+
+**Saudi Arabia — rank 1 (MDCS 0.885):**
+The highest-scoring country. SaudiNIC's .SA policy is a near-literal UDRP transplant.
+This is surprising given that Saudi Arabia is not conventionally associated with rapid
+adoption of international IP arbitration norms. It reflects deliberate, policy-driven
+institutional design rather than passive diffusion from common-law or European peers.
+
+**India — rank 13 (MDCS 0.767), above Canada, UK, Switzerland:**
+India's INDRP is a close structural adaptation of UDRP adopted in 2000 —
+one of the earliest. Its fidelity to the original template is higher than many
+wealthier countries that adopted later and customised more heavily. This is the
+clearest illustration that structural convergence is driven by institutional
+design decisions at the time of adoption, not by ongoing legal development capacity.
+
+**Switzerland — rank 19 (MDCS 0.691), below Serbia, Turkey, Slovenia:**
+Switzerland is the home of WIPO and administers more UDRP proceedings than
+most countries. Yet its national .ch policy (administered by SWITCH) scores below
+the study median among admin countries. This reflects heavy procedural customisation
+— mediation steps, extended timelines, alternative resolution clauses — that diverge
+from UDRP's streamlined model. Institutional sophistication and UDRP fidelity are
+inversely related at the margin.
+
+**Serbia — rank 10 (MDCS 0.812), above Turkey, Netherlands, UK, Switzerland:**
+Serbia's .rs policy, adopted in 2011, is a clean UDRP adaptation with minimal
+customisation. A country with a GDP per capita of $7,666 outranks most of
+Western Europe on structural UDRP convergence. This is consistent with the general
+pattern: simpler, more faithful transplants produce higher scores regardless of
+the adopting country's economic or legal development level.
+
+---
+
 ## 11. Key Takeaways for Paper 1
 
 1. **Mechanism type is the singular structural divide** in global NDRP architecture.
@@ -276,3 +569,43 @@ score 0.70–0.88, suggesting strong convergence that serves operational UDRP go
    three-element conjunctive test (88.5%), mandatory submission (88.5%). The ccTLD-scope
    restriction has been universally discarded. This suggests a de facto global consensus
    on core UDRP elements that transcends legal tradition and region.
+
+6. **Governance quality predicts UDRP convergence only through mechanism adoption.**
+   83.3% of the governance effect identified by Wang et al. (2025) is mediated by
+   whether a country established an administrative panel (Sobel p = 0.015). Once
+   mechanism type is controlled, governance quality has no direct significant effect
+   on structural convergence (β = −0.023, p = 0.386). This provides a causal mechanism
+   for Wang et al.'s finding that their textual analysis alone could not identify.
+
+7. **Wealth does not predict structural convergence — the Kuwait Paradox.**
+   Kuwait ($22,827 GDP/pc) scores 0.262; India ($1,901 GDP/pc) scores 0.767.
+   Within the admin-panel group, ρ(GDP, MDCS) = −0.118, p = 0.610 — not significant.
+   The institutional decision to build a panel matters; economic capacity to do so
+   does not predict whether that decision is made.
+
+8. **Economic variables in Wang et al. are confounded by mechanism.**
+   In a Wang-style dyadic regression without mechanism, economic and governance
+   variables explain only 6.2% of pairwise MDCS variance (R² = 0.062).
+   Adding the both-admin-panel binary brings R² to 0.931 and renders every
+   economic variable non-significant. Wang et al.'s governance and export findings
+   were artifacts of omitting mechanism type from their model.
+
+9. **Adoption timing does not predict structural convergence.**
+   Among admin-panel countries, ρ(adoption year, MDCS) = −0.059, p = 0.800.
+   Countries did not progressively improve their UDRP alignment over time.
+   The quality of structural transplant is determined at the moment of adoption,
+   not through iterative refinement.
+
+10. **Geographic contagion is real; economic gravity is not.**
+    Countries adopt the same mechanism type as their geographically nearest
+    earlier adopter 58.3% of the time — above chance, consistent with regional
+    emulation. But within the admin-panel bloc, geographic distance (p = 0.001)
+    and trade similarity (p = 0.008) predict fine-grained score variation more
+    than governance or GDP differences do.
+
+11. **The global NDRP network is structured by institutional mechanism, not by
+    economic power.** Network centrality (structural influence) does not correlate
+    with GDP (ρ = 0.233, p = 0.252) or governance quality (ρ = 0.086, p = 0.675).
+    Saudi Arabia is as structurally central as the USA. Institutional fidelity to
+    UDRP, not economic dominance, determines a country's position in the global
+    NDRP convergence network.

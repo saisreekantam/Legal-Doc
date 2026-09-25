@@ -1,0 +1,202 @@
+{
+  "corpus": "/var/tmp/maldca/dp_corpus/corpus_manifest.json",
+  "n_documents": 12,
+  "n_provisions": 1967,
+  "n_statements": 2372,
+  "base_distance": 0.3,
+  "merge_to": 35,
+  "coder_stats": {
+    "provisions_seen": 1967,
+    "provisions_screened_out": 727,
+    "cache_hits": 968,
+    "llm_calls": 173,
+    "retries": 0,
+    "failures": 0,
+    "statements_repaired": 34,
+    "conformance_retries": 100,
+    "provisions_clean_first_try": 172,
+    "provisions_clean_after_retry": 38,
+    "provisions_with_residual_violations": 62,
+    "residual_violations": 88,
+    "retries_rejected_statement_loss": 3,
+    "malformed_statements": 0
+  },
+  "label": "adequacy",
+  "reference": "eu_gdpr",
+  "in_sample": {
+    "n_documents": 12,
+    "n_dimensions": 33,
+    "conformity": {
+      "auc": 0.7333333333333334,
+      "mean_positive": 0.2631,
+      "mean_negative": 0.1976,
+      "separation": 0.0655,
+      "n_scored": 11,
+      "per_document": [
+        {
+          "doc": "ch_fadp",
+          "conformity": 0.4116,
+          "label": 1,
+          "implemented": 16,
+          "of": 25
+        },
+        {
+          "doc": "in_dpdp2023",
+          "conformity": 0.3463,
+          "label": 0,
+          "implemented": 11,
+          "of": 25
+        },
+        {
+          "doc": "ca_pipeda",
+          "conformity": 0.3046,
+          "label": 1,
+          "implemented": 9,
+          "of": 25
+        },
+        {
+          "doc": "uy_ley18331",
+          "conformity": 0.2433,
+          "label": 1,
+          "implemented": 14,
+          "of": 25
+        },
+        {
+          "doc": "sa_pdpl",
+          "conformity": 0.2422,
+          "label": 0,
+          "implemented": 9,
+          "of": 25
+        },
+        {
+          "doc": "tr_kvkk",
+          "conformity": 0.2072,
+          "label": 0,
+          "implemented": 11,
+          "of": 25
+        },
+        {
+          "doc": "ar_ley25326",
+          "conformity": 0.1806,
+          "label": 1,
+          "implemented": 10,
+          "of": 25
+        },
+        {
+          "doc": "jp_appi",
+          "conformity": 0.1754,
+          "label": 1,
+          "implemented": 8,
+          "of": 25
+        },
+        {
+          "doc": "ph_dpa2012",
+          "conformity": 0.1727,
+          "label": 0,
+          "implemented": 6,
+          "of": 25
+        },
+        {
+          "doc": "cn_pipl",
+          "conformity": 0.162,
+          "label": 0,
+          "implemented": 5,
+          "of": 25
+        },
+        {
+          "doc": "br_lgpd",
+          "conformity": 0.0555,
+          "label": 0,
+          "implemented": 3,
+          "of": 25
+        }
+      ]
+    },
+    "convergence": {
+      "auc": 0.522,
+      "mean_same_label": 0.1647,
+      "mean_diff_label": 0.1286,
+      "separation": 0.0361,
+      "n_pairs": 55
+    }
+  },
+  "lodo": {
+    "n_folds": 11,
+    "auc": 0.4,
+    "mean_positive": 0.3593,
+    "mean_negative": 0.4023,
+    "separation": -0.043,
+    "per_document": [
+      {
+        "doc": "in_dpdp2023",
+        "conformity": 0.5719,
+        "label": 0,
+        "n_dimensions": 33
+      },
+      {
+        "doc": "tr_kvkk",
+        "conformity": 0.5169,
+        "label": 0,
+        "n_dimensions": 33
+      },
+      {
+        "doc": "ca_pipeda",
+        "conformity": 0.4736,
+        "label": 1,
+        "n_dimensions": 33
+      },
+      {
+        "doc": "ch_fadp",
+        "conformity": 0.4332,
+        "label": 1,
+        "n_dimensions": 34
+      },
+      {
+        "doc": "sa_pdpl",
+        "conformity": 0.4311,
+        "label": 0,
+        "n_dimensions": 33
+      },
+      {
+        "doc": "jp_appi",
+        "conformity": 0.4089,
+        "label": 1,
+        "n_dimensions": 33
+      },
+      {
+        "doc": "cn_pipl",
+        "conformity": 0.3506,
+        "label": 0,
+        "n_dimensions": 33
+      },
+      {
+        "doc": "ph_dpa2012",
+        "conformity": 0.3053,
+        "label": 0,
+        "n_dimensions": 32
+      },
+      {
+        "doc": "uy_ley18331",
+        "conformity": 0.2937,
+        "label": 1,
+        "n_dimensions": 33
+      },
+      {
+        "doc": "br_lgpd",
+        "conformity": 0.238,
+        "label": 0,
+        "n_dimensions": 33
+      },
+      {
+        "doc": "ar_ley25326",
+        "conformity": 0.187,
+        "label": 1,
+        "n_dimensions": 34
+      }
+    ]
+  },
+  "timings": {
+    "code": 4145.6,
+    "total": 4218.4
+  }
+}

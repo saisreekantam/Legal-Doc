@@ -1,0 +1,16 @@
+{
+  "nodal_model_A_r2": 0.3166944016896126,
+  "nodal_model_B_r2": 0.8443711293701098,
+  "delta_r2_mechanism": 0.5276767276804972,
+  "admin_only_r2": 0.5529677652518964,
+  "mediation_sobel_p": 0.015364574680024612,
+  "proportion_mediated": 0.8327429944772662,
+  "governance_admin_correlation": 0.45675786614973335,
+  "neighbor_contagion_rho": -0.6765811965811965,
+  "temporal_admin_rho": -0.05882478588180024,
+  "gdp_within_admin_rho": -0.11818181818181818,
+  "template_mechanism_match_rate": 0.5833333333333334,
+  "template_mdcs_rho": -0.04275767756005586,
+  "dyadic_wang_style_r2": 0.06155732819614246,
+  "dyadic_with_mechanism_r2": 0.9311428439212077
+}

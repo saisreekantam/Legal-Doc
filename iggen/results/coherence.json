@@ -1,0 +1,38 @@
+[
+  {
+    "n_dimensions": 162,
+    "n_statements": 1329,
+    "mean_intra_similarity": 0.6745,
+    "mean_nearest_other": 0.6851,
+    "mean_separation": -0.0106,
+    "weighted_separation": -0.0414,
+    "frac_clusters_negative_separation": 0.5988,
+    "mean_cluster_size": 8.2,
+    "key": "I+Bdir",
+    "distance": 0.45
+  },
+  {
+    "n_dimensions": 65,
+    "n_statements": 1813,
+    "mean_intra_similarity": 0.4624,
+    "mean_nearest_other": 0.6764,
+    "mean_separation": -0.214,
+    "weighted_separation": -0.3015,
+    "frac_clusters_negative_separation": 0.9692,
+    "mean_cluster_size": 27.89,
+    "key": "A+D+Cac+I",
+    "distance": 0.65
+  },
+  {
+    "n_dimensions": 50,
+    "n_statements": 1883,
+    "mean_intra_similarity": 0.463,
+    "mean_nearest_other": 0.6884,
+    "mean_separation": -0.2254,
+    "weighted_separation": -0.2923,
+    "frac_clusters_negative_separation": 1.0,
+    "mean_cluster_size": 37.66,
+    "key": "D+I+Bdir",
+    "distance": 0.65
+  }
+]

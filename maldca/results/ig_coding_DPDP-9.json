@@ -1,0 +1,173 @@
+{
+  "section_label": "DPDP-9",
+  "chunks": [
+    {
+      "chunk_id": "DPDP-9(1)",
+      "cross_references": [],
+      "cross_reference_relation": null,
+      "horizontal_nesting": null,
+      "statements": [
+        {
+          "statement_id": "DPDP-9(1).1",
+          "statement_type": "regulative",
+          "components": {
+            "A": "The Data Fiduciary",
+            "D": "shall",
+            "I": "obtain verifiable consent",
+            "Bdir": "of the parent of such child or the lawful guardian, as the case may be",
+            "Bind": "of the child or a person with disability who has a lawful guardian",
+            "Cac": "before processing any personal data",
+            "Cex": "in such manner as may be prescribed",
+            "O": null,
+            "E": null,
+            "F": null,
+            "P": null,
+            "M": null
+          },
+          "context_type": {
+            "Cac": "tmp",
+            "Cex": "met"
+          },
+          "notation": "A(The Data Fiduciary) D(shall) I(obtain verifiable consent) Bdir(of the parent of such child or the lawful guardian, as the case may be) Bind(of the child or a person with disability who has a lawful guardian) Cac(before processing any personal data) Cex(in such manner as may be prescribed)",
+          "reasoning": "The statement is regulative because it prescribes an action (obtaining verifiable consent) for a specific actor (the Data Fiduciary) using a deontic operator (shall). The Cac is 'before processing any personal data' because it activates the statement as a whole by setting a temporal condition. The Cex is 'in such manner as may be prescribed' because it qualifies how the action is executed, not whether it applies. The statement does not contain any constitutive elements, so it is not hybrid or constitutive.",
+          "confidence": "high"
+        }
+      ],
+      "source_text": "(1) The Data Fiduciary shall, before processing any personal data of a child or a person with disability who has a lawful guardian, obtain verifiable consent of the parent of such child or the lawful guardian, as the case may be, in such manner as may be prescribed.",
+      "validation_flags": []
+    },
+    {
+      "chunk_id": "DPDP-9(2)",
+      "cross_references": [],
+      "cross_reference_relation": null,
+      "horizontal_nesting": null,
+      "statements": [
+        {
+          "statement_id": "DPDP-9(2).1",
+          "statement_type": "regulative",
+          "components": {
+            "A": "A Data Fiduciary",
+            "D": "shall not",
+            "I": "undertake such processing of personal data",
+            "Bdir": "that is likely to cause any detrimental effect on the well-being of a child",
+            "Bind": null,
+            "Cac": null,
+            "Cex": null,
+            "O": null,
+            "E": null,
+            "F": null,
+            "P": null,
+            "M": null
+          },
+          "context_type": null,
+          "notation": "A(Data Fiduciary) D(shall not) I(undertake such processing of personal data) Bdir(that is likely to cause any detrimental effect on the well-being of a child)",
+          "reasoning": "The statement is regulative because it prescribes an action (or lack thereof) for an actor (A Data Fiduciary) using a deontic operator (shall not). The Aim is 'undertake such processing of personal data', and the direct object is 'that is likely to cause any detrimental effect on the well-being of a child'. There is no explicit context clause that qualifies or activates the statement, so Cac and Cex are null. The statement does not contain any consequences (O) or constitutive elements, so it is not hybrid or constitutive.",
+          "confidence": "high"
+        }
+      ],
+      "source_text": "(2) A Data Fiduciary shall not undertake such processing of personal data that is likely to cause any detrimental effect on the well-being of a child.",
+      "validation_flags": []
+    },
+    {
+      "chunk_id": "DPDP-9(3)",
+      "cross_references": [],
+      "cross_reference_relation": null,
+      "horizontal_nesting": null,
+      "statements": [
+        {
+          "statement_id": "DPDP-9(3).1",
+          "statement_type": "regulative",
+          "components": {
+            "A": "A Data Fiduciary",
+            "D": "shall not",
+            "I": "undertake",
+            "Bdir": "tracking or behavioural monitoring of children or targeted advertising directed at children",
+            "Bind": null,
+            "Cac": null,
+            "Cex": null,
+            "O": null,
+            "E": null,
+            "F": null,
+            "P": null,
+            "M": null
+          },
+          "context_type": null,
+          "notation": "A(A Data Fiduciary) D(shall not) I(undertake) Bdir(tracking or behavioural monitoring of children or targeted advertising directed at children)",
+          "reasoning": "The statement is regulative because it prescribes an action (or lack thereof) for an actor (A Data Fiduciary) using a deontic operator (shall not). The Aim is 'undertake', and the direct object is 'tracking or behavioural monitoring of children or targeted advertising directed at children'. There is no context clause that qualifies or activates the statement, so Cac and Cex are null. The statement does not contain any constitutive elements, so it is not constitutive or hybrid.",
+          "confidence": "high"
+        }
+      ],
+      "source_text": "(3) A Data Fiduciary shall not undertake tracking or behavioural monitoring of children or targeted advertising directed at children.",
+      "validation_flags": []
+    },
+    {
+      "chunk_id": "DPDP-9(4)",
+      "cross_references": [
+        "9(1)",
+        "9(3)"
+      ],
+      "cross_reference_relation": "exception",
+      "horizontal_nesting": null,
+      "statements": [
+        {
+          "statement_id": "DPDP-9(4).1",
+          "statement_type": "constitutive",
+          "components": {
+            "E": "the provisions of sub-sections (1) and (3)",
+            "F": "shall not be applicable",
+            "P": "to processing of personal data of a child by such classes of Data Fiduciaries or for such purposes, and subject to such conditions, as may be prescribed",
+            "M": null,
+            "Cac": null,
+            "Cex": null,
+            "O": null,
+            "A": null,
+            "D": null,
+            "I": null,
+            "Bdir": null,
+            "Bind": null
+          },
+          "context_type": null,
+          "notation": "E(the provisions of sub-sections (1) and (3)) F(shall not be applicable) P(to processing of personal data of a child by such classes of Data Fiduciaries or for such purposes, and subject to such conditions, as may be prescribed)",
+          "reasoning": "The statement is constitutive because it defines the scope and applicability of other provisions (sub-sections (1) and (3)) by stating under what conditions they do not apply. The 'shall not be applicable' is the constitutive function (F), and the conditions under which this applies are captured in P. There is no deontic or modal operator that would make this regulative. The cross-reference to sub-sections (1) and (3) is correctly identified as an exception, and the statement is clearly a single atomic statement.",
+          "confidence": "high"
+        }
+      ],
+      "source_text": "(4) The provisions of sub-sections (1) and (3) shall not be applicable to processing of personal data of a child by such classes of Data Fiduciaries or for such purposes, and subject to such conditions, as may be prescribed.",
+      "validation_flags": []
+    },
+    {
+      "chunk_id": "DPDP-9(5)",
+      "cross_references": [
+        "9(1)",
+        "9(3)"
+      ],
+      "cross_reference_relation": "exception",
+      "horizontal_nesting": null,
+      "statements": [
+        {
+          "statement_id": "DPDP-9(5).1",
+          "statement_type": "regulative",
+          "components": {
+            "A": "The Central Government",
+            "D": "may",
+            "I": "notify",
+            "Bdir": "for such processing by such Data Fiduciary the age above which that Data Fiduciary shall be exempt from the applicability of all or any of the obligations under sub-sections (1) and (3) in respect of processing by that Data Fiduciary as the notification may specify",
+            "Cac": "if satisfied that a Data Fiduciary has ensured that its processing of personal data of children is done in a manner that is verifiably safe",
+            "Cex": null,
+            "O": null,
+            "E": null,
+            "F": null,
+            "P": null,
+            "M": null
+          },
+          "context_type": "Cac: ste",
+          "notation": "A(The Central Government) D(may) I(notify) Bdir(for such processing by such Data Fiduciary the age above which that Data Fiduciary shall be exempt from the applicability of all or any of the obligations under sub-sections (1) and (3) in respect of processing by that Data Fiduciary as the notification may specify) Cac(if satisfied that a Data Fiduciary has ensured that its processing of personal data of children is done in a manner that is verifiably safe)",
+          "reasoning": "The statement is regulative because it prescribes an action (notify) by the Central Government, with a deontic operator 'may'. The Cac clause is an activation condition ('if satisfied...') that triggers the statement. The Bdir captures the object of the notification, which includes the exemption from obligations under sub-sections (1) and (3). The cross-reference to sub-sections (1) and (3) is correctly identified as an exception.",
+          "confidence": "high"
+        }
+      ],
+      "source_text": "(5) The Central Government may, if satisfied that a Data Fiduciary has ensured that its processing of personal data of children is done in a manner that is verifiably safe, notify for such processing by such Data Fiduciary the age above which that Data Fiduciary shall be exempt from the applicability of all or any of the obligations under sub-sections (1) and (3) in respect of processing by that Data Fiduciary as the notification may specify.",
+      "validation_flags": []
+    }
+  ]
+}

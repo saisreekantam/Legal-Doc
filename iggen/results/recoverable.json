@@ -1,0 +1,34 @@
+{
+  "model": "sentence-transformers/LaBSE",
+  "n_items": 2469,
+  "linear_probe": {
+    "accuracy": 0.7136,
+    "accuracy_std": 0.0094,
+    "auc": 0.7856,
+    "auc_std": 0.0352,
+    "majority_baseline": 0.6667
+  },
+  "projection": {
+    "n_heldout_pairs": 1378,
+    "ssr_raw_cosine": 0.5835,
+    "ssr_projected": 2.3136,
+    "by_type_raw": {
+      "actor_swap": 0.001532,
+      "condition_reorder": 0.040127,
+      "connective_flip": 0.005638,
+      "deontic_inverting": 0.008822,
+      "deontic_preserving": 0.005543,
+      "filler_insert": 0.03769,
+      "negation": 0.018214
+    },
+    "by_type_projected": {
+      "actor_swap": 0.001529,
+      "condition_reorder": 0.013038,
+      "connective_flip": 0.006099,
+      "deontic_inverting": 0.079883,
+      "deontic_preserving": 0.030001,
+      "filler_insert": 0.006843,
+      "negation": 0.010774
+    }
+  }
+}

@@ -1,0 +1,280 @@
+{
+  "reference": "eu_gdpr",
+  "label": "adequacy",
+  "label_source": "European Commission adequacy decisions, list current as of 2026; VERIFY against the Commission's own page before publishing, since decisions are reviewed every four years and can be granted or revoked.",
+  "n_documents": 14,
+  "n_missing": 16,
+  "documents": [
+    {
+      "id": "eu_gdpr",
+      "name": "European Union — GDPR 2016/679",
+      "adequacy": null,
+      "is_reference": true,
+      "chars": 216565,
+      "path": "/var/tmp/maldca/dp_corpus/text/eu_gdpr.txt"
+    },
+    {
+      "id": "ar_ley25326",
+      "name": "Argentina — Ley 25.326 de Protección de los Datos Personales",
+      "adequacy": 1,
+      "is_reference": false,
+      "chars": 39637,
+      "path": "/var/tmp/maldca/dp_corpus/text/ar_ley25326.txt"
+    },
+    {
+      "id": "ca_pipeda",
+      "name": "Canada — PIPEDA",
+      "adequacy": 1,
+      "is_reference": false,
+      "chars": 117263,
+      "path": "/var/tmp/maldca/dp_corpus/text/ca_pipeda.txt"
+    },
+    {
+      "id": "ch_fadp",
+      "name": "Switzerland — Federal Act on Data Protection",
+      "adequacy": 1,
+      "is_reference": false,
+      "chars": 62929,
+      "path": "/var/tmp/maldca/dp_corpus/text/ch_fadp.txt"
+    },
+    {
+      "id": "jp_appi",
+      "name": "Japan — Act on the Protection of Personal Information",
+      "adequacy": 1,
+      "is_reference": false,
+      "chars": 121137,
+      "path": "/var/tmp/maldca/dp_corpus/text/jp_appi.txt"
+    },
+    {
+      "id": "kr_pipa",
+      "name": "South Korea — Personal Information Protection Act",
+      "adequacy": 1,
+      "is_reference": false,
+      "chars": 133547,
+      "path": "/var/tmp/maldca/dp_corpus/text/kr_pipa.txt"
+    },
+    {
+      "id": "uy_ley18331",
+      "name": "Uruguay — Ley 18.331 de Protección de Datos Personales",
+      "adequacy": 1,
+      "is_reference": false,
+      "chars": 57151,
+      "path": "/var/tmp/maldca/dp_corpus/text/uy_ley18331.txt"
+    },
+    {
+      "id": "br_lgpd",
+      "name": "Brazil — Lei Geral de Proteção de Dados 13.709/2018",
+      "adequacy": 0,
+      "is_reference": false,
+      "chars": 87433,
+      "path": "/var/tmp/maldca/dp_corpus/text/br_lgpd.txt"
+    },
+    {
+      "id": "cn_pipl",
+      "name": "China — Personal Information Protection Law",
+      "adequacy": 0,
+      "is_reference": false,
+      "chars": 14790,
+      "path": "/var/tmp/maldca/dp_corpus/text/cn_pipl.txt"
+    },
+    {
+      "id": "in_dpdp2023",
+      "name": "India — Digital Personal Data Protection Act 2023",
+      "adequacy": 0,
+      "is_reference": false,
+      "chars": 63984,
+      "path": "/var/tmp/maldca/dp_corpus/text/in_dpdp2023.txt"
+    },
+    {
+      "id": "ph_dpa2012",
+      "name": "Philippines — Data Privacy Act of 2012",
+      "adequacy": 0,
+      "is_reference": false,
+      "chars": 51845,
+      "path": "/var/tmp/maldca/dp_corpus/text/ph_dpa2012.txt"
+    },
+    {
+      "id": "sa_pdpl",
+      "name": "Saudi Arabia — Personal Data Protection Law",
+      "adequacy": 0,
+      "is_reference": false,
+      "chars": 32990,
+      "path": "/var/tmp/maldca/dp_corpus/text/sa_pdpl.txt"
+    },
+    {
+      "id": "tr_kvkk",
+      "name": "Turkey — Law on Protection of Personal Data No. 6698",
+      "adequacy": 0,
+      "is_reference": false,
+      "chars": 56889,
+      "path": "/var/tmp/maldca/dp_corpus/text/tr_kvkk.txt"
+    },
+    {
+      "id": "za_popia",
+      "name": "South Africa — Protection of Personal Information Act 2013",
+      "adequacy": 0,
+      "is_reference": false,
+      "chars": 194224,
+      "path": "/var/tmp/maldca/dp_corpus/text/za_popia.txt"
+    }
+  ],
+  "missing": [
+    {
+      "id": "uk_dpa2018",
+      "name": "United Kingdom — Data Protection Act 2018",
+      "adequacy": 1,
+      "is_reference": false,
+      "urls": [
+        "https://www.legislation.gov.uk/ukpga/2018/12/contents/enacted",
+        "https://www.legislation.gov.uk/ukpga/2018/12/data.htm"
+      ]
+    },
+    {
+      "id": "nz_privacy2020",
+      "name": "New Zealand — Privacy Act 2020",
+      "adequacy": 1,
+      "is_reference": false,
+      "urls": [
+        "https://www.legislation.govt.nz/act/public/2020/0031/latest/whole.html",
+        "https://www.legislation.govt.nz/act/public/2020/0031/latest/DLM7862022.html"
+      ]
+    },
+    {
+      "id": "im_dpa2018",
+      "name": "Isle of Man — Data Protection Act 2018",
+      "adequacy": 1,
+      "is_reference": false,
+      "urls": [
+        "https://www.legislation.gov.im/cms/images/LEGISLATION/PRINCIPAL/2018/2018-0010/DataProtectionAct2018_1.pdf"
+      ]
+    },
+    {
+      "id": "il_ppl",
+      "name": "Israel — Protection of Privacy Law 5741-1981",
+      "adequacy": 1,
+      "is_reference": false,
+      "urls": [
+        "https://www.gov.il/BlobFolder/legalinfo/legal_2/en/PROTECTION_OF_PRIVACY_LAW.pdf"
+      ]
+    },
+    {
+      "id": "gg_dpl2017",
+      "name": "Guernsey — Data Protection (Bailiwick of Guernsey) Law 2017",
+      "adequacy": 1,
+      "is_reference": false,
+      "urls": [
+        "https://www.guernseylegalresources.gg/article/162769/Data-Protection-Bailiwick-of-Guernsey-Law-2017"
+      ]
+    },
+    {
+      "id": "je_dpl2018",
+      "name": "Jersey — Data Protection (Jersey) Law 2018",
+      "adequacy": 1,
+      "is_reference": false,
+      "urls": [
+        "https://www.jerseylaw.je/laws/current/l_3_2018"
+      ]
+    },
+    {
+      "id": "ng_ndpa2023",
+      "name": "Nigeria — Nigeria Data Protection Act 2023",
+      "adequacy": 0,
+      "is_reference": false,
+      "urls": [
+        "https://ndpc.gov.ng/files/Nigeria_Data_Protection_Act_2023.pdf",
+        "https://placng.org/i/wp-content/uploads/2023/06/Nigeria-Data-Protection-Act-2023.pdf"
+      ]
+    },
+    {
+      "id": "ke_dpa2019",
+      "name": "Kenya — Data Protection Act 2019",
+      "adequacy": 0,
+      "is_reference": false,
+      "urls": [
+        "https://www.odpc.go.ke/wp-content/uploads/2023/03/DataProtectionAct2019.pdf",
+        "https://new.kenyalaw.org/akn/ke/act/2019/24/eng@2019-11-08"
+      ]
+    },
+    {
+      "id": "th_pdpa",
+      "name": "Thailand — Personal Data Protection Act 2019",
+      "adequacy": 0,
+      "is_reference": false,
+      "urls": [
+        "https://www.pdpc.or.th/wp-content/uploads/2022/02/PDPA-English.pdf"
+      ]
+    },
+    {
+      "id": "sg_pdpa",
+      "name": "Singapore — Personal Data Protection Act 2012",
+      "adequacy": 0,
+      "is_reference": false,
+      "urls": [
+        "https://sso.agc.gov.sg/Act/PDPA2012?WholeDoc=1",
+        "https://sso.agc.gov.sg/Act/PDPA2012"
+      ]
+    },
+    {
+      "id": "au_privacy1988",
+      "name": "Australia — Privacy Act 1988",
+      "adequacy": 0,
+      "is_reference": false,
+      "urls": [
+        "https://www.legislation.gov.au/C2004A03712/latest/text",
+        "https://www.legislation.gov.au/C2004A03712/latest/downloads"
+      ]
+    },
+    {
+      "id": "id_pdp2022",
+      "name": "Indonesia — Personal Data Protection Law 27/2022",
+      "adequacy": 0,
+      "is_reference": false,
+      "urls": [
+        "https://peraturan.bpk.go.id/Download/298059/UU%20Nomor%2027%20Tahun%202022.pdf",
+        "https://jdih.setneg.go.id/Produk"
+      ]
+    },
+    {
+      "id": "my_pdpa2010",
+      "name": "Malaysia — Personal Data Protection Act 2010",
+      "adequacy": 0,
+      "is_reference": false,
+      "urls": [
+        "https://www.pdp.gov.my/jpdpv2/assets/2019/09/Personal-Data-Protection-Act-2010.pdf",
+        "https://www.kkd.gov.my/pdf/Personal-Data-Protection-Act-2010.pdf"
+      ]
+    },
+    {
+      "id": "gh_dpa2012",
+      "name": "Ghana — Data Protection Act 2012",
+      "adequacy": 0,
+      "is_reference": false,
+      "urls": [
+        "https://nita.gov.gh/theevooc/2017/12/Data-Protection-Act-2012-Act-843.pdf",
+        "https://www.dataprotection.org.gh/data-protection/data-protection-acts-2012"
+      ]
+    },
+    {
+      "id": "ug_dppa2019",
+      "name": "Uganda — Data Protection and Privacy Act 2019",
+      "adequacy": 0,
+      "is_reference": false,
+      "urls": [
+        "https://ict.go.ug/wp-content/uploads/2019/09/Data-Protection-and-Privacy-Act-2019.pdf",
+        "https://ict.go.ug/wp-content/uploads/2019/03/Data-Protection-and-Privacy-Act-2019.pdf"
+      ]
+    },
+    {
+      "id": "qa_pdppl",
+      "name": "Qatar — Personal Data Privacy Protection Law 13/2016",
+      "adequacy": 0,
+      "is_reference": false,
+      "urls": [
+        "https://www.cra.gov.qa/en/document/law-no-13-of-2016-on-personal-data-privacy-protection",
+        "https://www.motc.gov.qa/sites/default/files/documents/Data%20Protection%20Law%20English.pdf"
+      ]
+    }
+  ],
+  "too_small": [],
+  "unregistered_files": []
+}

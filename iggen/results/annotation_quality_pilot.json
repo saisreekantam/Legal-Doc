@@ -1,0 +1,175 @@
+{
+  "n_provisions_scored": 13,
+  "n_gold_statements": 15,
+  "n_predicted_statements": 14,
+  "n_aligned": 13,
+  "segmentation": {
+    "precision": 0.9286,
+    "recall": 0.8667,
+    "f1": 0.8966
+  },
+  "statement_type_accuracy": 1.0,
+  "partial_f1_min": 0.5,
+  "per_component": {
+    "A": {
+      "name": "Attributes (actor)",
+      "exact": {
+        "precision": 0.75,
+        "recall": 0.9,
+        "f1": 0.8182,
+        "tp": 9,
+        "fp": 3,
+        "fn": 1
+      },
+      "partial": {
+        "precision": 0.75,
+        "recall": 0.9,
+        "f1": 0.8182,
+        "tp": 9,
+        "fp": 3,
+        "fn": 1
+      },
+      "agreed_absent": 0
+    },
+    "D": {
+      "name": "Deontic",
+      "exact": {
+        "precision": 0.9167,
+        "recall": 0.9167,
+        "f1": 0.9167,
+        "tp": 11,
+        "fp": 1,
+        "fn": 1
+      },
+      "partial": {
+        "precision": 0.9167,
+        "recall": 0.9167,
+        "f1": 0.9167,
+        "tp": 11,
+        "fp": 1,
+        "fn": 1
+      },
+      "agreed_absent": 0
+    },
+    "I": {
+      "name": "Aim (action)",
+      "exact": {
+        "precision": 0.3333,
+        "recall": 0.3077,
+        "f1": 0.32,
+        "tp": 4,
+        "fp": 8,
+        "fn": 9
+      },
+      "partial": {
+        "precision": 0.5833,
+        "recall": 0.5385,
+        "f1": 0.56,
+        "tp": 7,
+        "fp": 5,
+        "fn": 6
+      },
+      "agreed_absent": 0
+    },
+    "Bdir": {
+      "name": "Direct Object",
+      "exact": {
+        "precision": 0.5714,
+        "recall": 0.3333,
+        "f1": 0.4211,
+        "tp": 4,
+        "fp": 3,
+        "fn": 8
+      },
+      "partial": {
+        "precision": 0.7143,
+        "recall": 0.4167,
+        "f1": 0.5263,
+        "tp": 5,
+        "fp": 2,
+        "fn": 7
+      },
+      "agreed_absent": 1
+    },
+    "Bind": {
+      "name": "Indirect Object",
+      "exact": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 3,
+        "fn": 2
+      },
+      "partial": {
+        "precision": 0.3333,
+        "recall": 0.5,
+        "f1": 0.4,
+        "tp": 1,
+        "fp": 2,
+        "fn": 1
+      },
+      "agreed_absent": 9
+    },
+    "Cac": {
+      "name": "Activation Condition",
+      "exact": {
+        "precision": 1.0,
+        "recall": 0.7778,
+        "f1": 0.875,
+        "tp": 7,
+        "fp": 0,
+        "fn": 2
+      },
+      "partial": {
+        "precision": 1.0,
+        "recall": 0.7778,
+        "f1": 0.875,
+        "tp": 7,
+        "fp": 0,
+        "fn": 2
+      },
+      "agreed_absent": 5
+    },
+    "Cex": {
+      "name": "Execution Constraint",
+      "exact": {
+        "precision": 1.0,
+        "recall": 0.1818,
+        "f1": 0.3077,
+        "tp": 2,
+        "fp": 0,
+        "fn": 9
+      },
+      "partial": {
+        "precision": 1.0,
+        "recall": 0.1818,
+        "f1": 0.3077,
+        "tp": 2,
+        "fp": 0,
+        "fn": 9
+      },
+      "agreed_absent": 2
+    },
+    "O": {
+      "name": "Or else (consequence)",
+      "exact": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 2,
+        "fn": 0
+      },
+      "partial": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1": 0.0,
+        "tp": 0,
+        "fp": 2,
+        "fn": 0
+      },
+      "agreed_absent": 11
+    }
+  }
+}

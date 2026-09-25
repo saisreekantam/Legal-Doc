@@ -1,0 +1,4191 @@
+Please note that most Acts are published in English and another South African
+official language. Currently we only have capacity to publish the English versions.
+This means that this document will only contain even numbered pages as the other
+language is printed on uneven numbered pages.
+Government Gazette
+REPUBLIC OF SOUTH AFRICA
+Vol. 581 Cape Town 26 November 2013 No. 37067
+THE PRESIDENCY
+No. 912 26 November 2013
+It is hereby notified that the President has assented to the following Act,
+which is hereby published for general information:–
+No. 4 of 2013: Protection of Personal Information Act, 2013.
+AIDS HELPLINE: 0800-123-22 Prevention is the cure
+
+2 No. 37067 GOVERNMENT GAZETTE, 26 November 2013
+Act No. 4 of 2013 Protection of Personal Information Act, 2013
+GENERALEXPLANATORYNOTE:
+[ ] Wordsinboldtypeinsquarebracketsindicateomissionsfrom
+existingenactments.
+Words underlined with a solid line indicate insertions in
+existingenactments.
+(English text signed by the President)
+(Assented to 19 November 2013)
+ACT
+Topromotetheprotectionofpersonalinformationprocessedbypublicandprivate
+bodies; to introduce certain conditions so as to establish minimum requirements
+fortheprocessingofpersonalinformation;toprovidefortheestablishmentofan
+Information Regulator to exercise certain powers and to perform certain duties
+andfunctionsintermsofthisActandthePromotionofAccesstoInformationAct,
+2000; to provide for the issuing of codes of conduct; to provide for the rights of
+personsregardingunsolicitedelectroniccommunicationsandautomateddecision
+making; to regulate the flow of personal information across the borders of the
+Republic;andtoprovideformattersconnectedtherewith.
+PREAMBLE
+RECOGNISINGTHAT—
+● section14oftheConstitutionoftheRepublicofSouthAfrica,1996,providesthat
+everyonehastherighttoprivacy;
+● the right to privacy includes a right to protection against the unlawful collection,
+retention,disseminationanduseofpersonalinformation;
+● theStatemustrespect,protect,promoteandfulfiltherightsintheBillofRights;
+ANDBEARINGINMINDTHAT—
+● consonantwiththeconstitutionalvaluesofdemocracyandopenness,theneedfor
+economic and social progress, within the framework of the information society,
+requirestheremovalofunnecessaryimpedimentstothefreeflowofinformation,
+includingpersonalinformation;
+ANDINORDERTO—
+● regulate, in harmony with international standards, the processing of personal
+informationbypublicandprivatebodiesinamannerthatgiveseffecttotheright
+toprivacysubjecttojustifiablelimitationsthatareaimedatprotectingotherrights
+andimportantinterests,
+
+4 No. 37067 GOVERNMENT GAZETTE, 26 November 2013
+Act No. 4 of 2013 Protection of Personal Information Act, 2013
+4
+PARLIAMENToftheRepublicofSouthAfricathereforeenacts,asfollows:—
+CONTENTSOFACT
+CHAPTER1
+DEFINITIONSANDPURPOSE 5
+1. Definitions
+2. PurposeofAct
+CHAPTER2
+APPLICATIONPROVISIONS
+3. ApplicationandinterpretationofAct 10
+4. Lawfulprocessingofpersonalinformation
+5. Rightsofdatasubjects
+6. Exclusions
+7. Exclusionforjournalistic,literaryorartisticpurposes
+CHAPTER3 15
+CONDITIONSFORLAWFULPROCESSINGOFPERSONALINFORMATION
+PartA
+Processingofpersonalinformationingeneral
+Condition1
+Accountability 20
+8. Responsiblepartytoensureconditionsforlawfulprocessing
+Condition2
+Processinglimitation
+9. Lawfulnessofprocessing
+10. Minimality 25
+11. Consent,justificationandobjection
+12. Collectiondirectlyfromdatasubject
+Condition3
+Purposespecification
+13. Collectionforspecificpurpose 30
+14. Retentionandrestrictionofrecords
+Condition4
+Furtherprocessinglimitation
+15. Furtherprocessingtobecompatiblewithpurposeofcollection
+Condition5 35
+Informationquality
+16. Qualityofinformation
+
+6 No. 37067 GOVERNMENT GAZETTE, 26 November 2013
+Act No. 4 of 2013 Protection of Personal Information Act, 2013
+6
+Condition6
+Openness
+17. Documentation
+18. Notificationtodatasubjectwhencollectingpersonalinformation
+Condition7 5
+Securitysafeguards
+19. Securitymeasuresonintegrityandconfidentialityofpersonalinformation
+20. Informationprocessedbyoperatororpersonactingunderauthority
+21. Securitymeasuresregardinginformationprocessedbyoperator
+22. Notificationofsecuritycompromises 10
+Condition8
+Datasubjectparticipation
+23. Accesstopersonalinformation
+24. Correctionofpersonalinformation
+25. Mannerofaccess 15
+PartB
+Processingofspecialpersonalinformation
+26. Prohibitiononprocessingofspecialpersonalinformation
+27. Generalauthorisationconcerningspecialpersonalinformation
+28. Authorisationconcerningdatasubject’sreligiousorphilosophicalbeliefs 20
+29. Authorisationconcerningdatasubject’sraceorethnicorigin
+30. Authorisationconcerningdatasubject’stradeunionmembership
+31. Authorisationconcerningdatasubject’spoliticalpersuasion
+32. Authorisationconcerningdatasubject’shealthorsexlife
+33. Authorisation concerning data subject’s criminal behaviour or biometric 25
+information
+PartC
+Processingofpersonalinformationofchildren
+34. Prohibitiononprocessingpersonalinformationofchildren
+35. Generalauthorisationconcerningpersonalinformationofchildren 30
+CHAPTER4
+EXEMPTIONFROMCONDITIONSFORPROCESSINGOF
+PERSONALINFORMATION
+36. General
+37. Regulatormayexemptprocessingofpersonalinformation 35
+38. Exemptioninrespectofcertainfunctions
+CHAPTER5
+SUPERVISION
+PartA
+InformationRegulator 40
+39. EstablishmentofInformationRegulator
+40. Powers,dutiesandfunctionsofRegulator
+
+8 No. 37067 GOVERNMENT GAZETTE, 26 November 2013
+Act No. 4 of 2013 Protection of Personal Information Act, 2013
+8
+41. Appointment,termofofficeandremovalofmembersofRegulator
+42. Vacancies
+43. Powers,dutiesandfunctionsofChairpersonandothermembers
+44. Regulatortohaveregardtocertainmatters
+45. Conflictofinterest 5
+46. Remuneration,allowances,benefitsandprivilegesofmembers
+47. Staff
+48. Powers,dutiesandfunctionsofchiefexecutiveofficer
+49. CommitteesofRegulator
+50. EstablishmentofEnforcementCommittee 10
+51. MeetingsofRegulator
+52. Funds
+53. ProtectionofRegulator
+54. Dutyofconfidentiality
+PartB 15
+InformationOfficer
+55. DutiesandresponsibilitiesofInformationOfficer
+56. Designationanddelegationofdeputyinformationofficers
+CHAPTER6
+PRIORAUTHORISATION 20
+PriorAuthorisation
+57. Processingsubjecttopriorauthorisation
+58. Responsible party to notify Regulator if processing is subject to prior
+authorisation
+59. Failuretonotifyprocessingsubjecttopriorauthorisation 25
+CHAPTER7
+CODESOFCONDUCT
+60. Issuingofcodesofconduct
+61. Processforissuingcodesofconduct
+62. Notification,availabilityandcommencementofcodeofconduct 30
+63. Procedurefordealingwithcomplaints
+64. Amendmentandrevocationofcodesofconduct
+65. Guidelinesaboutcodesofconduct
+66. Registerofapprovedcodesofconduct
+67. Reviewofoperationofapprovedcodeofconduct 35
+68. Effectoffailuretocomplywithcodeofconduct
+CHAPTER8
+RIGHTSOFDATASUBJECTSREGARDINGDIRECTMARKETING
+BYMEANSOFUNSOLICITEDELECTRONICCOMMUNICATIONS,
+DIRECTORIESANDAUTOMATEDDECISIONMAKING 40
+69. Directmarketingbymeansofunsolicitedelectroniccommunications
+70. Directories
+71. Automateddecisionmaking
+
+10 No. 37067 GOVERNMENT GAZETTE, 26 November 2013
+Act No. 4 of 2013 Protection of Personal Information Act, 2013
+10
+CHAPTER9
+TRANSBORDERINFORMATIONFLOWS
+72. TransfersofpersonalinformationoutsideRepublic
+CHAPTER10
+ENFORCEMENT 5
+73. Interferencewithprotectionofpersonalinformationofdatasubject
+74. Complaints
+75. ModeofcomplaintstoRegulator
+76. Actiononreceiptofcomplaint
+77. Regulatormaydecidetotakenoactiononcomplaint 10
+78. Referralofcomplainttoregulatorybody
+79. Pre-investigationproceedingsofRegulator
+80. Settlementofcomplaints
+81. InvestigationproceedingsofRegulator
+82. Issueofwarrants 15
+83. Requirementsforissuingofwarrant
+84. Executionofwarrants
+85. Mattersexemptfromsearchandseizure
+86. Communicationbetweenlegaladviserandclientexempt
+87. Objectiontosearchandseizure 20
+88. Returnofwarrants
+89. Assessment
+90. Informationnotice
+91. Partiestobeinformedofresultofassessment
+92. MattersreferredtoEnforcementCommittee 25
+93. FunctionsofEnforcementCommittee
+94. Partiestobeinformedofdevelopmentsduringandresultofinvestigation
+95. Enforcementnotice
+96. Cancellationofenforcementnotice
+97. Rightofappeal 30
+98. Considerationofappeal
+99. Civilremedies
+CHAPTER11
+OFFENCES,PENALTIESANDADMINISTRATIVEFINES
+100. ObstructionofRegulator 35
+101. Breachofconfidentiality
+102. Obstructionofexecutionofwarrant
+103. Failuretocomplywithenforcementorinformationnotices
+104. Offencesbywitnesses
+105. Unlawfulactsbyresponsiblepartyinconnectionwithaccountnumber 40
+106. Unlawfulactsbythirdpartiesinconnectionwithaccountnumber
+107. Penalties
+108. Magistrate’sCourtjurisdictiontoimposepenalties
+109. Administrativefines
+CHAPTER12 45
+GENERALPROVISIONS
+110. Amendmentoflaws
+111. Fees
+112. Regulations
+113. Procedureformakingregulations 50
+114. Transitionalarrangements
+115. Shorttitleandcommencement
+
+12 No. 37067 GOVERNMENT GAZETTE, 26 November 2013
+Act No. 4 of 2013 Protection of Personal Information Act, 2013
+12
+SCHEDULE
+Lawsamendedbysection110
+CHAPTER1
+DEFINITIONSANDPURPOSE
+Definitions 5
+1.InthisAct,unlessthecontextindicatesotherwise—
+‘‘biometrics’’ means a technique of personal identification that is based on
+physical, physiological or behavioural characterisation including blood typing,
+fingerprinting,DNAanalysis,retinalscanningandvoicerecognition;
+‘‘child’’ means a natural person under the age of 18 years who is not legally 10
+competent, without the assistance of a competent person, to take any action or
+decisioninrespectofanymatterconcerninghim-orherself;
+‘‘codeofconduct’’meansacodeofconductissuedintermsofChapter7;
+‘‘competentperson’’meansanypersonwhoislegallycompetenttoconsenttoany
+actionordecisionbeingtakeninrespectofanymatterconcerningachild; 15
+‘‘consent’’meansanyvoluntary,specificandinformedexpressionofwillinterms
+ofwhichpermissionisgivenfortheprocessingofpersonalinformation;
+‘‘Constitution’’meanstheConstitutionoftheRepublicofSouthAfrica,1996;
+‘‘datasubject’’meansthepersontowhompersonalinformationrelates;
+‘‘de-identify’’,inrelationtopersonalinformationofadatasubject,meanstodelete 20
+anyinformationthat—
+(a) identifiesthedatasubject;
+(b) canbeusedormanipulatedbyareasonablyforeseeablemethodtoidentifythe
+datasubject;or
+(c) can be linked by a reasonably foreseeable method to other information that 25
+identifiesthedatasubject,
+and‘‘de-identified’’hasacorrespondingmeaning;
+‘‘directmarketing’’meanstoapproachadatasubject,eitherinpersonorbymail
+orelectroniccommunication,forthedirectorindirectpurposeof—
+(a) promotingorofferingtosupply,intheordinarycourseofbusiness,anygoods 30
+orservicestothedatasubject;or
+(b) requestingthedatasubjecttomakeadonationofanykindforanyreason;
+‘‘electroniccommunication’’meansanytext,voice,soundorimagemessagesent
+overanelectroniccommunicationsnetworkwhichisstoredinthenetworkorinthe
+recipient’sterminalequipmentuntilitiscollectedbytherecipient; 35
+‘‘enforcementnotice’’meansanoticeissuedintermsofsection95;
+‘‘filing system’’ means any structured set of personal information, whether
+centralised,decentralisedordispersedonafunctionalorgeographicalbasis,which
+isaccessibleaccordingtospecificcriteria;
+‘‘informationmatchingprogramme’’meansthecomparison,whethermanually 40
+or by means of any electronic or other device, of any document that contains
+personalinformationabouttenormoredatasubjectswithoneormoredocuments
+thatcontainpersonalinformationoftenormoredatasubjects,forthepurposeof
+producingorverifyinginformationthatmaybeusedforthepurposeoftakingany
+actioninregardtoanidentifiabledatasubject; 45
+‘‘informationofficer’’of,orinrelationto,a—
+(a) public body means an information officer or deputy information officer as
+contemplatedintermsofsection1or17;or
+(b) privatebodymeanstheheadofaprivatebodyascontemplatedinsection1,
+ofthePromotionofAccesstoInformationAct; 50
+‘‘Minister’’ means the Cabinet member responsible for the administration of
+justice;
+‘‘operator’’meansapersonwhoprocessespersonalinformationforaresponsible
+partyintermsofacontractormandate,withoutcomingunderthedirectauthority
+ofthatparty; 55
+‘‘person’’meansanaturalpersonorajuristicperson;
+
+14 No. 37067 GOVERNMENT GAZETTE, 26 November 2013
+Act No. 4 of 2013 Protection of Personal Information Act, 2013
+14
+‘‘personal information’’ means information relating to an identifiable, living,
+naturalperson,andwhereitisapplicable,anidentifiable,existingjuristicperson,
+including,butnotlimitedto—
+(a) information relating to the race, gender, sex, pregnancy, marital status,
+national, ethnic or social origin, colour, sexual orientation, age, physical or 5
+mental health, well-being, disability, religion, conscience, belief, culture,
+languageandbirthoftheperson;
+(b) information relating to the education or the medical, financial, criminal or
+employmenthistoryoftheperson;
+(c) anyidentifyingnumber,symbol,e-mailaddress,physicaladdress,telephone 10
+number,locationinformation,onlineidentifierorotherparticularassignment
+totheperson;
+(d) thebiometricinformationoftheperson;
+(e) thepersonalopinions,viewsorpreferencesoftheperson;
+(f) correspondencesentbythepersonthatisimplicitlyorexplicitlyofaprivate 15
+orconfidentialnatureorfurthercorrespondencethatwouldrevealthecontents
+oftheoriginalcorrespondence;
+(g) theviewsoropinionsofanotherindividualabouttheperson;and
+(h) thenameofthepersonifitappearswithotherpersonalinformationrelatingto
+the person or if the disclosure of the name itself would reveal information 20
+abouttheperson;
+‘‘prescribed’’meansprescribedbyregulationorbyacodeofconduct;
+‘‘privatebody’’means—
+(a) a natural person who carries or has carried on any trade, business or
+profession,butonlyinsuchcapacity; 25
+(b) apartnershipwhichcarriesorhascarriedonanytrade,businessorprofession;
+or
+(c) anyformerorexistingjuristicperson,butexcludesapublicbody;
+‘‘processing’’meansanyoperationoractivityoranysetofoperations,whetheror
+notbyautomaticmeans,concerningpersonalinformation,including— 30
+(a) thecollection,receipt,recording,organisation,collation,storage,updatingor
+modification,retrieval,alteration,consultationoruse;
+(b) dissemination by means of transmission, distribution or making available in
+anyotherform;or
+(c) merging,linking,aswellasrestriction,degradation,erasureordestructionof 35
+information;
+‘‘professional legal adviser’’ means any legally qualified person, whether in
+privatepracticeornot,wholawfullyprovidesaclient,athisorheroritsrequest,
+withindependent,confidentiallegaladvice;
+‘‘Promotion ofAccess to InformationAct’’ means the Promotion ofAccess to 40
+InformationAct,2000(ActNo.2of2000);
+‘‘publicbody’’means—
+(a) anydepartmentofstateoradministrationinthenationalorprovincialsphere
+ofgovernmentoranymunicipalityinthelocalsphereofgovernment;or
+(b) anyotherfunctionaryorinstitutionwhen— 45
+(i) exercisingapowerorperformingadutyintermsoftheConstitutionor
+aprovincialconstitution;or
+(ii) exercisingapublicpowerorperformingapublicfunctionintermsofany
+legislation;
+‘‘publicrecord’’meansarecordthatisaccessibleinthepublicdomainandwhich 50
+isinthepossessionoforunderthecontrolofapublicbody,whetherornotitwas
+createdbythatpublicbody;
+‘‘record’’meansanyrecordedinformation—
+(a) regardlessofformormedium,includinganyofthefollowing:
+(i) Writingonanymaterial; 55
+(ii) informationproduced,recordedorstoredbymeansofanytape-recorder,
+computer equipment, whether hardware or software or both, or other
+device, and any material subsequently derived from information so
+produced,recordedorstored;
+(iii) label, marking or other writing that identifies or describes any thing of 60
+whichitformspart,ortowhichitisattachedbyanymeans;
+(iv) book,map,plan,graphordrawing;
+
+16 No. 37067 GOVERNMENT GAZETTE, 26 November 2013
+Act No. 4 of 2013 Protection of Personal Information Act, 2013
+16
+(v) photograph, film, negative, tape or other device in which one or more
+visualimagesareembodiedsoastobecapable,withorwithouttheaid
+ofsomeotherequipment,ofbeingreproduced;
+(b) inthepossessionorunderthecontrolofaresponsibleparty;
+(c) whetherornotitwascreatedbyaresponsibleparty;and 5
+(d) regardlessofwhenitcameintoexistence;
+‘‘Regulator’’meanstheInformationRegulatorestablishedintermsofsection39;
+‘‘re-identify’’, in relation to personal information of a data subject, means to
+resurrectanyinformationthathasbeende-identified,that—
+(a) identifiesthedatasubject; 10
+(b) canbeusedormanipulatedbyareasonablyforeseeablemethodtoidentifythe
+datasubject;or
+(c) can be linked by a reasonably foreseeable method to other information that
+identifiesthedatasubject,
+and‘‘re-identified’’hasacorrespondingmeaning; 15
+‘‘Republic’’meanstheRepublicofSouthAfrica;
+‘‘responsible party’’ means a public or private body or any other person which,
+alone or in conjunction with others, determines the purpose of and means for
+processingpersonalinformation;
+‘‘restriction’’meanstowithholdfromcirculation,useorpublicationanypersonal 20
+information that forms part of a filing system, but not to delete or destroy such
+information;
+‘‘special personal information’’ means personal information as referred to in
+section26;
+‘‘thisAct’’includesanyregulationorcodeofconductmadeunderthisAct;and 25
+‘‘uniqueidentifier’’meansanyidentifierthatisassignedtoadatasubjectandis
+usedbyaresponsiblepartyforthepurposesoftheoperationsofthatresponsible
+party and that uniquely identifies that data subject in relation to that responsible
+party.
+PurposeofAct 30
+2.ThepurposeofthisActisto—
+(a) give effect to the constitutional right to privacy, by safeguarding personal
+information when processed by a responsible party, subject to justifiable
+limitationsthatareaimedat—
+(i) balancingtherighttoprivacyagainstotherrights,particularlytheright 35
+ofaccesstoinformation;and
+(ii) protecting important interests, including the free flow of information
+withintheRepublicandacrossinternationalborders;
+(b) regulate the manner in which personal information may be processed, by
+establishing conditions, in harmony with international standards, that 40
+prescribe the minimum threshold requirements for the lawful processing of
+personalinformation;
+(c) providepersonswithrightsandremediestoprotecttheirpersonalinformation
+fromprocessingthatisnotinaccordancewiththisAct;and
+(d) establishvoluntaryandcompulsorymeasures,includingtheestablishmentof 45
+anInformationRegulator,toensurerespectforandtopromote,enforceand
+fulfiltherightsprotectedbythisAct.
+CHAPTER2
+APPLICATIONPROVISIONS
+ApplicationandinterpretationofAct 50
+3.(1)ThisActappliestotheprocessingofpersonalinformation—
+
+GOVERNMENT GAZETTE, 26 November 2013 No. 37067 17
+Wet op Beskerming van Persoonlike Inligting, 2013 Wet No. 4 van 2013
+17
+(c) samesmelting, koppeling, asook inperking, degradasie, uitwissing of
+vernietigingvaninligting;
+‘‘Reguleerder’’dieInligtingsreguleerderingevolgeartikel39ingestel;
+‘‘rekord’’enigeopgetekendeinligting—
+(a) ongeagvormofmedium,metinbegripvanenigevandievolgende: 5
+(i) Skrifopenigemateriaal;
+(ii) inligting geproduseer, opgeteken of gestoor by wyse van enige
+bandopnemer, rekenaartoerusting, hetsy hardeware of sagteware of
+beide, of ander toestel, en enige materiaal vervolgens verkry uit die
+inligtingaldusgeproduseer,opgetekenofgestoor; 10
+(iii) etiket,merk,ofanderskrifwatenigevoorwerpwaarvanditdeeluitmaak,
+ofwaaraanditopenigewysegehegis,identifiseerofbeskryf;
+(iv) boek,kaart,plan,grafiekoftekening;
+(v) foto, film, negatief, band of ander toestel waarin een of meer visuele
+beelde vervat is sodat dit geskik is, met of sonder die hulp van ander 15
+toerusting,virreproduksie;
+(b) indiebesitofonderdiebeheervan’nverantwoordelikeparty;
+(c) hetsyditdeurdieverantwoordelikepartygeskepisaldannie;en
+(d) ongeagwanneerdittotstandgekomhet;
+‘‘Republiek’’dieRepubliekvanSuid-Afrika; 20
+‘‘spesialepersoonlikeinligting’’persoonlikeinligtingsoosbyartikel26bedoel;
+‘‘toestemming’’enigevrywillige,bepaaldeeningeligtewilsuitdrukkingingevolge
+waarvanverloftotdieprosesseringvanpersoonlikeinligtinggegeeword;
+‘‘unieke identifiseerder’’ enige identifiseerder wat aan ’n datasubjek toegewys
+wordenwatdeur’nverantwoordelikepartyvirdoeleindesvandiebedrywighede 25
+van daardie verantwoordelike party gebruik word en waarmee daardie
+verantwoordelikepartydiedatasubjekopuniekewyseidentifiseer;
+‘‘verantwoordelikeparty’’’nopenbareofprivaatliggaamofenigeanderpersoon
+wat, eiehandig of in samewerking met andere, die oogmerk van en middele van
+prosesseringvanpersoonlikeinligtingbepaal; 30
+‘‘voorgeskryf’’voorgeskryfbyregulasieofby’ngedragskode;en
+‘‘Wet op Bevordering vanToegang tot Inligting’’ dieWet op Bevordering van
+ToegangtotInligting,2000(WetNo.2van2000).
+OogmerkvanWet
+2.DieoogmerkvanhierdieWetisom— 35
+(a) gevolg te gee aan die grondwetlike reg op privaatheid, deur persoonlike
+inligtingtebeskermwanneerditdeur’nverantwoordelikepartygeprosesseer
+word,onderhewigaanregverdigbarebeperkingswatgerigisopdie—
+(i) balanseringvandieregopprivaatheidteenooranderregte,inbesonder
+dieregoptoegangtotinligting;en 40
+(ii) beskermingvanbelangrikebelange,metinbegripvandievryevloeivan
+inligtingbinnedieRepubliekenoorinternasionalegrense;
+(b) die wyse waarop persoonlike inligting geprosesseer mag word, te reguleer
+deur voorwaardes, in harmonie met internasionale standaarde, te vestig wat
+die minimum vereistes vir die regmatige prosessering van persoonlike 45
+inligtingvoorskryf;
+(c) personevanregteenremediestevoorsienteneindehulpersoonlikeinligting
+teen prosessering wat nie in ooreenstemming met hierdie Wet is nie, te
+beskerm;en
+(d) vrywillige en verpligte maatreëls, met inbegrip van die instelling van ’n 50
+Inligtingsreguleerder, in te stel, ten einde respek vir, en die bevordering,
+afdwinging en verwesenliking van, die regte wat in hierdie Wet beskerm
+word,teverseker.
+HOOFSTUK2
+TOEPASSINGSBEPALINGS 55
+ToepassingenuitlegvanWet
+3.(1)HierdieWetisvantoepassingopdieprosesseringvanpersoonlikeinligting—
+
+18 No. 37067 GOVERNMENT GAZETTE, 26 November 2013
+Act No. 4 of 2013 Protection of Personal Information Act, 2013
+18
+(a) enteredinarecordbyorforaresponsiblepartybymakinguseofautomated
+ornon-automatedmeans:Providedthatwhentherecordedpersonalinforma-
+tionisprocessedbynon-automatedmeans,itformspartofafilingsystemor
+isintendedtoformpartthereof;and
+(b) wheretheresponsiblepartyis— 5
+(i) domiciledintheRepublic;or
+(ii) not domiciled in the Republic, but makes use of automated or
+non-automatedmeansintheRepublic,unlessthosemeansareusedonly
+toforwardpersonalinformationthroughtheRepublic.
+(2)(a)ThisActapplies,subjecttoparagraph(b),totheexclusionofanyprovisionof 10
+any other legislation that regulates the processing of personal information and that is
+materiallyinconsistentwithanobject,oraspecificprovision,ofthisAct.
+(b) If any other legislation provides for conditions for the lawful processing of
+personal information that are more extensive than those set out in Chapter 3, the
+extensiveconditionsprevail. 15
+(3)ThisActmustbeinterpretedinamannerthat—
+(a) giveseffecttothepurposeoftheActsetoutinsection2;and
+(b) doesnotpreventanypublicorprivatebodyfromexercisingorperformingits
+powers,dutiesandfunctionsintermsofthelawasfarassuchpowers,duties
+and functions relate to the processing of personal information and such 20
+processingisinaccordancewiththisActoranyotherlegislation,asreferred
+toinsubsection(2),thatregulatestheprocessingofpersonalinformation.
+(4) ‘‘Automated means’’, for the purposes of this section, means any equipment
+capableofoperatingautomaticallyinresponsetoinstructionsgivenforthepurposeof
+processinginformation. 25
+Lawfulprocessingofpersonalinformation
+4. (1) The conditions for the lawful processing of personal information by or for a
+responsiblepartyarethefollowing:
+(a) ‘‘Accountability’’,asreferredtoinsection8;
+(b) ‘‘Processinglimitation’’,asreferredtoinsections9to12; 30
+(c) ‘‘Purposespecification’’,asreferredtoinsections13and14;
+(d) ‘‘Furtherprocessinglimitation’’,asreferredtoinsection15;
+(e) ‘‘Informationquality’’,asreferredtoinsection16;
+(f) ‘‘Openness’’,asreferredtoinsections17and18;
+(g) ‘‘Securitysafeguards’’,asreferredtoinsections19to22;and 35
+(h) ‘‘Datasubjectparticipation’’,asreferredtoinsections23to25.
+(2) The conditions, as referred to in subsection (1), are not applicable to the
+processingofpersonalinformationtotheextentthatsuchprocessingis—
+(a) excluded,intermsofsection6or7,fromtheoperationofthisAct;or
+(b) exempted in terms of section 37 or 38, from one or more of the conditions 40
+concernedinrelationtosuchprocessing.
+(3)Theprocessingofthespecialpersonalinformationofadatasubjectisprohibited
+intermsofsection26,unlessthe—
+(a) provisionsofsections27to33areapplicable;or
+(b) Regulatorhasgrantedanauthorisationintermsofsection27(2), 45
+in which case, subject to section 37 or 38, the conditions for the lawful processing of
+personalinformationasreferredtoinChapter3mustbecompliedwith.
+(4) The processing of the personal information of a child is prohibited in terms of
+section34,unlessthe—
+(a) provisionsofsection35(1)areapplicable;or 50
+(b) Regulatorhasgrantedanauthorisationintermsofsection35(2),
+inwhichcase,subjecttosection37,theconditionsforthelawfulprocessingofpersonal
+informationasreferredtoinChapter3mustbecompliedwith.
+(5)Theprocessingofthespecialpersonalinformationofachildisprohibitedinterms
+ofsections26and34unlesstheprovisionsofsections27and35areapplicableinwhich 55
+
+20 No. 37067 GOVERNMENT GAZETTE, 26 November 2013
+Act No. 4 of 2013 Protection of Personal Information Act, 2013
+20
+case, subject to section 37, the conditions for the lawful processing of personal
+informationasreferredtoinChapter3mustbecompliedwith.
+(6) The conditions for the lawful processing of personal information by or for a
+responsible party for the purpose of direct marketing by any means are reflected in
+Chapter 3, read with section 69 insofar as that section relates to direct marketing by 5
+meansofunsolicitedelectroniccommunications.
+(7)Sections60to68provideforthedevelopment,inappropriatecircumstances,of
+codesofconductforpurposesofclarifyinghowtheconditionsreferredtoinsubsection
+(1),subjecttoanyexemptionswhichmayhavebeengrantedintermsofsection37,are
+tobeapplied,oraretobecompliedwithwithinaparticularsector. 10
+Rightsofdatasubjects
+5.Adatasubjecthastherighttohavehis,heroritspersonalinformationprocessedin
+accordance with the conditions for the lawful processing of personal information as
+referredtoinChapter3,includingtheright—
+(a) tobenotifiedthat— 15
+(i) personalinformationabouthim,heroritisbeingcollectedasprovided
+forintermsofsection18;or
+(ii) his,heroritspersonalinformationhasbeenaccessedoracquiredbyan
+unauthorisedpersonasprovidedforintermsofsection22;
+(b) to establish whether a responsible party holds personal information of that 20
+data subject and to request access to his, her or its personal information as
+providedforintermsofsection23;
+(c) torequest,wherenecessary,thecorrection,destructionordeletionofhis,her
+oritspersonalinformationasprovidedforintermsofsection24;
+(d) toobject,onreasonablegroundsrelatingtohis,heroritsparticularsituation 25
+to the processing of his, her or its personal information as provided for in
+termsofsection11(3)(a);
+(e) toobjecttotheprocessingofhis,heroritspersonalinformation—
+(i) atanytimeforpurposesofdirectmarketingintermsofsection11(3)(b);
+or 30
+(ii) intermsofsection69(3)(c);
+(f) nottohavehis,heroritspersonalinformationprocessedforpurposesofdirect
+marketing by means of unsolicited electronic communications except as
+referredtoinsection69(1);
+(g) not to be subject, under certain circumstances, to a decision which is based 35
+solely on the basis of the automated processing of his, her or its personal
+information intended to provide a profile of such person as provided for in
+termsofsection71;
+(h) tosubmitacomplainttotheRegulatorregardingtheallegedinterferencewith
+theprotectionofthepersonalinformationofanydatasubjectortosubmita 40
+complainttotheRegulatorinrespectofadeterminationofanadjudicatoras
+providedforintermsofsection74;and
+(i) to institute civil proceedings regarding the alleged interference with the
+protectionofhis,heroritspersonalinformationasprovidedforinsection99.
+Exclusions 45
+6.(1)ThisActdoesnotapplytotheprocessingofpersonalinformation—
+(a) inthecourseofapurelypersonalorhouseholdactivity;
+(b) thathasbeende-identifiedtotheextentthatitcannotbere-identifiedagain;
+(c) byoronbehalfofapublicbody—
+(i) which involves national security, including activities that are aimed at 50
+assisting in the identification of the financing of terrorist and related
+activities,defenceorpublicsafety;or
+
+22 No. 37067 GOVERNMENT GAZETTE, 26 November 2013
+Act No. 4 of 2013 Protection of Personal Information Act, 2013
+22
+(ii) thepurposeofwhichistheprevention,detection,includingassistancein
+the identification of the proceeds of unlawful activities and the
+combating of money laundering activities, investigation or proof of
+offences, the prosecution of offenders or the execution of sentences or
+securitymeasures, 5
+totheextentthatadequatesafeguardshavebeenestablishedinlegislationfor
+theprotectionofsuchpersonalinformation;
+(d) bytheCabinetanditscommitteesortheExecutiveCouncilofaprovince;or
+(e) relating to the judicial functions of a court referred to in section 166 of the
+Constitution. 10
+(2) ‘‘Terrorist and related activities’’, for purposes of subsection (1)(c), means
+those activities referred to in section 4 of the Protection of Constitutional Democracy
+againstTerroristandRelatedActivitiesAct,2004(ActNo.33of2004).
+Exclusionforjournalistic,literaryorartisticpurposes
+7.(1)ThisActdoesnotapplytotheprocessingofpersonalinformationsolelyforthe 15
+purposeofjournalistic,literaryorartisticexpressiontotheextentthatsuchanexclusion
+isnecessarytoreconcile,asamatterofpublicinterest,therighttoprivacywiththeright
+tofreedomofexpression.
+(2) Where a responsible party who processes personal information for exclusively
+journalisticpurposesis,byvirtueofoffice,employmentorprofession,subjecttoacode 20
+ofethicsthatprovidesadequatesafeguardsfortheprotectionofpersonalinformation,
+such code will apply to the processing concerned to the exclusion of thisAct and any
+allegedinterferencewiththeprotectionofthepersonalinformationofadatasubjectthat
+mayariseasaresultofsuchprocessingmustbeadjudicatedasprovidedforintermsof
+thatcode. 25
+(3) In the event that a dispute may arise in respect of whether adequate safeguards
+have been provided for in a code as required in terms of subsection (2) or not, regard
+maybehadto—
+(a) thespecialimportanceofthepublicinterestinfreedomofexpression;
+(b) domesticandinternationalstandardsbalancingthe— 30
+(i) publicinterestinallowingforthefreeflowofinformationtothepublic
+throughthemediainrecognitionoftherightofthepublictobeinformed;
+and
+(ii) publicinterestinsafeguardingtheprotectionofpersonalinformationof
+datasubjects; 35
+(c) theneedtosecuretheintegrityofpersonalinformation;
+(d) domesticandinternationalstandardsofprofessionalintegrityforjournalists;
+and
+(e) thenatureandambitofself-regulatoryformsofsupervisionprovidedbythe
+profession. 40
+CHAPTER3
+CONDITIONSFORLAWFULPROCESSINGOFPERSONALINFORMATION
+PartA
+Processingofpersonalinformationingeneral
+Condition1 45
+Accountability
+Responsiblepartytoensureconditionsforlawfulprocessing
+8.TheresponsiblepartymustensurethattheconditionssetoutinthisChapter,andall
+the measures that give effect to such conditions, are complied with at the time of the
+
+24 No. 37067 GOVERNMENT GAZETTE, 26 November 2013
+Act No. 4 of 2013 Protection of Personal Information Act, 2013
+24
+determination of the purpose and means of the processing and during the processing
+itself.
+Condition2
+Processinglimitation
+Lawfulnessofprocessing 5
+9.Personalinformationmustbeprocessed—
+(a) lawfully;and
+(b) inareasonablemannerthatdoesnotinfringetheprivacyofthedatasubject.
+Minimality
+10.Personalinformationmayonlybeprocessedif,giventhepurposeforwhichitis 10
+processed,itisadequate,relevantandnotexcessive.
+Consent,justificationandobjection
+11.(1)Personalinformationmayonlybeprocessedif—
+(a) the data subject or a competent person where the data subject is a child
+consentstotheprocessing; 15
+(b) processingisnecessarytocarryoutactionsfortheconclusionorperformance
+ofacontracttowhichthedatasubjectisparty;
+(c) processing complies with an obligation imposed by law on the responsible
+party;
+(d) processingprotectsalegitimateinterestofthedatasubject; 20
+(e) processingisnecessaryfortheproperperformanceofapubliclawdutybya
+publicbody;or
+(f) processingisnecessaryforpursuingthelegitimateinterestsoftheresponsible
+partyorofathirdpartytowhomtheinformationissupplied.
+(2) (a) The responsible party bears the burden of proof for the data subject’s or 25
+competentperson’sconsentasreferredtoinsubsection(1)(a).
+(b) The data subject or competent person may withdraw his, her or its consent, as
+referred to in subsection (1)(a), at any time: Provided that the lawfulness of the
+processingofpersonalinformationbeforesuchwithdrawalortheprocessingofpersonal
+informationintermsofsubsection(1)(b)to(f)willnotbeaffected. 30
+(3)Adatasubjectmayobject,atanytime,totheprocessingofpersonalinformation—
+(a) in terms of subsection (1)(d) to (f), in the prescribed manner, on reasonable
+grounds relating to his, her or its particular situation, unless legislation
+providesforsuchprocessing;or
+(b) for purposes of direct marketing other than direct marketing by means of 35
+unsolicitedelectroniccommunicationsasreferredtoinsection69.
+(4)Ifadatasubjecthasobjectedtotheprocessingofpersonalinformationintermsof
+subsection(3),theresponsiblepartymaynolongerprocessthepersonalinformation.
+Collectiondirectlyfromdatasubject
+12.(1)Personalinformationmustbecollecteddirectlyfromthedatasubject,except 40
+asotherwiseprovidedforinsubsection(2).
+(2)Itisnotnecessarytocomplywithsubsection(1)if—
+(a) the information is contained in or derived from a public record or has
+deliberatelybeenmadepublicbythedatasubject;
+(b) the data subject or a competent person where the data subject is a child has 45
+consentedtothecollectionoftheinformationfromanothersource;
+
+26 No. 37067 GOVERNMENT GAZETTE, 26 November 2013
+Act No. 4 of 2013 Protection of Personal Information Act, 2013
+26
+(c) collection of the information from another source would not prejudice a
+legitimateinterestofthedatasubject;
+(d) collectionoftheinformationfromanothersourceisnecessary—
+(i) to avoid prejudice to the maintenance of the law by any public body,
+including the prevention, detection, investigation, prosecution and 5
+punishmentofoffences;
+(ii) to comply with an obligation imposed by law or to enforce legislation
+concerningthecollectionofrevenueasdefinedinsection1oftheSouth
+AfricanRevenueServiceAct,1997(ActNo.34of1997);
+(iii) for the conduct of proceedings in any court or tribunal that have 10
+commencedorarereasonablycontemplated;
+(iv) intheinterestsofnationalsecurity;or
+(v) tomaintainthelegitimateinterestsoftheresponsiblepartyorofathird
+partytowhomtheinformationissupplied;
+(e) compliancewouldprejudicealawfulpurposeofthecollection;or 15
+(f) complianceisnotreasonablypracticableinthecircumstancesoftheparticular
+case.
+Condition3
+Purposespecification
+Collectionforspecificpurpose 20
+13. (1) Personal information must be collected for a specific, explicitly defined and
+lawfulpurposerelatedtoafunctionoractivityoftheresponsibleparty.
+(2) Steps must be taken in accordance with section 18(1) to ensure that the data
+subjectisawareofthepurposeofthecollectionoftheinformationunlesstheprovisions
+ofsection18(4)areapplicable. 25
+Retentionandrestrictionofrecords
+14.(1)Subjecttosubsections(2)and(3),recordsofpersonalinformationmustnotbe
+retained any longer than is necessary for achieving the purpose for which the
+informationwascollectedorsubsequentlyprocessed,unless—
+(a) retentionoftherecordisrequiredorauthorisedbylaw; 30
+(b) the responsible party reasonably requires the record for lawful purposes
+relatedtoitsfunctionsoractivities;
+(c) retentionoftherecordisrequiredbyacontractbetweenthepartiesthereto;or
+(d) the data subject or a competent person where the data subject is a child has
+consentedtotheretentionoftherecord. 35
+(2) Records of personal information may be retained for periods in excess of those
+contemplated in subsection (1) for historical, statistical or research purposes if the
+responsiblepartyhasestablishedappropriatesafeguardsagainsttherecordsbeingused
+foranyotherpurposes.
+(3)Aresponsiblepartythathasusedarecordofpersonalinformationofadatasubject 40
+tomakeadecisionaboutthedatasubject,must—
+(a) retaintherecordforsuchperiodasmayberequiredorprescribedbylawora
+codeofconduct;or
+(b) ifthereisnolaworcodeofconductprescribingaretentionperiod,retainthe
+recordforaperiodwhichwillaffordthedatasubjectareasonableopportunity, 45
+taking all considerations relating to the use of the personal information into
+account,torequestaccesstotherecord.
+(4)Aresponsible party must destroy or delete a record of personal information or
+de-identifyitassoonasreasonablypracticableaftertheresponsiblepartyisnolonger
+authorisedtoretaintherecordintermsofsubsection(1)or(2). 50
+
+28 No. 37067 GOVERNMENT GAZETTE, 26 November 2013
+Act No. 4 of 2013 Protection of Personal Information Act, 2013
+28
+(5) The destruction or deletion of a record of personal information in terms of
+subsection(4)mustbedoneinamannerthatpreventsitsreconstructioninanintelligible
+form.
+(6)Theresponsiblepartymustrestrictprocessingofpersonalinformationif—
+(a) its accuracy is contested by the data subject, for a period enabling the 5
+responsiblepartytoverifytheaccuracyoftheinformation;
+(b) theresponsiblepartynolongerneedsthepersonalinformationforachieving
+the purpose for which the information was collected or subsequently
+processed,butithastobemaintainedforpurposesofproof;
+(c) the processing is unlawful and the data subject opposes its destruction or 10
+deletionandrequeststherestrictionofitsuseinstead;or
+(d) thedatasubjectrequeststotransmitthepersonaldataintoanotherautomated
+processingsystem.
+(7) Personal information referred to in subsection (6) may, with the exception of
+storage,onlybeprocessedforpurposesofproof,orwiththedatasubject’sconsent,or 15
+withtheconsentofacompetentpersoninrespectofachild,orfortheprotectionofthe
+rightsofanothernaturalorlegalpersonorifsuchprocessingisinthepublicinterest.
+(8)Whereprocessingofpersonalinformationisrestrictedpursuanttosubsection(6),
+the responsible party must inform the data subject before lifting the restriction on
+processing. 20
+Condition4
+Furtherprocessinglimitation
+Furtherprocessingtobecompatiblewithpurposeofcollection
+15. (1) Further processing of personal information must be in accordance or
+compatiblewiththepurposeforwhichitwascollectedintermsofsection13. 25
+(2)Toassesswhetherfurtherprocessingiscompatiblewiththepurposeofcollection,
+theresponsiblepartymusttakeaccountof—
+(a) the relationship between the purpose of the intended further processing and
+thepurposeforwhichtheinformationhasbeencollected;
+(b) thenatureoftheinformationconcerned; 30
+(c) theconsequencesoftheintendedfurtherprocessingforthedatasubject;
+(d) themannerinwhichtheinformationhasbeencollected;and
+(e) anycontractualrightsandobligationsbetweentheparties.
+(3) The further processing of personal information is not incompatible with the
+purposeofcollectionif— 35
+(a) the data subject or a competent person where the data subject is a child has
+consentedtothefurtherprocessingoftheinformation;
+(b) the information is available in or derived from a public record or has
+deliberatelybeenmadepublicbythedatasubject;
+(c) furtherprocessingisnecessary— 40
+(i) to avoid prejudice to the maintenance of the law by any public body
+including the prevention, detection, investigation, prosecution and
+punishmentofoffences;
+(ii) to comply with an obligation imposed by law or to enforce legislation
+concerningthecollectionofrevenueasdefinedinsection1oftheSouth 45
+AfricanRevenueServiceAct,1997(ActNo.34of1997);
+(iii) for the conduct of proceedings in any court or tribunal that have
+commencedorarereasonablycontemplated;or
+(iv) intheinterestsofnationalsecurity;
+(d) thefurtherprocessingoftheinformationisnecessarytopreventormitigatea 50
+seriousandimminentthreatto—
+(i) publichealthorpublicsafety;or
+(ii) thelifeorhealthofthedatasubjectoranotherindividual;
+
+30 No. 37067 GOVERNMENT GAZETTE, 26 November 2013
+Act No. 4 of 2013 Protection of Personal Information Act, 2013
+30
+(e) theinformationisusedforhistorical,statisticalorresearchpurposesandthe
+responsiblepartyensuresthatthefurtherprocessingiscarriedoutsolelyfor
+suchpurposesandwillnotbepublishedinanidentifiableform;or
+(f) thefurtherprocessingoftheinformationisinaccordancewithanexemption
+grantedundersection37. 5
+Condition5
+Informationquality
+Qualityofinformation
+16.(1)Aresponsiblepartymusttakereasonablypracticablestepstoensurethatthe
+personal information is complete, accurate, not misleading and updated where 10
+necessary.
+(2)Intakingthestepsreferredtoinsubsection(1),theresponsiblepartymusthave
+regardtothepurposeforwhichpersonalinformationiscollectedorfurtherprocessed.
+Condition6
+Openness 15
+Documentation
+17.Aresponsiblepartymustmaintainthedocumentationofallprocessingoperations
+underitsresponsibilityasreferredtoinsection14or51ofthePromotionofAccessto
+InformationAct.
+Notificationtodatasubjectwhencollectingpersonalinformation 20
+18.(1)Ifpersonalinformationiscollected,theresponsiblepartymusttakereasonably
+practicablestepstoensurethatthedatasubjectisawareof—
+(a) the information being collected and where the information is not collected
+fromthedatasubject,thesourcefromwhichitiscollected;
+(b) thenameandaddressoftheresponsibleparty; 25
+(c) thepurposeforwhichtheinformationisbeingcollected;
+(d) whetherornotthesupplyoftheinformationbythatdatasubjectisvoluntary
+ormandatory;
+(e) theconsequencesoffailuretoprovidetheinformation;
+(f) anyparticularlawauthorisingorrequiringthecollectionoftheinformation; 30
+(g) the fact that, where applicable, the responsible party intends to transfer the
+information to a third country or international organisation and the level of
+protection afforded to the information by that third country or international
+organisation;
+(h) anyfurtherinformationsuchasthe— 35
+(i) recipientorcategoryofrecipientsoftheinformation;
+(ii) natureorcategoryoftheinformation;
+(iii) existenceoftherightofaccesstoandtherighttorectifytheinformation
+collected;
+(iv) existenceoftherighttoobjecttotheprocessingofpersonalinformation 40
+asreferredtoinsection11(3);and
+(v) righttolodgeacomplainttotheInformationRegulatorandthecontact
+detailsoftheInformationRegulator,
+whichisnecessary,havingregardtothespecificcircumstancesinwhichthe
+informationisorisnottobeprocessed,toenableprocessinginrespectofthe 45
+datasubjecttobereasonable.
+(2)Thestepsreferredtoinsubsection(1)mustbetaken—
+(a) ifthepersonalinformationiscollecteddirectlyfromthedatasubject,before
+the information is collected, unless the data subject is already aware of the
+informationreferredtointhatsubsection;or 50
+
+32 No. 37067 GOVERNMENT GAZETTE, 26 November 2013
+Act No. 4 of 2013 Protection of Personal Information Act, 2013
+32
+(b) inanyothercase,beforetheinformationiscollectedorassoonasreasonably
+practicableafterithasbeencollected.
+(3)Aresponsiblepartythathaspreviouslytakenthestepsreferredtoinsubsection(1)
+complies with subsection (1) in relation to the subsequent collection from the data
+subject of the same information or information of the same kind if the purpose of 5
+collectionoftheinformationremainsthesame.
+(4)Itisnotnecessaryforaresponsiblepartytocomplywithsubsection(1)if—
+(a) the data subject or a competent person where the data subject is a child has
+providedconsentforthenon-compliance;
+(b) non-compliance would not prejudice the legitimate interests of the data 10
+subjectassetoutintermsofthisAct;
+(c) non-complianceisnecessary—
+(i) to avoid prejudice to the maintenance of the law by any public body,
+including the prevention, detection, investigation, prosecution and
+punishmentofoffences; 15
+(ii) to comply with an obligation imposed by law or to enforce legislation
+concerningthecollectionofrevenueasdefinedinsection1oftheSouth
+AfricanRevenueServiceAct,1997(ActNo.34of1997);
+(iii) for the conduct of proceedings in any court or tribunal that have been
+commencedorarereasonablycontemplated;or 20
+(iv) intheinterestsofnationalsecurity;
+(d) compliancewouldprejudicealawfulpurposeofthecollection;
+(e) complianceisnotreasonablypracticableinthecircumstancesoftheparticular
+case;or
+(f) theinformationwill— 25
+(i) notbeusedinaforminwhichthedatasubjectmaybeidentified;or
+(ii) beusedforhistorical,statisticalorresearchpurposes.
+Condition7
+SecuritySafeguards
+Securitymeasuresonintegrityandconfidentialityofpersonalinformation 30
+19. (1)Aresponsible party must secure the integrity and confidentiality of personal
+information in its possession or under its control by taking appropriate, reasonable
+technicalandorganisationalmeasurestoprevent—
+(a) lossof,damagetoorunauthoriseddestructionofpersonalinformation;and
+(b) unlawfulaccesstoorprocessingofpersonalinformation. 35
+(2)Inordertogiveeffecttosubsection(1),theresponsiblepartymusttakereasonable
+measuresto—
+(a) identify all reasonably foreseeable internal and external risks to personal
+informationinitspossessionorunderitscontrol;
+(b) establishandmaintainappropriatesafeguardsagainsttherisksidentified; 40
+(c) regularlyverifythatthesafeguardsareeffectivelyimplemented;and
+(d) ensurethatthesafeguardsarecontinuallyupdatedinresponsetonewrisksor
+deficienciesinpreviouslyimplementedsafeguards.
+(3) The responsible party must have due regard to generally accepted information
+securitypracticesandprocedureswhichmayapplytoitgenerallyorberequiredinterms 45
+ofspecificindustryorprofessionalrulesandregulations.
+
+34 No. 37067 GOVERNMENT GAZETTE, 26 November 2013
+Act No. 4 of 2013 Protection of Personal Information Act, 2013
+34
+Informationprocessedbyoperatororpersonactingunderauthority
+20.Anoperatororanyoneprocessingpersonalinformationonbehalfofaresponsible
+partyoranoperator,must—
+(a) process such information only with the knowledge or authorisation of the
+responsibleparty;and 5
+(b) treatpersonalinformationwhichcomestotheirknowledgeasconfidentialand
+mustnotdiscloseit,
+unlessrequiredbylaworinthecourseoftheproperperformanceoftheirduties.
+Securitymeasuresregardinginformationprocessedbyoperator
+21. (1) A responsible party must, in terms of a written contract between the 10
+responsible party and the operator, ensure that the operator which processes personal
+information for the responsible party establishes and maintains the security measures
+referredtoinsection19.
+(2) The operator must notify the responsible party immediately where there are
+reasonablegroundstobelievethatthepersonalinformationofadatasubjecthasbeen 15
+accessedoracquiredbyanyunauthorisedperson.
+Notificationofsecuritycompromises
+22.(1)Wheretherearereasonablegroundstobelievethatthepersonalinformationof
+adatasubjecthasbeenaccessedoracquiredbyanyunauthorisedperson,theresponsible
+partymustnotify— 20
+(a) theRegulator;and
+(b) subject to subsection (3), the data subject, unless the identity of such data
+subjectcannotbeestablished.
+(2)Thenotificationreferredtoinsubsection(1)mustbemadeassoonasreasonably
+possibleafterthediscoveryofthecompromise,takingintoaccountthelegitimateneeds 25
+oflawenforcementoranymeasuresreasonablynecessarytodeterminethescopeofthe
+compromiseandtorestoretheintegrityoftheresponsibleparty’sinformationsystem.
+(3)Theresponsiblepartymayonlydelaynotificationofthedatasubjectifapublic
+body responsible for the prevention, detection or investigation of offences or the
+Regulatordeterminesthatnotificationwillimpedeacriminalinvestigationbythepublic 30
+bodyconcerned.
+(4)Thenotificationtoadatasubjectreferredtoinsubsection(1)mustbeinwriting
+andcommunicatedtothedatasubjectinatleastoneofthefollowingways:
+(a) Mailedtothedatasubject’slastknownphysicalorpostaladdress;
+(b) sentbye-mailtothedatasubject’slastknowne-mailaddress; 35
+(c) placedinaprominentpositiononthewebsiteoftheresponsibleparty;
+(d) publishedinthenewsmedia;or
+(e) asmaybedirectedbytheRegulator.
+(5)Thenotificationreferredtoinsubsection(1)mustprovidesufficientinformation
+toallowthedatasubjecttotakeprotectivemeasuresagainstthepotentialconsequences 40
+ofthecompromise,including—
+(a) adescriptionofthepossibleconsequencesofthesecuritycompromise;
+(b) adescriptionofthemeasuresthattheresponsiblepartyintendstotakeorhas
+takentoaddressthesecuritycompromise;
+(c) arecommendationwithregardtothemeasurestobetakenbythedatasubject 45
+tomitigatethepossibleadverseeffectsofthesecuritycompromise;and
+(d) ifknowntotheresponsibleparty,theidentityoftheunauthorisedpersonwho
+mayhaveaccessedoracquiredthepersonalinformation.
+(6) The Regulator may direct a responsible party to publicise, in any manner
+specified, the fact of any compromise to the integrity or confidentiality of personal 50
+
+36 No. 37067 GOVERNMENT GAZETTE, 26 November 2013
+Act No. 4 of 2013 Protection of Personal Information Act, 2013
+36
+information, if the Regulator has reasonable grounds to believe that such publicity
+wouldprotectadatasubjectwhomaybeaffectedbythecompromise.
+Condition8
+Datasubjectparticipation
+Accesstopersonalinformation 5
+23.(1)Adatasubject,havingprovidedadequateproofofidentity,hastherightto—
+(a) request a responsible party to confirm, free of charge, whether or not the
+responsiblepartyholdspersonalinformationaboutthedatasubject;and
+(b) request from a responsible party the record or a description of the personal
+information about the data subject held by the responsible party, including 10
+informationabouttheidentityofallthirdparties,orcategoriesofthirdparties,
+whohave,orhavehad,accesstotheinformation—
+(i) withinareasonabletime;
+(ii) ataprescribedfee,ifany;
+(iii) inareasonablemannerandformat;and 15
+(iv) inaformthatisgenerallyunderstandable.
+(2) If, in response to a request in terms of subsection (1), personal information is
+communicatedtoadatasubject,thedatasubjectmustbeadvisedoftherightintermsof
+section24torequestthecorrectionofinformation.
+(3) If a data subject is required by a responsible party to pay a fee for services 20
+providedtothedatasubjectintermsofsubsection(1)(b)toenabletheresponsibleparty
+torespondtoarequest,theresponsibleparty—
+(a) must give the applicant a written estimate of the fee before providing the
+services;and
+(b) mayrequiretheapplicanttopayadepositforallorpartofthefee. 25
+(4) (a)Aresponsible party may or must refuse, as the case may be, to disclose any
+information requested in terms of subsection (1) to which the grounds for refusal of
+accesstorecordssetoutintheapplicablesectionsofChapter4ofPart2andChapter4
+ofPart3ofthePromotionofAccesstoInformationActapply.
+(b)Theprovisionsofsections30and61ofthePromotionofAccesstoInformation 30
+Actareapplicableinrespectofaccesstohealthorotherrecords.
+(5)Ifarequestforaccesstopersonalinformationismadetoaresponsiblepartyand
+partofthatinformationmayormustberefusedintermsofsubsection(4)(a),everyother
+partmustbedisclosed.
+Correctionofpersonalinformation 35
+24.(1)Adatasubjectmay,intheprescribedmanner,requestaresponsiblepartyto—
+(a) correctordeletepersonalinformationaboutthedatasubjectinitspossession
+or under its control that is inaccurate, irrelevant, excessive, out of date,
+incomplete,misleadingorobtainedunlawfully;or
+(b) destroyordeletearecordofpersonalinformationaboutthedatasubjectthat 40
+theresponsiblepartyisnolongerauthorisedtoretainintermsofsection14.
+(2)Onreceiptofarequestintermsofsubsection(1)aresponsiblepartymust,assoon
+asreasonablypracticable—
+(a) correcttheinformation;
+(b) destroyordeletetheinformation; 45
+(c) providethedatasubject,tohisorhersatisfaction,withcredibleevidencein
+supportoftheinformation;or
+
+38 No. 37067 GOVERNMENT GAZETTE, 26 November 2013
+Act No. 4 of 2013 Protection of Personal Information Act, 2013
+38
+(d) where agreement cannot be reached between the responsible party and the
+data subject, and if the data subject so requests, take such steps as are
+reasonableinthecircumstances,toattachtotheinformationinsuchamanner
+thatitwillalwaysbereadwiththeinformation,anindicationthatacorrection
+oftheinformationhasbeenrequestedbuthasnotbeenmade. 5
+(3)Iftheresponsiblepartyhastakenstepsundersubsection(2)thatresultinachange
+to the information and the changed information has an impact on decisions that have
+been or will be taken in respect of the data subject in question, the responsible party
+must, if reasonably practicable, inform each person or body or responsible party to
+whomthepersonalinformationhasbeendisclosedofthosesteps. 10
+(4)Theresponsiblepartymustnotifyadatasubject,whohasmadearequestinterms
+ofsubsection(1),oftheactiontakenasaresultoftherequest.
+Mannerofaccess
+25.Theprovisionsofsections18and53ofthePromotionofAccesstoInformation
+Actapplytorequestsmadeintermsofsection23ofthisAct. 15
+PartB
+Processingofspecialpersonalinformation
+Prohibitiononprocessingofspecialpersonalinformation
+26.Aresponsiblepartymay,subjecttosection27,notprocesspersonalinformation
+concerning— 20
+(a) the religious or philosophical beliefs, race or ethnic origin, trade union
+membership,politicalpersuasion,healthorsexlifeorbiometricinformation
+ofadatasubject;or
+(b) the criminal behaviour of a data subject to the extent that such information
+relatesto— 25
+(i) theallegedcommissionbyadatasubjectofanyoffence;or
+(ii) anyproceedingsinrespectofanyoffenceallegedlycommittedbyadata
+subjectorthedisposalofsuchproceedings.
+Generalauthorisationconcerningspecialpersonalinformation
+27.(1)Theprohibitiononprocessingpersonalinformation,asreferredtoinsection 30
+26,doesnotapplyifthe—
+(a) processing is carried out with the consent of a data subject referred to in
+section26;
+(b) processingisnecessaryfortheestablishment,exerciseordefenceofarightor
+obligationinlaw; 35
+(c) processing is necessary to comply with an obligation of international public
+law;
+(d) processingisforhistorical,statisticalorresearchpurposestotheextentthat—
+(i) the purpose serves a public interest and the processing is necessary for
+thepurposeconcerned;or 40
+(ii) itappearstobeimpossibleorwouldinvolveadisproportionateeffortto
+askforconsent,
+andsufficientguaranteesareprovidedfortoensurethattheprocessingdoes
+not adversely affect the individual privacy of the data subject to a
+disproportionateextent; 45
+(e) informationhasdeliberatelybeenmadepublicbythedatasubject;or
+(f) provisionsofsections28to33are,asthecasemaybe,compliedwith.
+(2)TheRegulatormay,subjecttosubsection(3),uponapplicationbyaresponsible
+party and by notice in the Gazette, authorise a responsible party to process special
+
+40 No. 37067 GOVERNMENT GAZETTE, 26 November 2013
+Act No. 4 of 2013 Protection of Personal Information Act, 2013
+40
+personal information if such processing is in the public interest and appropriate
+safeguardshavebeenputinplacetoprotectthepersonalinformationofthedatasubject.
+(3)TheRegulatormayimposereasonableconditionsinrespectofanyauthorisation
+grantedundersubsection(2).
+Authorisationconcerningdatasubject’sreligiousorphilosophicalbeliefs 5
+28. (1) The prohibition on processing personal information concerning a data
+subject’sreligiousorphilosophicalbeliefs,asreferredtoinsection26,doesnotapplyif
+theprocessingiscarriedoutby—
+(a) spiritual or religious organisations, or independent sections of those
+organisationsif— 10
+(i) theinformationconcernsdatasubjectsbelongingtothoseorganisations;
+or
+(ii) itisnecessarytoachievetheiraimsandprinciples;
+(b) institutions founded on religious or philosophical principles with respect to
+theirmembersoremployeesorotherpersonsbelongingtotheinstitution,ifit 15
+isnecessarytoachievetheiraimsandprinciples;or
+(c) other institutions: Provided that the processing is necessary to protect the
+spiritual welfare of the data subjects, unless they have indicated that they
+objecttotheprocessing.
+(2) In the cases referred to in subsection (1)(a), the prohibition does not apply to 20
+processing of personal information concerning the religion or philosophy of life of
+familymembersofthedatasubjects,if—
+(a) the association concerned maintains regular contact with those family
+membersinconnectionwithitsaims;and
+(b) thefamilymembershavenotobjectedinwritingtotheprocessing. 25
+(3)Inthecasesreferredtoinsubsections(1)and(2),personalinformationconcerning
+a data subject’s religious or philosophical beliefs may not be supplied to third parties
+withouttheconsentofthedatasubject.
+Authorisationconcerningdatasubject’sraceorethnicorigin
+29.The prohibition on processing personal information concerning a data subject’s 30
+race or ethnic origin, as referred to in section 26, does not apply if the processing is
+carriedoutto—
+(a) identifydatasubjectsandonlywhenthisisessentialforthatpurpose;and
+(b) complywithlawsandothermeasuresdesignedtoprotectoradvancepersons,
+orcategoriesofpersons,disadvantagedbyunfairdiscrimination. 35
+Authorisationconcerningdatasubject’stradeunionmembership
+30. (1) The prohibition on processing personal information concerning a data
+subject’s trade union membership, as referred to in section 26, does not apply to the
+processing by the trade union to which the data subject belongs or the trade union
+federationtowhichthattradeunionbelongs,ifsuchprocessingisnecessarytoachieve 40
+theaimsofthetradeunionortradeunionfederation.
+(2) In the cases referred to under subsection (1), no personal information may be
+suppliedtothirdpartieswithouttheconsentofthedatasubject.
+Authorisationconcerningdatasubject’spoliticalpersuasion
+31. (1) The prohibition on processing personal information concerning a data 45
+subject’spoliticalpersuasion,asreferredtoinsection26,doesnotapplytoprocessing
+byorforaninstitution,foundedonpoliticalprinciples,ofthepersonalinformationof—
+(a) itsmembersoremployeesorotherpersonsbelongingtotheinstitution,ifsuch
+processingisnecessarytoachievetheaimsorprinciplesoftheinstitution;or
+(b) adatasubjectifsuchprocessingisnecessaryforthepurposesof— 50
+
+42 No. 37067 GOVERNMENT GAZETTE, 26 November 2013
+Act No. 4 of 2013 Protection of Personal Information Act, 2013
+42
+(i) formingapoliticalparty;
+(ii) participating in the activities of, or engaging in the recruitment of
+membersfororcanvassingsupportersorvotersfor,apoliticalpartywith
+theviewto—
+(aa) anelectionoftheNationalAssemblyortheprovinciallegislatureas 5
+regulatedintermsoftheElectoralAct,1998(ActNo.73of1998);
+(bb) municipalelectionsasregulatedintermsoftheLocalGovernment:
+MunicipalElectoralAct,2000(ActNo.27of2000);or
+(cc) a referendum as regulated in terms of the ReferendumsAct, 1983
+(ActNo.108of1983);or 10
+(iii) campaigningforapoliticalpartyorcause.
+(2) In the cases referred to under subsection (1), no personal information may be
+suppliedtothirdpartieswithouttheconsentofthedatasubject.
+Authorisationconcerningdatasubject’shealthorsexlife
+32. (1) The prohibition on processing personal information concerning a data 15
+subject’shealthorsexlife,asreferredtoinsection26,doesnotapplytotheprocessing
+by—
+(a) medicalprofessionals,healthcareinstitutionsorfacilitiesorsocialservices,if
+such processing is necessary for the proper treatment and care of the data
+subject, or for the administration of the institution or professional practice 20
+concerned;
+(b) insurance companies, medical schemes, medical scheme administrators and
+managedhealthcareorganisations,ifsuchprocessingisnecessaryfor—
+(i) assessingtherisktobeinsuredbytheinsurancecompanyorcoveredby
+the medical scheme and the data subject has not objected to the 25
+processing;
+(ii) theperformanceofaninsuranceormedicalschemeagreement;or
+(iii) theenforcementofanycontractualrightsandobligations;
+(c) schools,ifsuchprocessingisnecessarytoprovidespecialsupportforpupils
+ormakingspecialarrangementsinconnectionwiththeirhealthorsexlife; 30
+(d) anypublicorprivatebodymanagingthecareofachildifsuchprocessingis
+necessaryfortheperformanceoftheirlawfulduties;
+(e) any public body, if such processing is necessary in connection with the
+implementationofprisonsentencesordetentionmeasures;or
+(f) administrative bodies, pension funds, employers or institutions working for 35
+them,ifsuchprocessingisnecessaryfor—
+(i) the implementation of the provisions of laws, pension regulations or
+collectiveagreementswhichcreaterightsdependentonthehealthorsex
+lifeofthedatasubject;or
+(ii) thereintegrationoforsupportforworkersorpersonsentitledtobenefit 40
+inconnectionwithsicknessorworkincapacity.
+(2) In the cases referred to under subsection (1), the information may only be
+processedbyresponsiblepartiessubjecttoanobligationofconfidentialitybyvirtueof
+office,employment,professionorlegalprovision,orestablishedbyawrittenagreement
+betweentheresponsiblepartyandthedatasubject. 45
+(3) A responsible party that is permitted to process information concerning a data
+subject’shealthorsexlifeintermsofthissectionandisnotsubjecttoanobligationof
+confidentiality by virtue of office, profession or legal provision, must treat the
+information as confidential, unless the responsible party is required by law or in
+connection with their duties to communicate the information to other parties who are 50
+authorisedtoprocesssuchinformationinaccordancewithsubsection(1).
+(4) The prohibition on processing any of the categories of personal information
+referredtoinsection26,doesnotapplyifitisnecessarytosupplementtheprocessing
+
+44 No. 37067 GOVERNMENT GAZETTE, 26 November 2013
+Act No. 4 of 2013 Protection of Personal Information Act, 2013
+44
+of personal information concerning a data subject’s health, as referred to under
+subsection(1)(a),withaviewtothepropertreatmentorcareofthedatasubject.
+(5)Personalinformationconcerninginheritedcharacteristicsmaynotbeprocessedin
+respect of a data subject from whom the information concerned has been obtained,
+unless— 5
+(a) aseriousmedicalinterestprevails;or
+(b) theprocessingisnecessaryforhistorical,statisticalorresearchactivity.
+(6) More detailed rules may be prescribed concerning the application of subsection
+(1)(b)and(f).
+Authorisationconcerningdatasubject’scriminalbehaviourorbiometricinforma- 10
+tion
+33. (1) The prohibition on processing personal information concerning a data
+subject’scriminalbehaviourorbiometricinformation,asreferredtoinsection26,does
+not apply if the processing is carried out by bodies charged by law with applying
+criminallaworbyresponsiblepartieswhohaveobtainedthatinformationinaccordance 15
+withthelaw.
+(2) The processing of information concerning personnel in the service of the
+responsiblepartymusttakeplaceinaccordancewiththerulesestablishedincompliance
+withlabourlegislation.
+(3) The prohibition on processing any of the categories of personal information 20
+referredtoinsection26doesnotapplyifsuchprocessingisnecessarytosupplementthe
+processingofinformationoncriminalbehaviourorbiometricinformationpermittedby
+thissection.
+PartC
+Processingofpersonalinformationofchildren 25
+Prohibitiononprocessingpersonalinformationofchildren
+34.Aresponsiblepartymay,subjecttosection35,notprocesspersonalinformation
+concerningachild.
+Generalauthorisationconcerningpersonalinformationofchildren
+35.(1)Theprohibitiononprocessingpersonalinformationofchildren,asreferredto 30
+insection34,doesnotapplyiftheprocessingis—
+(a) carriedoutwiththepriorconsentofacompetentperson;
+(b) necessaryfortheestablishment,exerciseordefenceofarightorobligationin
+law;
+(c) necessarytocomplywithanobligationofinternationalpubliclaw; 35
+(d) forhistorical,statisticalorresearchpurposestotheextentthat—
+(i) the purpose serves a public interest and the processing is necessary for
+thepurposeconcerned;or
+(ii) itappearstobeimpossibleorwouldinvolveadisproportionateeffortto
+askforconsent, 40
+andsufficientguaranteesareprovidedfortoensurethattheprocessingdoes
+not adversely affect the individual privacy of the child to a disproportionate
+extent;or
+(e) ofpersonalinformationwhichhasdeliberatelybeenmadepublicbythechild
+withtheconsentofacompetentperson. 45
+(2)TheRegulatormay,notwithstandingtheprohibitionreferredtoinsection34,but
+subjecttosubsection(3),uponapplicationbyaresponsiblepartyandbynoticeinthe
+Gazette,authorisearesponsiblepartytoprocessthepersonalinformationofchildrenif
+theprocessingisinthepublicinterestandappropriatesafeguardshavebeenputinplace
+toprotectthepersonalinformationofthechild. 50
+(3)TheRegulatormayimposereasonableconditionsinrespectofanyauthorisation
+granted under subsection (2), including conditions with regard to how a responsible
+partymust—
+
+46 No. 37067 GOVERNMENT GAZETTE, 26 November 2013
+Act No. 4 of 2013 Protection of Personal Information Act, 2013
+46
+(a) upon request of a competent person provide a reasonable means for that
+personto—
+(i) reviewthepersonalinformationprocessed;and
+(ii) refusetopermititsfurtherprocessing;
+(b) providenotice— 5
+(i) regarding the nature of the personal information of children that is
+processed;
+(ii) howsuchinformationisprocessed;and
+(iii) regardinganyfurtherprocessingpractices;
+(c) refrain from any action that is intended to encourage or persuade a child to 10
+disclose more personal information about him- or herself than is reasonably
+necessarygiventhepurposeforwhichitisintended;and
+(d) establish and maintain reasonable procedures to protect the integrity and
+confidentialityofthepersonalinformationcollectedfromchildren.
+CHAPTER4 15
+EXEMPTIONFROMCONDITIONSFORPROCESSINGOF
+PERSONALINFORMATION
+General
+36. Processing of personal information is not in breach of a condition for the
+processingofsuchinformationifthe— 20
+(a) Regulatorgrantsanexemptionintermsofsection37;or
+(b) processingisinaccordancewithsection38.
+Regulatormayexemptprocessingofpersonalinformation
+37. (1) The Regulator may, by notice in the Gazette, grant an exemption to a
+responsiblepartytoprocesspersonalinformation,evenifthatprocessingisinbreachof 25
+aconditionfortheprocessingofsuchinformation,oranymeasurethatgiveseffectto
+suchcondition,iftheRegulatorissatisfiedthat,inthecircumstancesofthecase—
+(a) the public interest in the processing outweighs, to a substantial degree, any
+interference with the privacy of the data subject that could result from such
+processing;or 30
+(b) theprocessinginvolvesaclearbenefittothedatasubjectorathirdpartythat
+outweighs, to a substantial degree, any interference with the privacy of the
+datasubjectorthirdpartythatcouldresultfromsuchprocessing.
+(2)Thepublicinterestreferredtoinsubsection(1)includes—
+(a) theinterestsofnationalsecurity; 35
+(b) theprevention,detectionandprosecutionofoffences;
+(c) importanteconomicandfinancialinterestsofapublicbody;
+(d) fosteringcompliancewithlegalprovisionsestablishedintheinterestsreferred
+tounderparagraphs(b)and(c);
+(e) historical,statisticalorresearchactivity;or 40
+(f) thespecialimportanceoftheinterestinfreedomofexpression.
+(3) The Regulator may impose reasonable conditions in respect of any exemption
+grantedundersubsection(1).
+Exemptioninrespectofcertainfunctions
+38. (1) Personal information processed for the purpose of discharging a relevant 45
+functionisexemptfromsections11(3)and(4),12,15and18inanycasetotheextent
+towhichtheapplicationofthoseprovisionstothepersonalinformationwouldbelikely
+toprejudicetheproperdischargeofthatfunction.
+(2)‘‘Relevantfunction’’forpurposesofsubsection(1),meansanyfunction—
+(a) ofapublicbody;or 50
+
+48 No. 37067 GOVERNMENT GAZETTE, 26 November 2013
+Act No. 4 of 2013 Protection of Personal Information Act, 2013
+48
+(b) conferredonanypersonintermsofthelaw,
+whichisperformedwiththeviewtoprotectingmembersofthepublicagainst—
+(i) financial loss due to dishonesty, malpractice or other seriously improper
+conduct by, or the unfitness or incompetence of, persons concerned in the
+provision of banking, insurance, investment or other financial services or in 5
+themanagementofbodiescorporate;or
+(ii) dishonesty, malpractice or other seriously improper conduct by, or the
+unfitnessorincompetenceof,personsauthorisedtocarryonanyprofessionor
+otheractivity.
+CHAPTER5 10
+SUPERVISION
+PartA
+InformationRegulator
+EstablishmentofInformationRegulator
+39. There is hereby established a juristic person to be known as the Information 15
+Regulator,which—
+(a) hasjurisdictionthroughouttheRepublic;
+(b) isindependentandissubjectonlytotheConstitutionandtothelawandmust
+be impartial and perform its functions and exercise its powers without fear,
+favourorprejudice; 20
+(c) mustexerciseitspowersandperformitsfunctionsinaccordancewiththisAct
+andthePromotionofAccesstoInformationAct;and
+(d) isaccountabletotheNationalAssembly.
+Powers,dutiesandfunctionsofRegulator
+40.(1)Thepowers,dutiesandfunctionsoftheRegulatorintermsofthisActare— 25
+(a) toprovideeducationby—
+(i) promoting an understanding and acceptance of the conditions for the
+lawful processing of personal information and of the objects of those
+conditions;
+(ii) undertakingeducationalprogrammes,forthepurposeofpromotingthe 30
+protectionofpersonalinformation,ontheRegulator’sownbehalforin
+co-operation with other persons or authorities acting on behalf of the
+Regulator;
+(iii) making public statements in relation to any matter affecting the
+protectionofthepersonalinformationofadatasubjectorofanyclassof 35
+datasubjects;
+(iv) givingadvicetodatasubjectsintheexerciseoftheirrights;and
+(v) providingadvice,uponrequestoronitsowninitiative,toaMinisterora
+public or private body on their obligations under the provisions, and
+generallyonanymatterrelevanttotheoperation,ofthisAct; 40
+(b) tomonitorandenforcecomplianceby—
+(i) publicandprivatebodieswiththeprovisionsofthisAct;
+(ii) undertakingresearchinto,andmonitoringdevelopmentsin,information
+processingandcomputertechnologytoensurethatanyadverseeffectsof
+suchdevelopmentsontheprotectionofthepersonalinformationofdata 45
+subjectsareminimised,andreportingtotheMinistertheresultsofsuch
+researchandmonitoring;
+(iii) examininganyproposedlegislation,includingsubordinatelegislation,or
+proposed policy of the Government that the Regulator considers may
+
+50 No. 37067 GOVERNMENT GAZETTE, 26 November 2013
+Act No. 4 of 2013 Protection of Personal Information Act, 2013
+50
+affect the protection of the personal information of data subjects, and
+reportingtotheMinistertheresultsofthatexamination;
+(iv) reportinguponrequestoronitsownaccord,toParliamentfromtimeto
+time on any policy matter affecting the protection of the personal
+information of a data subject, including the need for, or desirability of, 5
+taking legislative, administrative, or other action to give protection or
+betterprotectiontothepersonalinformationofadatasubject;
+(v) submitting a report to Parliament, within five months of the end of its
+financialyear,onallitsactivitiesintermsofthisActduringthatfinancial
+year; 10
+(vi) conductinganassessment,onitsowninitiativeorwhenrequestedtodo
+so, of a public or private body, in respect of the processing of personal
+informationbythatbodyforthepurposeofascertainingwhetherornot
+the information is processed according to the conditions for the lawful
+processingofpersonalinformation; 15
+(vii) monitoringtheuseofuniqueidentifiersofdatasubjects,andreportingto
+Parliamentfromtimetotimeontheresultsofthatmonitoring,including
+any recommendation relating to the need of, or desirability of taking,
+legislative, administrative, or other action to give protection, or better
+protection,tothepersonalinformationofadatasubject; 20
+(viii) maintaining, publishing and making available and providing copies of
+suchregistersasareprescribedinthisAct;and
+(ix) examininganyproposedlegislationthatmakesprovisionforthe—
+(aa) collection of personal information by any public or private
+body;or 25
+(bb) disclosure of personal information by one public or private
+body to any other public or private body, or both, to have
+particular regard, in the course of that examination, to the
+matters set out in section 44(2), in any case where the
+Regulatorconsidersthattheinformationmightbeusedforthe 30
+purposesofaninformationmatchingprogramme,
+and reporting to the Minister and Parliament the results of that
+examination;
+(c) toconsultwithinterestedpartiesby—
+(i) receiving and inviting representations from members of the public on 35
+anymatteraffectingthepersonalinformationofadatasubject;
+(ii) co-operatingonanationalandinternationalbasiswithotherpersonsand
+bodiesconcernedwiththeprotectionofpersonalinformation;and
+(iii) actingasmediatorbetweenopposingpartiesonanymatterthatconcerns
+the need for, or the desirability of, action by a responsible party in the 40
+interestsoftheprotectionofthepersonalinformationofadatasubject;
+(d) tohandlecomplaintsby—
+(i) receiving and investigating complaints about alleged violations of the
+protection of personal information of data subjects and reporting to
+complainantsinrespectofsuchcomplaints; 45
+(ii) gatheringsuchinformationasintheRegulator’sopinionwillassistthe
+Regulator in discharging the duties and carrying out the Regulator’s
+functionsunderthisAct;
+(iii) attempting to resolve complaints by means of dispute resolution
+mechanismssuchasmediationandconciliation;and 50
+(iv) serving any notices in terms of this Act and further promoting the
+resolutionofdisputesinaccordancewiththeprescriptsofthisAct;
+
+52 No. 37067 GOVERNMENT GAZETTE, 26 November 2013
+Act No. 4 of 2013 Protection of Personal Information Act, 2013
+52
+(e) toconductresearchandtoreporttoParliament—
+(i) fromtimetotimeonthedesirabilityoftheacceptance,bySouthAfrica,
+ofanyinternationalinstrumentrelatingtotheprotectionofthepersonal
+informationofadatasubject;and
+(ii) on any other matter, including necessary legislative amendments, 5
+relating to protection of personal information that, in the Regulator’s
+opinion,shouldbedrawntoParliament’sattention;
+(f) inrespectofcodesofconductto—
+(i) issue, from time to time, codes of conduct, amend codes and to revoke
+codesofconduct; 10
+(ii) makeguidelinestoassistbodiestodevelopcodesofconductortoapply
+codesofconduct;and
+(iii) considerafresh,uponapplication,determinationsbyadjudicatorsunder
+approvedcodesofconduct;
+(g) tofacilitatecross-bordercooperationintheenforcementofprivacylawsby 15
+participatinginanyinitiativethatisaimedatsuchcooperation;and
+(h) ingeneralto—
+(i) do anything incidental or conducive to the performance of any of the
+precedingfunctions;
+(ii) exercise and perform such other functions, powers, and duties as are 20
+conferredorimposedontheRegulatorbyorunderthisActoranyother
+legislation;
+(iii) require the responsible party to disclose to any person affected by a
+compromise to the integrity or confidentiality of personal information,
+suchcompromiseinaccordancewithsection22;and 25
+(iv) exercisethepowersconferredupontheRegulatorbythisActinmatters
+relating to the access of information as provided by the Promotion of
+AccesstoInformationAct.
+(2)TheRegulatormay,fromtimetotime,inthepublicinterestorinthelegitimate
+interests of any person or body of persons, publish reports relating generally to the 30
+exerciseoftheRegulator’sfunctionsunderthisActortoanycaseorcasesinvestigated
+bytheRegulator,whetherornotthematterstobedealtwithinanysuchreporthavebeen
+thesubjectofareporttotheMinister.
+(3)Theprovisionsofsections3and4oftheCommissionsAct,1947(ActNo.8of
+1947),willapply,withthenecessarychanges,totheRegulator. 35
+(4)The powers and duties of the Regulator in terms of the Promotion ofAccess to
+InformationActaresetoutinParts4and5ofthatAct.
+Appointment,termofofficeandremovalofmembersofRegulator
+41.(1)(a)TheRegulatorconsistsofthefollowingmembers:
+(i) AChairperson;and 40
+(ii) fourotherpersons,asordinarymembersoftheRegulator.
+(b) Members of the Regulator must be appropriately qualified, fit and proper
+persons—
+(i) at least one of whom must be appointed on account of experience as a
+practisingadvocateorattorneyoraprofessoroflawatauniversity;and 45
+(ii) the remainder of whom must be appointed on account of any other
+qualifications, expertise and experience relating to the objects of the
+Regulator.
+(c)The Chairperson of the Regulator must be appointed in a full-time capacity and
+may, subject to subsection (4), not perform or undertake to perform any other 50
+remunerativeworkduringtheperiodinwhichheorsheholdsofficeasChairperson.
+(d)TheordinarymembersoftheRegulatormustbeappointedasfollows:
+(i) Twoordinarymembersinafull-timecapacity;and
+(ii) twoordinarymembersinafull-timeorpart-timecapacity.
+(e) The members referred to in paragraph (d) who are appointed in a full-time 55
+capacity,may,subjecttosubsection(4),notperformorundertaketoperformanyother
+remunerativeworkduringtheperiodinwhichtheyholdoffice.
+
+54 No. 37067 GOVERNMENT GAZETTE, 26 November 2013
+Act No. 4 of 2013 Protection of Personal Information Act, 2013
+54
+(f) The Chairperson must direct the work of the Regulator and the staff of the
+Regulator.
+(g)ApersonmaynotbeappointedasamemberoftheRegulatorifheorshe—
+(i) isnotacitizenoftheRepublic;
+(ii) isapublicservant; 5
+(iii) is a member of Parliament, any provincial legislature or any municipal
+council;
+(iv) isanoffice-beareroremployeeofanypoliticalparty;
+(v) isanunrehabilitatedinsolvent;
+(vi) hasbeendeclaredbyacourttobementallyillorunfit;or 10
+(vii) hasatanytimebeenconvicted,whetherintheRepublicorelsewhere,ofany
+offenceinvolvingdishonesty.
+(2)(a)TheChairpersonandthemembersoftheRegulatorreferredtoinsubsection
+(1)(a) must be appointed by the President on the recommendation of the National
+Assembly,whichrecommendationmustalsoindicatewhichordinarymembersmustbe 15
+appointedinafull-timeorpart-timecapacity.
+(b)TheNationalAssemblymustrecommendpersons—
+(i) nominatedbyacommitteeoftheAssemblycomposedofmembersofparties
+representedintheAssembly;and
+(ii) approvedbytheAssemblybyaresolutionadoptedwithasupportingvoteof 20
+amajorityofthemembersoftheAssembly.
+(3)ThemembersoftheRegulatorwillbeappointedforaperiodofnotmorethanfive
+yearsandwill,attheexpirationofsuchperiod,beeligibleforreappointment.
+(4) The Chairperson of the Regulator or a member who has been appointed in a
+full-timecapacitymay,notwithstandingtheprovisionsofsubsection(1)(c)or(e),only 25
+performorundertaketoperformanyotherremunerativeworkduringtheperiodthathe
+or she holds office as Chairperson or member with the prior written consent of the
+Minister.
+(5)ApersonappointedasamemberoftheRegulatormay,uponwrittennoticetothe
+President,resignfromoffice. 30
+(6)(a)Amembermayberemovedfromofficeonlyon—
+(i) thegroundofmisconduct,incapacityorincompetence;
+(ii) afindingtothateffectbyacommitteeoftheNationalAssembly;and
+(iii) theadoptionbytheNationalAssemblyofaresolutioncallingforthatperson’s
+removalfromoffice. 35
+(b)Aresolution of the NationalAssembly concerning the removal from office of a
+member of the Regulator must be adopted with a supporting vote of a majority of the
+membersoftheAssembly.
+(c)ThePresident—
+(i) may suspend a member from office at any time after the start of the 40
+proceedingsofacommitteeoftheNationalAssemblyfortheremovalofthat
+member;and
+(ii) must remove a member from office upon adoption by theAssembly of the
+resolutioncallingforthatmember’sremoval.
+Vacancies 45
+42.(1)AvacancyintheRegulatoroccursifamember—
+(a) becomessubjecttoadisqualificationreferredtoinsection41(1)(g);
+(b) tenders his or her resignation as contemplated in section 41(5) and the
+resignationtakeseffect;
+(c) isremovedfromofficeintermsofsection41(6); 50
+(d) dies;or
+(e) becomespermanentlyincapableofdoinghisorherwork.
+(2)(a)Whereavacancyhasarisenascontemplatedinsubsection(1),theprocedure
+contemplatedinsection41(2)applies.
+(b)Anymemberappointedunderthissubsectionholdsofficefortherestoftheperiod 55
+ofthepredecessor’stermofoffice,unlessthePresident,uponrecommendationbythe
+NationalAssembly,appointsthatmemberforalongerperiodwhichmaynotexceedfive
+years.
+
+56 No. 37067 GOVERNMENT GAZETTE, 26 November 2013
+Act No. 4 of 2013 Protection of Personal Information Act, 2013
+56
+Powers,dutiesandfunctionsofChairpersonandothermembers
+43.(1)TheChairperson—
+(a) mustexercisethepowersandperformthedutiesandfunctionsconferredonor
+assignedtohimorherbytheRegulatorintermsofthisActandthePromotion
+ofAccesstoInformationAct;and 5
+(b) is, for the purposes of exercising the powers and performing the duties and
+functionsconferredonorassignedtohimorherbytheRegulatorintermsof
+thisActandthePromotionofAccesstoInformationAct,accountabletothe
+Regulator.
+(2)(a)Themembersreferredtoinsection41(1)(d)(i)mustexercisetheirpowersand 10
+performtheirdutiesandfunctionsasfollows:
+(i) OnememberintermsofthisAct;and
+(ii) onememberintermsofthePromotionofAccesstoInformationAct.
+(b) The members referred to in section 41(1)(d)(ii) must exercise their powers and
+performtheirdutiesandfunctionseitherintermsofthisActorthePromotionofAccess 15
+toInformationAct,orboth.
+(c) The members, referred to in paragraphs (a) and (b), are, for the purposes of
+exercising their powers and performing their duties and functions, accountable to the
+Chairperson.
+Regulatortohaveregardtocertainmatters 20
+44.(1)Intheperformanceofitsfunctions,andtheexerciseofitspowers,underthisAct
+theRegulatormust—
+(a) have due regard to the conditions for the lawful processing of personal
+informationasreferredtoinChapter3;
+(b) havedueregardfortheprotectionofallhumanrightsandsocialintereststhat 25
+compete with privacy, including the general desirability of a free flow of
+information and the recognition of the legitimate interests of public and
+privatebodiesinachievingtheirobjectivesinanefficientway;
+(c) takeaccountofinternationalobligationsacceptedbySouthAfrica;and
+(d) consideranydevelopinggeneralinternationalguidelinesrelevanttothebetter 30
+protectionofindividualprivacy.
+(2) In performing its functions in terms of section 40(1)(b)(ix)(bb) with regard to
+information matching programmes, the Regulator must have particular regard to
+whetherornotthe—
+(a) objective of the programme relates to a matter of significant public 35
+importance;
+(b) useoftheprogrammetoachievethatobjectivewillresultinmonetarysavings
+that are both significant and quantifiable or in other comparable benefits to
+society;
+(c) useofanalternativemeansofachievingthatobjectivewouldgiveeitherofthe 40
+resultsreferredtoinparagraph(b);
+(d) public interest in allowing the programme to proceed outweighs the public
+interest in adhering to the conditions for the lawful processing of personal
+informationthattheprogrammewouldotherwisecontravene;and
+(e) programmeinvolvesinformationmatchingonascalethatisexcessive,having 45
+regardto—
+(i) thenumberofresponsiblepartiesoroperatorsthatwillbeinvolvedinthe
+programme;and
+(ii) theamountofdetailaboutadatasubjectthatwillbematchedunderthe
+programme. 50
+(3) In determining whether the processing of personal information for exclusively
+journalisticpurposesbyaresponsiblepartywhois,byvirtueofoffice,employmentor
+profession,notsubjecttoacodeofethicsasreferredtoinsection7(1),constitutesan
+interferencewiththeprotectionofthepersonalinformationofthedatasubjectinterms
+of section 73, the Regulator must have particular regard to the factors referred to in 55
+section7(3)(a)to(d).
+
+58 No. 37067 GOVERNMENT GAZETTE, 26 November 2013
+Act No. 4 of 2013 Protection of Personal Information Act, 2013
+58
+Conflictofinterest
+45.(1)IfanymemberoftheRegulatororanypersonappointedbytheRegulatorin
+terms of this Act has a material interest in any matter which could conflict with the
+properperformanceofhisorherdutiesintermsofthisActorthePromotionofAccess
+to Information Act, he or she must disclose that interest, as prescribed, as soon as 5
+practicableaftertherelevantfactscametohisorherknowledge.
+(2)(a)IfamemberoftheRegulatororpersonreferredtoinsubsection(1)—
+(i) ispresentatameetingoftheRegulatororcommitteereferredtoinsection49
+or50atwhichamattercontemplatedinthatsubsectionistobeconsidered,the
+memberorpersonconcernedmustdisclosethenatureofhisorherinterestto 10
+themeetingbeforethematterisconsidered;or
+(ii) fails to make a disclosure as required by this subsection and is present at a
+meeting of the Regulator or committee, as the case may be, or in any other
+manner participates in the proceedings, such proceedings in relation to the
+relevantmattermust,assoonasthenon-disclosureisdiscovered,bereviewed 15
+andbevariedorsetasidebytheRegulatororthecommittee,asthecasemay
+be,withouttheparticipationofthememberorpersonconcerned.
+(b)AmemberoftheRegulatororpersonreferredtoinsubsection(1)whoisobliged
+to make a disclosure in terms of this subsection may not be present during any
+deliberation,ortakepartinanydecision,inrelationtothematterinquestion. 20
+(c)Anydisclosuremadeintermsofthissubsectionmustbenotedintheminutesof
+therelevantmeetingoftheRegulatororcommittee.
+(3) A member of the Regulator or person referred to in subsection (1) who has
+disclosedaconflictofinterestintermsofsubsection(1)—
+(a) mayperformalldutiesrelatingtothematterinquestionifadecisionhasbeen 25
+takenthattheinterestistrivialorirrelevant;or
+(b) mustberelievedofalldutiesrelatingtothematterinquestionandsuchduties
+mustbeperformedbyanothermemberoftheRegulatororbyanotherperson
+referredtoinsubsection(1),asthecasemaybe,whohasnosuchconflictof
+interest. 30
+Remuneration,allowances,benefitsandprivilegesofmembers
+46. (1) A member of the Regulator or a person referred to in section 49(1)(b) or
+50(1)(b) who is not subject to the provisions of the Public Service Act, 1994
+(ProclamationNo.103of1994),orwhoisnotajudgeoftheHighCourtofSouthAfrica
+oramagistratewillbeentitledtosuchremuneration,allowances,includingallowances 35
+forreimbursementoftravellingandsubsistenceexpensesincurredbyhimorherinthe
+performance of his or her functions under this Act and the Promotion of Access to
+InformationAct,benefitsandprivilegesastheMinisterinconsultationwiththeMinister
+ofFinancemaydetermine.
+(2)Theremuneration,allowances,benefitsorprivilegesofdifferentmembersofthe 40
+Regulatormaydifferaccordingtothedifferent—
+(a) positionsheldbythemintheRegulator;or
+(b) functions performed, whether in a part-time or full-time capacity, by them
+fromtimetotime.
+Staff 45
+47. (1) The Regulator must establish its own administration to assist it in the
+performanceofitsfunctionsandtothisendtheRegulatormustappoint,orsecurethe
+secondmentintermsofsubsection(6)of—
+(a) a suitably qualified and experienced person as chief executive officer of the
+RegulatorforthepurposeofassistingtheRegulator,subjecttotheRegulator’s 50
+directionandsupervision,intheperformanceofallfinancialandadministra-
+tivefunctionsintermsofthisActandthePromotionofAccesstoInformation
+Act, work arising from the administration of thisAct and the Promotion of
+
+60 No. 37067 GOVERNMENT GAZETTE, 26 November 2013
+Act No. 4 of 2013 Protection of Personal Information Act, 2013
+60
+Access to Information Act and to exercise any power delegated by the
+Regulatortohimorher;and
+(b) suchothermemberofstaffastheRegulatormaydeemnecessarytoassistthe
+Regulator and the chief executive officer, as the case may be, with all such
+workasmayarisethroughtheperformanceofitsfunctions. 5
+(2)(a)Thechiefexecutiveofficermayappointaseniormemberofstaffasactingchief
+executive officer to perform the functions of the chief executive officer in his or her
+absence.
+(b)AmemberoftheRegulatormaynotbeappointedasactingchiefexecutiveofficer.
+(c)Intheeventthatavacancyoccursintheofficeofthechiefexecutiveofficerthe 10
+Regulatormustappointanactingchiefexecutiveofficer.
+(3)TheRegulatormust,intheappointmentofthestaffoftheRegulator—
+(a) providefortheadvancementofpersonsdisadvantagedbyunfairdiscrimina-
+tion,withtheaimthatitsstaff,whenviewedcollectively,representsabroad
+cross-sectionofthepopulationoftheRepublic;and 15
+(b) subjecttoparagraph(a),applyequalopportunityemploymentpractices.
+(4) The Regulator may pay to the persons in its employ such remuneration and
+allowancesandprovidethemwithsuchpensionandotheremploymentbenefitsasare
+consistentwiththatpaidinthepublicsector.
+(5) In exercising its powers in terms of subsections (1) and (4), the Regulator must 20
+consultwiththeMinisterofFinance.
+(6) The Regulator may, in the performance of the functions contemplated in
+subsection(1),atitsrequest,beassistedbyofficialsinthePublicServicesecondedtothe
+serviceoftheRegulatorintermsofanylawregulatingsuchsecondment:Providedthat
+thesecondmentofanofficialtotheserviceoftheRegulatormaynotexceed12months 25
+andthattheinitialperiodofsecondmentmayonlybeextendedonceforasubsequent
+periodnotexceeding12months.
+(7)TheRegulatormay,inconsultationwiththeMinisterofFinance,onatemporary
+basisorforaparticularmatterwhichisbeinginvestigatedbyit,employanypersonwith
+special knowledge of any matter relating to the work of the Regulator, or obtain the 30
+co-operation of any body, to advise or assist the Regulator in the performance of its
+functions under thisAct and the Promotion ofAccess to InformationAct, and fix the
+remuneration,includingreimbursementfortravelling,subsistenceandotherexpenses,
+ofsuchpersonorbody.
+Powers,dutiesandfunctionsofchiefexecutiveofficer 35
+48.Thechiefexecutiveofficer—
+(a) is the head of administration and the accounting officer, as referred to in
+section52(3),oftheRegulator;
+(b) may appoint a senior member of staff as acting chief executive officer as
+referredtoinsection47(2); 40
+(c) isresponsibleforthe—
+(i) managementoftheaffairsandoperationsoftheRegulator;
+(ii) formationanddevelopmentofanefficientadministration;
+(iii) organisationandmanagementof,andadministrativecontrolover,allthe
+members of staff appointed in terms of section 47(1)(b) and all the 45
+personssecondedintermsofsection47(6);
+(iv) maintenanceofdisciplineinrespectofthemembersofstaff;and
+(v) executionofthedecisionsoftheRegulator,
+andisforthosepurposesaccountabletotheRegulatorandmustreportthereon
+totheRegulatorasoftenasmayberequiredbytheRegulator;and 50
+(d) must exercise the powers and perform the duties and functions which the
+Regulatormayfromtimetotimeconferuponorassigntohimorherinorder
+
+62 No. 37067 GOVERNMENT GAZETTE, 26 November 2013
+Act No. 4 of 2013 Protection of Personal Information Act, 2013
+62
+toachievetheobjectsoftheRegulator,andisforthosepurposesaccountable
+totheRegulator.
+CommitteesofRegulator
+49.(1)TheRegulatormay,ifitconsidersitnecessaryfortheproperperformanceof
+itsfunctionsestablishoneormorecommittees,whichmustconsistof— 5
+(a) suchmembersoftheRegulatorastheRegulatormaydesignate;or
+(b) such members of the Regulator as the Regulator may designate and other
+persons appointed by the Regulator, as referred to in section 47(7), for the
+perioddeterminedbytheRegulator.
+(2)TheRegulatormayatanytimeextendtheperiodofanappointmentreferredtoin 10
+subsection (1)(b) or, if in its opinion good reasons exist therefor, revoke any such
+appointment.
+(3) The Regulator must designate the chairperson and, if the Regulator deems it
+necessary,thevice-chairpersonofacommitteeestablishedundersubsection(1).
+(4)(a)Acommitteereferredtoinsubsection(1)must,subjecttothedirectionsofthe 15
+Regulator,performthosefunctionsoftheRegulatorassignedtoitbytheRegulator.
+(b)Any function so performed by a committee referred to in subsection (1) will be
+deemedtohavebeenperformedbytheRegulator.
+(5) The Regulator may at any time dissolve any committee established by the
+Regulator. 20
+(6)Theprovisionsofsections40(4)and51willapply,withthenecessarychanges,to
+acommitteeoftheRegulator.
+EstablishmentofEnforcementCommittee
+50.(1)TheRegulatormustestablishanEnforcementCommitteewhichmustconsist
+of— 25
+(a) atleastonememberoftheRegulator;and
+(b) suchotherpersonsappointedbytheRegulator,asreferredtoinsection47(7),
+fortheperioddeterminedbytheRegulator.
+(2)TheRegulatormust—
+(a) inconsultationwiththeChiefJusticeandMinister,appointa— 30
+(i) judgeoftheHighCourtofSouthAfrica,whetherinactiveserviceornot;
+or
+(ii) magistrate with at least 10 years’ appropriate experience, whether in
+activeserviceornot;or
+(b) appointanadvocateorattorneywithatleast10years’appropriateexperience, 35
+asChairpersonoftheEnforcementCommittee.
+(3) The Chairperson of the Enforcement Committee must manage the work of and
+presideathearingsoftheEnforcementCommittee.
+(4) (a) A member referred to in subsection (1)(a) may not participate in any
+proceedings of the Regulator in terms of which a decision is taken with regard to a 40
+recommendationbytheEnforcementCommitteeasreferredtoinsection93.
+(b)Apersonreferredtoinsubsection(1)(b)mustbeafitandproperpersonandmust
+complywiththecriteria,referredtoinsection41(1)(g),forappointmentasamemberof
+theRegulator.
+MeetingsofRegulator 45
+51.(1)MeetingsoftheRegulatormustbeheldatthetimesandplacesdeterminedby
+theChairpersonoftheRegulator.
+(2)ThreemembersoftheRegulatorconstituteaquorumforameeting.
+(3)(a)TheChairpersonmayregulatetheproceedingsatmeetingsasheorshemay
+thinkfitandmustkeepminutesoftheproceedings. 50
+(b)IftheChairpersonisabsentfromameetingthememberspresentshallelectoneof
+theirnumbertopresideatthatmeeting.
+
+64 No. 37067 GOVERNMENT GAZETTE, 26 November 2013
+Act No. 4 of 2013 Protection of Personal Information Act, 2013
+64
+(4) (a) Subject to subsection (2), a decision of the Regulator is taken by resolution
+agreedtobythemajorityofmembersatanymeetingoftheRegulator.
+(b) In the event of an equality of votes regarding any matter the Chairperson has a
+castingvoteinadditiontohisorherdeliberativevote.
+Funds 5
+52.(1)FundsoftheRegulatorconsistof—
+(a) suchsumsofmoneythatParliamentappropriatesannually,fortheuseofthe
+Regulator as may be necessary for the proper exercise, performance and
+discharge,bytheRegulator,ofitspowers,dutiesandfunctionsunderthisAct
+andthePromotionofAccesstoInformationAct;and 10
+(b) feesasmaybeprescribedintermsofsection111(1).
+(2)The financial year of the Regulator is the period from 1April in any year to 31
+Marchinthefollowingyear,exceptthatthefirstfinancialyearoftheRegulatorbegins
+onthedatethatthisChaptercomesintooperation,andendson31Marchnextfollowing
+thatdate. 15
+(3)ThechiefexecutiveofficeroftheRegulatorisforpurposesofthePublicFinance
+ManagementAct,1999(ActNo.1of1999),theaccountingofficerandmustexecutehis
+orherdutiesinaccordancewiththatAct.
+(4)Withinsixmonthsaftertheendofeachfinancialyear,theRegulatormustprepare
+financialstatementsinaccordancewithestablishedaccountingpractice,principlesand 20
+procedures,comprising—
+(a) astatementreflecting,withsuitableandsufficientparticulars,theincomeand
+expenditureoftheRegulatorduringtheprecedingfinancialyear;and
+(b) abalancesheetshowingthestateofitsassets,liabilitiesandfinancialposition
+asattheendofthatfinancialyear. 25
+(5)TheAuditor-GeneralmustaudittheRegulator’sfinancialrecordseachyear.
+ProtectionofRegulator
+53.AnypersonactingonbehalforunderthedirectionoftheRegulator,isnotcivilly
+or criminally liable for anything done in good faith in the exercise or performance or
+purported exercise or performance of any power, duty or function of the Regulator in 30
+termsofthisActorthePromotionofAccesstoInformationAct.
+Dutyofconfidentiality
+54. A person acting on behalf or under the direction of the Regulator, must, both
+duringorafterhisorhertermofofficeoremployment,treatasconfidentialthepersonal
+informationwhichcomestohisorherknowledgeinthecourseoftheperformanceofhis 35
+orherofficialduties,exceptifthecommunicationofsuchinformationisrequiredbylaw
+orintheproperperformanceofhisorherduties.
+PartB
+InformationOfficer
+DutiesandresponsibilitiesofInformationOfficer 40
+55.(1)Aninformationofficer’sresponsibilitiesinclude—
+(a) the encouragement of compliance, by the body, with the conditions for the
+lawfulprocessingofpersonalinformation;
+(b) dealingwithrequestsmadetothebodypursuanttothisAct;
+(c) workingwiththeRegulatorinrelationtoinvestigationsconductedpursuantto 45
+Chapter6inrelationtothebody;
+
+66 No. 37067 GOVERNMENT GAZETTE, 26 November 2013
+Act No. 4 of 2013 Protection of Personal Information Act, 2013
+66
+(d) otherwise ensuring compliance by the body with the provisions of thisAct;
+and
+(e) asmaybeprescribed.
+(2) Officers must take up their duties in terms of thisAct only after the responsible
+partyhasregisteredthemwiththeRegulator. 5
+Designationanddelegationofdeputyinformationofficers
+56.Eachpublicandprivatebodymustmakeprovision,inthemannerprescribedin
+section17ofthePromotionofAccesstoInformationAct,withthenecessarychanges,
+forthedesignationof—
+(a) suchanumberofpersons,ifany,asdeputyinformationofficersasisnecessary 10
+toperformthedutiesandresponsibilitiesassetoutinsection55(1)ofthisAct;
+and
+(b) anypowerordutyconferredorimposedonaninformationofficerbythisAct
+toadeputyinformationofficerofthatpublicorprivatebody.
+CHAPTER6 15
+PRIORAUTHORISATION
+Priorauthorisation
+Processingsubjecttopriorauthorisation
+57.(1)TheresponsiblepartymustobtainpriorauthorisationfromtheRegulator,in
+termsofsection58,priortoanyprocessingifthatresponsiblepartyplansto— 20
+(a) processanyuniqueidentifiersofdatasubjects—
+(i) forapurposeotherthantheoneforwhichtheidentifierwasspecifically
+intendedatcollection;and
+(ii) with the aim of linking the information together with information
+processedbyotherresponsibleparties; 25
+(b) process information on criminal behaviour or on unlawful or objectionable
+conductonbehalfofthirdparties;
+(c) processinformationforthepurposesofcreditreporting;or
+(d) transfer special personal information, as referred to in section 26, or the
+personalinformationofchildrenasreferredtoinsection34,toathirdpartyin 30
+aforeigncountrythatdoesnotprovideanadequatelevelofprotectionforthe
+processingofpersonalinformationasreferredtoinsection72.
+(2)Theprovisionsofsubsection(1)maybeappliedbytheRegulatortoothertypesof
+informationprocessingbylaworregulationifsuchprocessingcarriesaparticularrisk
+forthelegitimateinterestsofthedatasubject. 35
+(3)Thissectionandsection58arenotapplicableifacodeofconducthasbeenissued
+andhascomeintoforceintermsofChapter7inaspecificsectororsectorsofsociety.
+(4)Aresponsiblepartymustobtainpriorauthorisationasreferredtoinsubsection(1)
+onlyonceandnoteachtimethatpersonalinformationisreceivedorprocessed,except
+where the processing departs from that which has been authorised in accordance with 40
+theprovisionsofsubsection(1).
+ResponsiblepartytonotifyRegulatorifprocessingissubjecttopriorauthorisation
+58.(1)Informationprocessingascontemplatedinsection57(1)mustbenotifiedas
+suchbytheresponsiblepartytotheRegulator.
+(2) Responsible parties may not carry out information processing that has been 45
+notifiedtotheRegulatorintermsofsubsection(1)untiltheRegulatorhascompletedits
+investigation or until they have received notice that a more detailed investigation will
+notbeconducted.
+
+68 No. 37067 GOVERNMENT GAZETTE, 26 November 2013
+Act No. 4 of 2013 Protection of Personal Information Act, 2013
+68
+(3)Inthecaseofthenotificationofinformationprocessingtowhichsection57(1)is
+applicable,theRegulatormustinformtheresponsiblepartyinwritingwithinfourweeks
+ofthenotificationastowhetherornotitwillconductamoredetailedinvestigation.
+(4)IntheeventthattheRegulatordecidestoconductamoredetailedinvestigation,it
+must indicate the period within which it plans to conduct this investigation, which 5
+periodmustnotexceed13weeks.
+(5)Onconclusionofthemoredetailedinvestigationreferredtoinsubsection(4)the
+Regulator must issue a statement concerning the lawfulness of the information
+processing.
+(6) A statement by the Regulator in terms of subsection (5), to the extent that the 10
+informationprocessingisnotlawful,isdeemedtobeanenforcementnoticeservedin
+termsofsection95ofthisAct.
+(7)Aresponsible party that has suspended its processing as required by subsection
+(2),andwhichhasnotreceivedtheRegulator’sdecisionwithinthetimelimitsspecified
+in subsections (3) and (4), may presume a decision in its favour and continue with its 15
+processing.
+Failuretonotifyprocessingsubjecttopriorauthorisation
+59.Ifsection58(1)or(2)iscontravened,theresponsiblepartyisguiltyofanoffence
+andliabletoapenaltyassetoutinsection107.
+CHAPTER7 20
+CODESOFCONDUCT
+Issuingofcodesofconduct
+60.(1)TheRegulatormayfromtimetotimeissuecodesofconduct.
+(2)Acodeofconductmust—
+(a) incorporatealltheconditionsforthelawfulprocessingofpersonalinforma- 25
+tion or set out obligations that provide a functional equivalent of all the
+obligationssetoutinthoseconditions;and
+(b) prescribe how the conditions for the lawful processing of personal informa-
+tionaretobeapplied,oraretobecompliedwith,giventheparticularfeatures
+ofthesectororsectorsofsocietyinwhichtherelevantresponsiblepartiesare 30
+operating.
+(3)Acodeofconductmayapplyinrelationtoanyoneormoreofthefollowing:
+(a) Anyspecifiedinformationorclassofinformation;
+(b) anyspecifiedbodyorclassofbodies;
+(c) anyspecifiedactivityorclassofactivities;or 35
+(d) any specified industry, profession, or vocation or class of industries,
+professions,orvocations.
+(4)Acodeofconductmustalso—
+(a) specifyappropriatemeasures—
+(i) for information matching programmes if such programmes are used 40
+withinaspecificsector;or
+(ii) for protecting the legitimate interests of data subjects insofar as
+automateddecisionmaking,asreferredtoinsection71,isconcerned;
+(b) provideforthereviewofthecodebytheRegulator;and
+(c) providefortheexpiryofthecode. 45
+Processforissuingcodesofconduct
+61.(1)TheRegulatormayissueacodeofconductundersection60—
+(a) on the Regulator’s own initiative, but after consultation with affected
+stakeholdersorabodyrepresentingsuchstakeholders;or
+
+70 No. 37067 GOVERNMENT GAZETTE, 26 November 2013
+Act No. 4 of 2013 Protection of Personal Information Act, 2013
+70
+(b) ontheapplication,intheprescribedform,byabodywhichis,intheopinion
+oftheRegulator,sufficientlyrepresentativeofanyclassofbodies,orofany
+industry,profession,orvocationasdefinedinthecodeinrespectofsuchclass
+ofbodiesorofanysuchindustry,professionorvocation.
+(2)TheRegulatormustgivenoticeintheGazettethattheissuingofacodeofconduct 5
+isbeingconsidered,whichnoticemustcontainastatementthat—
+(a) the details of the code of conduct being considered, including a draft of the
+proposedcode,maybeobtainedfromtheRegulator;and
+(b) submissions on the proposed code may be made in writing to the Regulator
+withinsuchperiodasisspecifiedinthenotice. 10
+(3) The Regulator may not issue a code of conduct unless it has considered the
+submissionsmadetotheRegulatorintermsofsubsection(2)(b),ifany,andissatisfied
+thatallpersonsaffectedbytheproposedcodehavehadareasonableopportunitytobe
+heard.
+(4) The decision as to whether an application for the issuing of a code has been 15
+successfulmustbemadewithinareasonableperiodwhichmustnotexceed13weeks.
+Notification,availabilityandcommencementofcodeofconduct
+62. (1) If a code of conduct is issued under section 60 the Regulator must ensure
+that—
+(a) there is published in the Gazette, as soon as reasonably practicable after the 20
+codeisissued,anoticeindicating—
+(i) thatthecodehasbeenissued;and
+(ii) wherecopiesofthecodeareavailableforinspectionfreeofchargeand
+forpurchase;and
+(b) aslongasthecoderemainsinforce,copiesofitareavailable— 25
+(i) ontheRegulator’swebsite;
+(ii) forinspectionbymembersofthepublicfreeofchargeattheRegulator’s
+offices;and
+(iii) forpurchaseorcopyingbymembersofthepublicatareasonableprice
+attheRegulator’soffices. 30
+(2)Acodeofconductissuedundersection60comesintoforceonthe28thdayafter
+thedateofitsnotificationintheGazetteoronsuchlaterdateasmaybespecifiedinthe
+codeandisbindingoneveryclassorclassesofbody,industry,professionorvocation
+referredtotherein.
+Procedurefordealingwithcomplaints 35
+63. (1) A code of conduct may prescribe procedures for making and dealing with
+complaintsallegingabreachofthecode,butnosuchprovisionmaylimitorrestrictany
+provisionofChapter10.
+(2) If the code sets out procedures for making and dealing with complaints, the
+Regulatormustbesatisfiedthat— 40
+(a) theproceduresmeetthe—
+(i) prescribedstandards;and
+(ii) guidelinesissuedbytheRegulatorintermsofsection65,
+relatingtothemakingofanddealingwithcomplaints;
+(b) thecodeprovidesfortheappointmentofanindependentadjudicatortowhom 45
+complaintsmaybemade;
+(c) thecodeprovidesthat,inexercisinghisorherpowersandperforminghisor
+her functions, under the code, an adjudicator for the code must have due
+regardtothematterslistedinsection44;
+(d) the code requires the adjudicator to prepare and submit a report, in a form 50
+satisfactorytotheRegulator,totheRegulatorwithinfivemonthsoftheendof
+a financial year of the Regulator on the operation of the code during that
+financialyear;and
+(e) thecoderequiresthereportpreparedforeachyeartospecifythenumberand
+nature of complaints made to an adjudicator under the code during the 55
+relevantfinancialyear.
+
+72 No. 37067 GOVERNMENT GAZETTE, 26 November 2013
+Act No. 4 of 2013 Protection of Personal Information Act, 2013
+72
+(3)Aresponsiblepartyordatasubjectwhoisaggrievedbyadetermination,including
+any declaration, order or direction that is included in the determination, made by an
+adjudicatorafterhavinginvestigatedacomplaintrelatingtotheprotectionofpersonal
+information under an approved code of conduct, may submit a complaint in terms of
+section74(2)withtheRegulatoragainstthedeterminationuponpaymentofaprescribed 5
+fee.
+(4) The adjudicator’s determination continues to have effect unless and until the
+RegulatormakesadeterminationunderChapter10relatingtothecomplaintorunless
+theRegulatordeterminesotherwise.
+Amendmentandrevocationofcodesofconduct 10
+64.(1)TheRegulatormayamendorrevokeacodeofconductissuedundersection
+60.
+(2) The provisions of sections 60 to 63 apply in respect of any amendment or
+revocationofacodeofconduct.
+Guidelinesaboutcodesofconduct 15
+65.(1)TheRegulatormayprovidewrittenguidelines—
+(a) to assist bodies to develop codes of conduct or to apply approved codes of
+conduct;
+(b) relating to making and dealing with complaints under approved codes of
+conduct;and 20
+(c) about matters the Regulator may consider in deciding whether to approve a
+codeofconductoravariationorrevocationofanapprovedcodeofconduct.
+(2)TheRegulatormusthaveregardtotheguidelinesassetoutinsection7(3)(a)to
+(d)whenconsideringtheapprovalofacodeofconductfortheprocessingofpersonal
+information for exclusively journalistic purposes where the responsible party is not 25
+subjecttoacodeofethicsasreferredtoinsection7(1).
+(3)Beforeprovidingguidelinesforthepurposesofsubsection(1)(b),theRegulator
+mustgiveeveryonetheRegulatorconsidershasarealandsubstantiallegitimateinterest
+inthematterscoveredbytheproposedguidelinesanopportunitytocommentonthem.
+(4) The Regulator must publish guidelines provided under subsection (1) in the 30
+Gazette.
+Registerofapprovedcodesofconduct
+66.(1)TheRegulatormustkeeparegisterofapprovedcodesofconduct.
+(2)TheRegulatormaydecidetheformoftheregisterandhowitistobekept.
+(3)TheRegulatormustmaketheregisteravailabletothepublicinthewaythatthe 35
+Regulatordetermines.
+(4)TheRegulatormaychargereasonablefeesfor—
+(a) makingtheregisteravailabletothepublic;or
+(b) providingcopiesof,orextractsfrom,theregister.
+Reviewofoperationofapprovedcodeofconduct 40
+67.(1)TheRegulatormay,onitsowninitiative,reviewtheoperationofanapproved
+codeofconduct.
+(2)TheRegulatormaydooneormoreofthefollowingforthepurposesofthereview:
+(a) Considertheprocessunderthecodeformakinganddealingwithcomplaints;
+(b) inspecttherecordsofanadjudicatorforthecode; 45
+(c) considertheoutcomeofcomplaintsdealtwithunderthecode;
+(d) interviewanadjudicatorforthecode;and
+(e) appoint experts to review those provisions of the code that the Regulator
+believesrequireexpertevaluation.
+
+74 No. 37067 GOVERNMENT GAZETTE, 26 November 2013
+Act No. 4 of 2013 Protection of Personal Information Act, 2013
+74
+(3)ThereviewmayinformadecisionbytheRegulatorundersection64torevokethe
+approvedcodeofconductwithimmediateeffectoratafuturedatetobedeterminedby
+theRegulator.
+Effectoffailuretocomplywithcodeofconduct
+68. If a code issued under section 60 is in force, failure to comply with the code is 5
+deemed to be a breach of the conditions for the lawful processing of personal
+informationreferredtoinChapter3andisdealtwithintermsofChapter10.
+CHAPTER8
+RIGHTSOFDATASUBJECTSREGARDINGDIRECTMARKETING
+BYMEANSOFUNSOLICITEDELECTRONICCOMMUNICATIONS, 10
+DIRECTORIESANDAUTOMATEDDECISIONMAKING
+Directmarketingbymeansofunsolicitedelectroniccommunications
+69. (1) The processing of personal information of a data subject for the purpose of
+direct marketing by means of any form of electronic communication, including
+automaticcallingmachines,facsimilemachines,SMSsore-mailisprohibitedunlessthe 15
+datasubject—
+(a) hasgivenhis,heroritsconsenttotheprocessing;or
+(b) is,subjecttosubsection(3),acustomeroftheresponsibleparty.
+(2)(a)Aresponsiblepartymayapproachadatasubject—
+(i) whoseconsentisrequiredintermsofsubsection(1)(a);and 20
+(ii) whohasnotpreviouslywithheldsuchconsent,
+onlyonceinordertorequesttheconsentofthatdatasubject.
+(b)Thedatasubject’sconsentmustberequestedintheprescribedmannerandform.
+(3)Aresponsiblepartymayonlyprocessthepersonalinformationofadatasubject
+whoisacustomeroftheresponsiblepartyintermsofsubsection(1)(b)— 25
+(a) iftheresponsiblepartyhasobtainedthecontactdetailsofthedatasubjectin
+thecontextofthesaleofaproductorservice;
+(b) for the purpose of direct marketing of the responsible party’s own similar
+productsorservices;and
+(c) ifthedatasubjecthasbeengivenareasonableopportunitytoobject,freeof 30
+chargeandinamannerfreeofunnecessaryformality,tosuchuseofhis,her
+oritselectronicdetails—
+(i) atthetimewhentheinformationwascollected;and
+(ii) on the occasion of each communication with the data subject for the
+purposeofmarketingifthedatasubjecthasnotinitiallyrefusedsuchuse. 35
+(4)Anycommunicationforthepurposeofdirectmarketingmustcontain—
+(a) details of the identity of the sender or the person on whose behalf the
+communicationhasbeensent;and
+(b) anaddressorothercontactdetailstowhichtherecipientmaysendarequest
+thatsuchcommunicationscease. 40
+(5)‘‘Automaticcallingmachine’’,forpurposesofsubsection(1),meansamachine
+thatisabletodoautomatedcallswithouthumanintervention.
+Directories
+70. (1) A data subject who is a subscriber to a printed or electronic directory of
+subscribersavailabletothepublicorobtainablethroughdirectoryenquiryservices,in 45
+whichhis,heroritspersonalinformationisincluded,mustbeinformed,freeofcharge
+andbeforetheinformationisincludedinthedirectory—
+(a) aboutthepurposeofthedirectory;and
+
+76 No. 37067 GOVERNMENT GAZETTE, 26 November 2013
+Act No. 4 of 2013 Protection of Personal Information Act, 2013
+76
+(b) aboutanyfurtherusestowhichthedirectorymaypossiblybeput,basedon
+searchfunctionsembeddedinelectronicversionsofthedirectory.
+(2)Adatasubjectmustbegivenareasonableopportunitytoobject,freeofchargeand
+in a manner free of unnecessary formality, to such use of his, her or its personal
+informationortorequestverification,confirmationorwithdrawalofsuchinformationif 5
+thedatasubjecthasnotinitiallyrefusedsuchuse.
+(3)Subsections(1)and(2)donotapplytoeditionsofdirectoriesthatwereproduced
+inprintedoroff-lineelectronicformpriortothecommencementofthissection.
+(4)Ifthepersonalinformationofdatasubjectswhoaresubscriberstofixedormobile
+publicvoicetelephonyserviceshavebeenincludedinapublicsubscriberdirectoryin 10
+conformitywiththeconditionsforthelawfulprocessingofpersonalinformationprior
+tothecommencementofthissection,thepersonalinformationofsuchsubscribersmay
+remainincludedinthispublicdirectoryinitsprintedorelectronicversions,afterhaving
+receivedtheinformationrequiredbysubsection(1).
+(5)‘‘Subscriber’’,forpurposesofthissection,meansanypersonwhoispartytoa 15
+contractwiththeproviderofpubliclyavailableelectroniccommunicationsservicesfor
+thesupplyofsuchservices.
+Automateddecisionmaking
+71.(1)Subjecttosubsection(2),adatasubjectmaynotbesubjecttoadecisionwhich
+results in legal consequences for him, her or it, or which affects him, her or it to a 20
+substantial degree, which is based solely on the basis of the automated processing of
+personal information intended to provide a profile of such person including his or her
+performance at work, or his, her or its credit worthiness, reliability, location, health,
+personalpreferencesorconduct.
+(2)Theprovisionsofsubsection(1)donotapplyifthedecision— 25
+(a) hasbeentakeninconnectionwiththeconclusionorexecutionofacontract,
+and—
+(i) therequestofthedatasubjectintermsofthecontracthasbeenmet;or
+(ii) appropriate measures have been taken to protect the data subject’s
+legitimateinterests;or 30
+(b) is governed by a law or code of conduct in which appropriate measures are
+specifiedforprotectingthelegitimateinterestsofdatasubjects.
+(3)Theappropriatemeasures,referredtoinsubsection(2)(a)(ii),must—
+(a) provide an opportunity for a data subject to make representations about a
+decisionreferredtoinsubsection(1);and 35
+(b) require a responsible party to provide a data subject with sufficient
+information about the underlying logic of the automated processing of the
+informationrelatingtohimorhertoenablehimorhertomakerepresentations
+intermsofparagraph(a).
+CHAPTER9 40
+TRANSBORDERINFORMATIONFLOWS
+TransfersofpersonalinformationoutsideRepublic
+72. (1) A responsible party in the Republic may not transfer personal information
+aboutadatasubjecttoathirdpartywhoisinaforeigncountryunless—
+(a) the third party who is the recipient of the information is subject to a law, 45
+bindingcorporaterulesorbindingagreementwhichprovideanadequatelevel
+ofprotectionthat—
+(i) effectivelyupholdsprinciplesforreasonableprocessingoftheinforma-
+tion that are substantially similar to the conditions for the lawful
+processing of personal information relating to a data subject who is a 50
+naturalpersonand,whereapplicable,ajuristicperson;and
+
+78 No. 37067 GOVERNMENT GAZETTE, 26 November 2013
+Act No. 4 of 2013 Protection of Personal Information Act, 2013
+78
+(ii) includesprovisions,thataresubstantiallysimilartothissection,relating
+tothefurthertransferofpersonalinformationfromtherecipienttothird
+partieswhoareinaforeigncountry;
+(b) thedatasubjectconsentstothetransfer;
+(c) the transfer is necessary for the performance of a contract between the data 5
+subjectandtheresponsibleparty,orfortheimplementationofpre-contractual
+measurestakeninresponsetothedatasubject’srequest;
+(d) the transfer is necessary for the conclusion or performance of a contract
+concludedintheinterestofthedatasubjectbetweentheresponsiblepartyand
+athirdparty;or 10
+(e) thetransferisforthebenefitofthedatasubject,and—
+(i) itisnotreasonablypracticabletoobtaintheconsentofthedatasubjectto
+thattransfer;and
+(ii) ifitwerereasonablypracticabletoobtainsuchconsent,thedatasubject
+wouldbelikelytogiveit. 15
+(2)Forthepurposeofthissection—
+(a) ‘‘bindingcorporaterules’’meanspersonalinformationprocessingpolicies,
+withinagroupofundertakings,whichareadheredtobyaresponsiblepartyor
+operator within that group of undertakings when transferring personal
+information to a responsible party or operator within that same group of 20
+undertakingsinaforeigncountry;and
+(b) ‘‘groupofundertakings’’meansacontrollingundertakinganditscontrolled
+undertakings.
+CHAPTER10
+ENFORCEMENT 25
+Interferencewithprotectionofpersonalinformationofdatasubject
+73.ForthepurposesofthisChapter,interferencewiththeprotectionofthepersonal
+informationofadatasubjectconsists,inrelationtothatdatasubject,of—
+(a) anybreachoftheconditionsforthelawfulprocessingofpersonalinformation
+asreferredtoinChapter3; 30
+(b) non-compliancewithsection22,54,69,70,71or72;or
+(c) abreachoftheprovisionsofacodeofconductissuedintermsofsection60.
+Complaints
+74.(1)AnypersonmaysubmitacomplainttotheRegulatorintheprescribedmanner
+andformalleginginterferencewiththeprotectionofthepersonalinformationofadata 35
+subject.
+(2) A responsible party or data subject may, in terms of section 63(3), submit a
+complainttotheRegulatorintheprescribedmannerandformifhe,sheoritisaggrieved
+bythedeterminationofanadjudicator.
+ModeofcomplaintstoRegulator 40
+75.(1)AcomplainttotheRegulatormustbemadeinwriting.
+(2) The Regulator must give such reasonable assistance as is necessary in the
+circumstancestoenableaperson,whowishestomakeacomplainttotheRegulator,to
+putthecomplaintinwriting.
+Actiononreceiptofcomplaint 45
+76.(1)Onreceivingacomplaintintermsofsection74,theRegulatormay—
+(a) conductapre-investigationasreferredtoinsection79;
+
+80 No. 37067 GOVERNMENT GAZETTE, 26 November 2013
+Act No. 4 of 2013 Protection of Personal Information Act, 2013
+80
+(b) act,atanytimeduringtheinvestigationandwhereappropriate,asconciliator
+inrelationtoanyinterferencewiththeprotectionofthepersonalinformation
+ofadatasubjectintheprescribedmanner;
+(c) decide,inaccordancewithsection77,totakenoactiononthecomplaintor,
+asthecasemaybe,requirenofurtheractioninrespectofthecomplaint; 5
+(d) conductafullinvestigationofthecomplaint;
+(e) referthecomplaint,intermsofsection92,totheEnforcementCommittee;or
+(f) takesuchfurtheractionasiscontemplatedbythisChapter.
+(2)TheRegulatormust,assoonasisreasonablypracticable,advisethecomplainant
+andtheresponsiblepartytowhomthecomplaintrelatesofthecourseofactionthatthe 10
+Regulatorproposestoadoptundersubsection(1).
+(3) The Regulator may, on its own initiative, commence an investigation into the
+interferencewiththeprotectionofthepersonalinformationofadatasubjectasreferred
+toinsection73.
+Regulatormaydecidetotakenoactiononcomplaint 15
+77.(1)TheRegulator,afterinvestigatingacomplaintreceivedintermsofsection73,
+maydecidetotakenoactionor,asthecasemaybe,requirenofurtheractioninrespect
+ofthecomplaintif,intheRegulator’sopinion—
+(a) thelengthoftimethathaselapsedbetweenthedatewhenthesubjectmatter
+ofthecomplaintaroseandthedatewhenthecomplaintwasmadeissuchthat 20
+aninvestigationofthecomplaintisnolongerpracticableordesirable;
+(b) thesubjectmatterofthecomplaintistrivial;
+(c) thecomplaintisfrivolousorvexatiousorisnotmadeingoodfaith;
+(d) the complainant does not desire that action be taken or, as the case may be,
+continued; 25
+(e) the complainant does not have a sufficient personal interest in the subject
+matterofthecomplaint;or
+(f) incaseswherethecomplaintrelatestoamatterinrespectofwhichacodeof
+conductisinforceandthecodeofconductmakesprovisionforacomplaints
+procedure,thecomplainanthasfailedtopursue,ortopursuefully,anavenue 30
+of redress available under that complaints procedure that it would be
+reasonableforthecomplainanttopursue.
+(2) Notwithstanding anything in subsection (1), the Regulator may in its discretion
+decidenottotakeanyfurtheractiononacomplaintif,inthecourseoftheinvestigation
+ofthecomplaint,itappearstotheRegulatorthat,havingregardtoallthecircumstances 35
+ofthecase,anyfurtheractionisunnecessaryorinappropriate.
+(3)InanycasewheretheRegulatordecidestotakenoaction,ornofurtheraction,on
+acomplaint,theRegulatormustinformthecomplainantofthatdecisionandthereasons
+forit.
+Referralofcomplainttoregulatorybody 40
+78.(1)If,onreceivingacomplaintintermsofsection74,theRegulatorconsidersthat
+the complaint relates, in whole or in part, to a matter that is more properly within the
+jurisdiction of another regulatory body established in terms of any law, the Regulator
+must forthwith determine whether the complaint should be dealt with, in whole or in
+part,underthisActafterconsultationwiththebodyconcerned. 45
+(2) If the Regulator determines that the complaint should be dealt with by another
+body, the Regulator must forthwith refer the complaint to that body to be dealt with
+accordinglyandmustnotifythecomplainantofthereferral.
+Pre-investigationproceedingsofRegulator
+79. Before proceeding to investigate any matter in terms of this Chapter, the 50
+Regulatormust,intheprescribedmanner,inform—
+
+82 No. 37067 GOVERNMENT GAZETTE, 26 November 2013
+Act No. 4 of 2013 Protection of Personal Information Act, 2013
+82
+(a) thecomplainant,thedatasubjecttowhomtheinvestigationrelates(ifnotthe
+complainant)andanypersonallegedtobeaggrieved(ifnotthecomplainant),
+oftheRegulator’sintentiontoconducttheinvestigation;and
+(b) theresponsiblepartytowhomtheinvestigationrelatesofthe—
+(i) detailsofthecomplaintor,asthecasemaybe,thesubjectmatterofthe 5
+investigation;and
+(ii) right of that responsible party to submit to the Regulator, within a
+reasonableperiod,awrittenresponseinrelationtothecomplaintor,as
+thecasemaybe,thesubject-matteroftheinvestigation.
+Settlementofcomplaints 10
+80. If it appears from a complaint, or any written response made in relation to a
+complaintundersection79(b)(ii),thatitmaybepossibletosecure—
+(a) asettlementbetweenanyofthepartiesconcerned;and
+(b) ifappropriate,asatisfactoryassuranceagainsttherepetitionofanyactionthat
+is the subject matter of the complaint or the doing of further actions of a 15
+similarkindbythepersonconcerned,
+the Regulator may, without investigating the complaint or, as the case may be,
+investigatingthecomplaintfurther,intheprescribedmanner,useitsbestendeavoursto
+securesuchasettlementandassurance.
+InvestigationproceedingsofRegulator 20
+81.ForthepurposesoftheinvestigationofacomplainttheRegulatormay—
+(a) summon and enforce the appearance of persons before the Regulator and
+compel them to give oral or written evidence on oath and to produce any
+records and things that the Regulator considers necessary to investigate the
+complaint,inthesamemannerandtothesameextentastheHighCourt; 25
+(b) administeroaths;
+(c) receiveandacceptanyevidenceandotherinformation,whetheronoath,by
+affidavitorotherwise,thattheRegulatorseesfit,whetherornotitisorwould
+beadmissibleinacourtoflaw;
+(d) at any reasonable time, subject to section 81, enter and search any premises 30
+occupiedbyaresponsibleparty;
+(e) conduct a private interview with any person in any premises entered under
+section84subjecttosection82;and
+(f) otherwisecarryoutinthosepremisesanyinquiriesthattheRegulatorseesfit
+intermsofsection82. 35
+Issueofwarrants
+82.(1)AjudgeoftheHighCourt,aregionalmagistrateoramagistrate,ifsatisfiedby
+information on oath supplied by the Regulator that there are reasonable grounds for
+suspectingthat—
+(a) a responsible party is interfering with the protection of the personal 40
+informationofadatasubject;or
+(b) anoffenceunderthisActhasbeenorisbeingcommitted,
+andthatevidenceofthecontraventionorofthecommissionoftheoffenceistobefound
+onanypremisesspecifiedintheinformation,thatarewithinthejurisdictionofthatjudge
+or magistrate, may, subject to subsection (2), grant a warrant to enter and search such 45
+premises.
+(2)Awarrantissuedundersubsection(1)authorisesanyoftheRegulator’smembers
+orstaffmembers,subjecttosection84,atanytimewithinsevendaysofthedateofthe
+warrant to enter the premises as identified in the warrant, to search them, to inspect,
+examine, operate and test any equipment found there which is used or intended to be 50
+
+84 No. 37067 GOVERNMENT GAZETTE, 26 November 2013
+Act No. 4 of 2013 Protection of Personal Information Act, 2013
+84
+used for the processing of personal information and to inspect and seize any record,
+othermaterialorequipmentfoundtherewhichmaybesuchevidenceasismentionedin
+thatsubsection.
+Requirementsforissuingofwarrant
+83.(1)Ajudgeormagistratemustnotissueawarrantundersection82unlesssatisfied 5
+that—
+(a) the Regulator has given seven days’notice in writing to the occupier of the
+premisesinquestiondemandingaccesstothepremises;
+(b) either—
+(i) access was demanded at a reasonable hour and was unreasonably 10
+refused;or
+(ii) although entry to the premises was granted, the occupier unreasonably
+refusedtocomplywitharequestbyanyoftheRegulator’smembersor
+staff to permit the members or the members of staff to do any of the
+thingsreferredtoinsection82(2);and 15
+(c) thattheoccupier,has,aftertherefusal,beennotifiedbytheRegulatorofthe
+applicationforthewarrantandhashadanopportunityofbeingheardonthe
+questionwhetherthewarrantshouldbeissued.
+(2)Subsection(1)doesnotapplyifthejudgeormagistrateissatisfiedthatthecaseis
+one of urgency or that compliance with that subsection would defeat the object of the 20
+entry.
+(3)Ajudgeormagistratewhoissuesawarrantundersection82mustalsoissuetwo
+copiesofitandcertifythemclearlyascopies.
+Executionofwarrants
+84.(1)Apoliceofficerwhoisassistingapersonauthorisedtoconductanentryand 25
+search in terms of a warrant issued under section 82 may overcome resistance to the
+entryandsearchbyusingsuchforceasisreasonablynecessary.
+(2)Awarrantissuedunderthissectionmustbeexecutedatareasonablehourunless
+itappearstothepersonexecutingitthattherearereasonablegroundsforsuspectingthat
+theevidenceinquestionwouldnotbefoundifitweresoexecuted. 30
+(3) If the person who occupies the premises in respect of which a warrant is issued
+undersection82ispresentwhenthewarrantisexecuted,heorshemustbeshownthe
+warrant and supplied with a copy of it, and if that person is not present a copy of the
+warrantmustbeleftinaprominentplaceonthepremises.
+(4)Apersonseizinganythinginpursuanceofawarrantundersection82mustgivea 35
+receipttotheoccupierorleavethereceiptonthepremises.
+(5)Anythingsoseizedmayberetainedforaslongasisnecessaryinallcircumstances
+but the person in occupation of the premises in question must be given a copy of any
+documentation that is seized if he or she so requests and the person executing the
+warrantconsidersthatitcanbedonewithoutunduedelay. 40
+(6)Apersonauthorisedtoconductanentryandsearchintermsofsection82mustbe
+accompaniedandassistedbyapoliceofficer.
+(7)Apersonwhoentersandsearchesanypremisesunderthissectionmustconduct
+the entry and search with strict regard for decency and order, and with regard to each
+person’srighttodignity,freedom,securityandprivacy. 45
+(8) A person who enters and searches premises under this section must before
+questioninganyperson—
+(a) advise that person of the right to be assisted at the time by an advocate or
+attorney;and
+(b) allowthatpersontoexercisethatright. 50
+(9)Noself-incriminatinganswergivenorstatementmadetoapersonwhoconducts
+asearchintermsofawarrantissuedundersection82isadmissibleasevidenceagainst
+thepersonwhogavetheanswerormadethestatementincriminalproceedings,except
+in criminal proceedings for perjury or in which that person is tried for an offence
+
+86 No. 37067 GOVERNMENT GAZETTE, 26 November 2013
+Act No. 4 of 2013 Protection of Personal Information Act, 2013
+86
+contemplatedinsection102andthenonlytotheextentthattheanswerorstatementis
+relevanttoprovetheoffencecharged.
+Mattersexemptfromsearchandseizure
+85.IftheRegulatorhasgrantedanexemptionintermsofsection37,theinformation
+that is processed in terms of that exemption is not subject to search and seizure 5
+empoweredbyawarrantissuedundersection82.
+Communicationbetweenlegaladviserandclientexempt
+86. (1) Subject to the provisions of this section, the powers of search and seizure
+conferredbyawarrantissuedundersection82mustnotbeexercisedinrespectof—
+(a) anycommunicationbetweenaprofessionallegaladviserandhisorherclient 10
+inconnectionwiththegivingoflegaladvicetotheclientwithrespecttohis
+orherobligations,liabilitiesorrights;or
+(b) anycommunicationbetweenaprofessionallegaladviserandhisorherclient,
+orbetweensuchanadviserorhisorherclientandanyotherperson,madein
+connection with or in contemplation of proceedings under or arising out of 15
+thisAct, including proceedings before a court, and for the purposes of such
+proceedings.
+(2)Subsection(1)appliesalsoto—
+(a) anycopyorotherrecordofanysuchcommunicationasismentionedtherein;
+and 20
+(b) anydocumentorarticleenclosedwithorreferredtoinanysuchcommunica-
+tionifmadeinconnectionwiththegivingofanyadviceor,asthecasemaybe,
+in connection with or in contemplation of and for the purposes of such
+proceedingsasarementionedtherein.
+Objectiontosearchandseizure 25
+87.Ifthepersoninoccupationofanypremisesinrespectofwhichawarrantisissued
+underthisActobjectstotheinspectionorseizureunderthewarrantofanymaterialon
+thegroundthatit—
+(a) containsprivilegedinformationandrefusestheinspectionorremovalofsuch
+articleordocument,thepersonexecutingthewarrantorsearchmust,ifheor 30
+sheisoftheopinionthatthearticleordocumentcontainsinformationthathas
+abearingontheinvestigationandthatsuchinformationisnecessaryforthe
+investigation,requesttheRegistraroftheHighCourtwhichhasjurisdictionor
+his or her delegate, to attach and remove that article or document for safe
+custody until a court of law has made a ruling on the question whether the 35
+informationconcernedisprivilegedornot;or
+(b) consistspartlyofmattersinrespectofwhichthosepowersarenotexercised,
+he or she must, if the person executing the warrant so requests, furnish that
+person with a copy of so much of the material as is not exempt from those
+powers. 40
+Returnofwarrants
+88.Awarrantissuedundersection82mustbereturnedtothecourtfromwhichitwas
+issued—
+(a) afterbeingexecuted;or
+(b) ifnotexecutedwithinthetimeauthorisedforitsexecution, 45
+andthepersonwhohasexecutedthewarrantmustmakeanendorsementonitstating
+whatpowershavebeenexercisedbyhimorherunderthewarrant.
+
+88 No. 37067 GOVERNMENT GAZETTE, 26 November 2013
+Act No. 4 of 2013 Protection of Personal Information Act, 2013
+88
+Assessment
+89. (1)The Regulator, on its own initiative, or at the request by or on behalf of the
+responsible party, data subject or any other person must make an assessment in the
+prescribed manner of whether an instance of processing of personal information
+complieswiththeprovisionsofthisAct. 5
+(2)TheRegulatormustmaketheassessmentifitappearstobeappropriate,unless,
+wheretheassessmentismadeonrequest,theRegulatorhasnotbeensuppliedwithsuch
+informationasitmayreasonablyrequireinorderto—
+(a) satisfyitselfastotheidentityofthepersonmakingtherequest;and
+(b) enableittoidentifytheactioninquestion. 10
+(3)ThematterstowhichtheRegulatormayhaveregardindeterminingwhetheritis
+appropriatetomakeanassessmentinclude—
+(a) theextenttowhichtherequestappearstoittoraiseamatterofsubstance;
+(b) anyunduedelayinmakingtherequest;and
+(c) whetherornotthepersonmakingtherequestisentitledtomakeanapplication 15
+intermsofsection23or24inrespectofthepersonalinformationinquestion.
+(4) If the Regulator has received a request under this section it must notify the
+requester—
+(a) whetherithasmadeanassessmentasaresultoftherequest;and
+(b) to the extent that it considers appropriate, having regard in particular to any 20
+exemption which has been granted by the Regulator in terms of section 37
+from section 23 or 24 applying in relation to the personal information
+concerned,ofanyviewformedoractiontakenasaresultoftherequest.
+Informationnotice
+90.(1)IftheRegulator— 25
+(a) has received a request under section 89 in respect of any processing of
+personalinformation;or
+(b) reasonablyrequiresanyinformationforthepurposeofdeterminingwhether
+the responsible party has interfered or is interfering with the personal
+informationofadatasubject, 30
+theRegulatormayservetheresponsiblepartywithaninformationnoticerequiringthe
+responsiblepartytofurnishtheRegulator,withinaspecifiedperiod,inaformspecified
+inthenotice,withareportindicatingthattheprocessingistakingplaceincompliance
+with the provisions of theAct, or with such information relating to the request or to
+compliancewiththeActasissospecified. 35
+(2)Aninformationnoticemustcontainparticularsoftherightofappealconferredby
+section97,and—
+(a) in a case falling within subsection (1)(a), a statement that the Regulator has
+receivedarequestundersection89inrelationtothespecifiedprocessing;or
+(b) in a case falling within subsection (1)(b), a statement that the Regulator 40
+regards the specified information as relevant for the purpose of determining
+whether the responsible party has complied, or is complying, with the
+conditionsforthelawfulprocessingofpersonalinformationandthereasons
+forregardingitasrelevantforthatpurpose.
+(3)Subjecttosubsection(5),theperiodspecifiedinaninformationnoticemustnot 45
+expirebeforetheendoftheperiodwithinwhichanappealcanbebroughtagainstthe
+noticeand,ifsuchanappealisbrought,theinformationneednotbefurnishedpending
+thedeterminationorwithdrawaloftheappeal.
+(4)IftheRegulatorconsidersthattheinformationisrequiredasamatterofurgency,
+itmayincludeinthenoticeastatementtothateffectandastatementofitsreasonsfor 50
+reachingthatconclusion,andinthateventsubsection(3)doesnotapply.
+
+90 No. 37067 GOVERNMENT GAZETTE, 26 November 2013
+Act No. 4 of 2013 Protection of Personal Information Act, 2013
+90
+(5)Anoticeintermsofsubsection(4)maynotrequiretheinformationtobefurnished
+beforetheendofaperiodofthreedaysbeginningwiththedayonwhichthenoticeis
+served.
+(6)AninformationnoticemaynotrequirearesponsiblepartytofurnishtheRegulator
+withanycommunicationbetweena— 5
+(a) professionallegaladviserandhisorherclientinconnectionwiththegivingof
+legaladviceontheclient’sobligations,liabilitiesorrightsunderthisAct;or
+(b) professionallegaladviserandhisorherclient,orbetweensuchanadviseror
+his or her client and any other person, made in connection with or in
+contemplation of proceedings under or arising out of this Act (including 10
+proceedingsbeforeacourt)andforthepurposesofsuchproceedings.
+(7)Insubsection(6)referencestotheclientofaprofessionallegaladviserincludeany
+personrepresentingsuchaclient.
+(8)AninformationnoticemaynotrequirearesponsiblepartytofurnishtheRegulator
+with information that would, by revealing evidence of the commission of any offence 15
+other than an offence under this Act, expose the responsible party to criminal
+proceedings.
+(9) The Regulator may cancel an information notice by written notice to the
+responsiblepartyonwhomitwasserved.
+Partiestobeinformedofresultofassessment 20
+91.(1)Aftercompletingtheassessmentreferredtoinsection89theRegulator—
+(a) must report to the responsible party the results of the assessment and any
+recommendationsthattheRegulatorconsidersappropriate;and
+(b) may, in appropriate cases, require the responsible party, within a specified
+time,toinformtheRegulatorofanyactiontakenorproposedtobetakento 25
+implement the recommendations contained in the report or reasons why no
+suchactionhasbeenorisproposedtobetaken.
+(2) The Regulator may make public any information relating to the personal
+informationmanagementpracticesofaresponsiblepartythathasbeenthesubjectofan
+assessmentunderthissectioniftheRegulatorconsidersitinthepublicinteresttodoso. 30
+(3) A report made by the Regulator under subsection (1) is deemed to be the
+equivalentofanenforcementnoticeintermsofsection95.
+MattersreferredtoEnforcementCommittee
+92.(1)Aftercompletingtheinvestigationofacomplaintorothermatterintermsof
+thisAct, the Regulator may refer such complaint or other matter to the Enforcement 35
+Committeeforconsideration,afindinginrespectofthecomplaintorothermatteranda
+recommendation in respect of the proposed action to be taken by the Regulator as
+referredtoinsection93.
+(2) The Regulator may prescribe the procedure to be followed by the Enforcement
+Committee,including— 40
+(a) the manner in which the responsible party and data subject may make
+submissionstotheEnforcementCommittee;
+(b) the opportunity afforded to the parties who make submissions to the
+EnforcementCommitteetomakeuseoflegalorotherrepresentation;
+(c) theperiodwithinwhichtheEnforcementCommitteemustmakeafindingand 45
+submit its recommendation to the Regulator in respect of the complaint or
+othermatter;and
+(d) themannerinwhichtheEnforcementCommitteemayfinaliseurgentmatters.
+
+92 No. 37067 GOVERNMENT GAZETTE, 26 November 2013
+Act No. 4 of 2013 Protection of Personal Information Act, 2013
+92
+FunctionsofEnforcementCommittee
+93.TheEnforcementCommittee—
+(a) mustconsiderallmattersreferredtoitbytheRegulatorintermsofsection92
+orthePromotionofAccesstoInformationActandmakeafindinginrespect
+thereof;and 5
+(b) may make any recommendation to the Regulator necessary or incidental to
+anyactionthatshouldbetakenagainst—
+(i) aresponsiblepartyintermsofthisAct;or
+(ii) aninformationofficerorheadofaprivatebody,asthecasemaybe,in
+termsofthePromotionofAccesstoInformationAct. 10
+Partiestobeinformedofdevelopmentsduringandresultofinvestigation
+94.Ifaninvestigationismadefollowingacomplaint,and—
+(a) theRegulatorbelievesthatnointerferencewiththeprotectionofthepersonal
+informationofadatasubjecthastakenplaceandthereforedoesnotservean
+enforcementnotice; 15
+(b) the Regulator has referred the complaint to the Enforcement Committee for
+considerationintermsofsection92;
+(c) anenforcementnoticeisservedintermsofsection95;
+(d) aservedenforcementnoticeiscancelledintermsofsection96;
+(e) an appeal is lodged against the enforcement notice for cancellation or 20
+variationofthenoticeintermsofsection97;or
+(f) anappealagainstanenforcementnoticeisallowed,thenoticeissubstitutedor
+theappealisdismissedintermsofsection98,
+the Regulator must inform the complainant and the responsible party, as soon as
+reasonably practicable, in the manner prescribed of any development mentioned in 25
+paragraphs(a)to(f)andtheresultoftheinvestigation.
+Enforcementnotice
+95. (1) If the Regulator, after having considered the recommendation of the
+EnforcementCommitteeintermsofsection93,issatisfiedthataresponsiblepartyhas
+interfered or is interfering with the protection of the personal information of a data 30
+subjectasreferredtoinsection73,theRegulatormayservetheresponsiblepartywith
+an enforcement notice requiring the responsible party to do either or both of the
+following:
+(a) To take specified steps within a period specified in the notice, or to refrain
+fromtakingsuchsteps;or 35
+(b) to stop processing personal information specified in the notice, or to stop
+processingpersonalinformationforapurposeorinamannerspecifiedinthe
+noticewithinaperiodspecifiedinthenotice.
+(2)Anenforcementnoticemustcontain—
+(a) astatementindicatingthenatureoftheinterferencewiththeprotectionofthe 40
+personal information of the data subject and the reasons for reaching that
+conclusion;and
+(b) particularsoftherightsofappealconferredbysection97.
+(3) Subject to subsection (4), an enforcement notice may not require any of the
+provisionsofthenoticetobecompliedwithbeforetheendoftheperiodwithinwhich 45
+anappealmaybebroughtagainstthenoticeand,ifsuchanappealisbrought,thenotice
+neednotbecompliedwithpendingthedeterminationorwithdrawaloftheappeal.
+(4)IftheRegulatorconsidersthatanenforcementnoticeshouldbecompliedwithas
+amatterofurgencyitmayincludeinthenoticeastatementtothateffectandastatement
+of its reasons for reaching that conclusion, and in that event subsection (3) does not 50
+apply.
+(5)Anoticeintermsofsubsection(4)maynotrequireanyoftheprovisionsofthe
+noticetobecompliedwithbeforetheendofaperiodofthreedaysbeginningwiththe
+dayonwhichthenoticeisserved.
+
+94 No. 37067 GOVERNMENT GAZETTE, 26 November 2013
+Act No. 4 of 2013 Protection of Personal Information Act, 2013
+94
+Cancellationofenforcementnotice
+96.(1)Aresponsiblepartyonwhomanenforcementnoticehasbeenservedmay,at
+anytimeaftertheexpiryoftheperiodduringwhichanappealmaybebroughtagainst
+that notice, apply in writing to the Regulator for the cancellation or variation of that
+notice on the ground that, by reason of a change of circumstances, all or any of the 5
+provisionsofthatnoticeneednotbecompliedwithinordertoensurecompliancewith
+theconditionsforthelawfulprocessingofpersonalinformation.
+(2) If the Regulator considers that all or any of the provisions of an enforcement
+noticeneednotbecompliedwithinordertoensurecompliancewithaconditionforthe
+lawfulprocessingofpersonalinformationorconditionstowhichitrelates,itmaycancel 10
+orvarythenoticebywrittennoticetotheresponsiblepartyonwhomitwasserved.
+Rightofappeal
+97.(1)Aresponsiblepartyonwhomaninformationorenforcementnoticehasbeen
+served may, within 30 days of receiving the notice, appeal to the High Court having
+jurisdictionforthesettingasideorvariationofthenotice. 15
+(2)Acomplainant,whohasbeeninformedoftheresultoftheinvestigationinterms
+ofsection77(3)or96,may,within180daysofreceivingtheresult,appealtotheHigh
+Courthavingjurisdictionagainsttheresult.
+Considerationofappeal
+98.(1)Ifinanappealundersection97thecourtconsiders— 20
+(a) that the notice or decision against which the appeal is brought is not in
+accordancewiththelaw;or
+(b) thatthenoticeordecisioninvolvedanexerciseofdiscretionbytheRegulator
+thatoughttohavebeenexerciseddifferently,
+the court must allow the appeal and may set aside the notice or substitute such other 25
+noticeordecisionasshouldhavebeenservedormadebytheRegulator.
+(2)Insuchanappeal,thecourtmayreviewanydeterminationoffactonwhichthe
+noticeinquestionwasbased.
+Civilremedies
+99.(1)Adatasubjector,attherequestofthedatasubject,theRegulator,mayinstitute 30
+acivilactionfordamagesinacourthavingjurisdictionagainstaresponsiblepartyfor
+breachofanyprovisionofthisActasreferredtoinsection73,whetherornotthereis
+intentornegligenceonthepartoftheresponsibleparty.
+(2) In the event of a breach the responsible party may raise any of the following
+defencesagainstanactionfordamages: 35
+(a) Vismajor;
+(b) consentoftheplaintiff;
+(c) faultonthepartoftheplaintiff;
+(d) compliance was not reasonably practicable in the circumstances of the
+particularcase;or 40
+(e) theRegulatorhasgrantedanexemptionintermsofsection37.
+(3)Acourthearingproceedingsintermsofsubsection(1)mayawardanamountthat
+isjustandequitable,including—
+(a) payment of damages as compensation for patrimonial and non-patrimonial
+loss suffered by a data subject as a result of breach of the provisions of this 45
+Act;
+(b) aggravateddamages,inasumdeterminedinthediscretionoftheCourt;
+(c) interest;and
+
+96 No. 37067 GOVERNMENT GAZETTE, 26 November 2013
+Act No. 4 of 2013 Protection of Personal Information Act, 2013
+96
+(d) costsofsuitonsuchscaleasmaybedeterminedbytheCourt.
+(4)Any amount awarded to the Regulator in terms of subsection (3) must be dealt
+withinthefollowingmanner:
+(a) Thefullamountmustbedepositedintoaspecificallydesignatedtrustaccount
+establishedbytheRegulatorwithanappropriatefinancialinstitution; 5
+(b) asafirstchargeagainsttheamount,theRegulatormayrecoverallreasonable
+expensesincurredinbringingproceedingsattherequestofadatasubjectin
+termsofsubsection(1)andinadministeringthedistributionsmadetothedata
+subjectintermsofsubsection(5);and
+(c) thebalance,ifany(inthissectionreferredtoasthe‘‘distributablebalance’’), 10
+mustbedistributedbytheRegulatortothedatasubjectatwhoserequestthe
+proceedingswerebrought.
+(5)Anyamountnotdistributedwithinthreeyearsfromthedateofthefirstdistribution
+ofpaymentsintermsofsubsection(4),accruetotheRegulatorintheRegulator’sofficial
+capacity. 15
+(6)Thedistributablebalancemustbedistributedonaproratabasistothedatasubject
+referredtoinsubsection(1).
+(7)ACourtissuinganyorderunderthissectionmustorderittobepublishedinthe
+Gazette and by such other appropriate public media announcement as the Court
+considersappropriate. 20
+(8)Any civil action instituted under this section may be withdrawn, abandoned or
+compromised,butanyagreementorcompromisemustbemadeanorderofCourt.
+(9)Ifacivilactionhasnotbeeninstituted,anyagreementorsettlement,ifany,may,
+onapplicationtotheCourtbytheRegulatorafterduenoticetotheotherparty,bemade
+anorderofCourtandmustbepublishedintheGazetteandbysuchotherpublicmedia 25
+announcementastheCourtconsidersappropriate.
+CHAPTER11
+OFFENCES,PENALTIESANDADMINISTRATIVEFINES
+ObstructionofRegulator
+100.Anypersonwhohinders,obstructsorunlawfullyinfluencestheRegulatororany 30
+personactingonbehalfoforunderthedirectionoftheRegulatorintheperformanceof
+theRegulator’sdutiesandfunctionsunderthisAct,isguiltyofanoffence.
+Breachofconfidentiality
+101.Anypersonwhocontravenestheprovisionsofsection54,isguiltyofanoffence.
+Obstructionofexecutionofwarrant 35
+102.Anypersonwho—
+(a) intentionally obstructs a person in the execution of a warrant issued under
+section82;or
+(b) failswithoutreasonableexcusetogiveanypersonexecutingsuchawarrant
+suchassistanceasheorshemayreasonablyrequirefortheexecutionofthe 40
+warrant,
+isguiltyofanoffence.
+Failuretocomplywithenforcementorinformationnotices
+103.(1)Aresponsiblepartywhichfailstocomplywithanenforcementnoticeserved
+intermsofsection95,isguiltyofanoffence. 45
+(2)Aresponsible party which, in purported compliance with an information notice
+servedintermsofsection90—
+(a) makesastatementknowingittobefalse;or
+
+98 No. 37067 GOVERNMENT GAZETTE, 26 November 2013
+Act No. 4 of 2013 Protection of Personal Information Act, 2013
+98
+(b) recklesslymakesastatementwhichisfalse,inamaterialrespect,
+isguiltyofanoffence.
+Offencesbywitnesses
+104.(1)Anypersonsummonedintermsofsection81toattendandgiveevidenceor
+toproduceanybook,documentorobjectbeforetheRegulatorwho,withoutsufficient 5
+causefails—
+(a) toattendatthetimeandplacespecifiedinthesummons;
+(b) toremaininattendanceuntilconclusionoftheproceedingsoruntilheorshe
+isexcusedbytheChairpersonoftheRegulatorfromfurtherattendance;
+(c) havingattended,refusestobeswornortomakeanaffirmationaswitnessafter 10
+heorshehasbeenrequiredbytheChairpersonoftheRegulatortodoso;
+(d) having been sworn or having made an affirmation, to answer fully and
+satisfactorilyanyquestionlawfullyputtohimorher;or
+(e) toproduceanybook,documentorobjectinhisorherpossessionorcustody
+orunderhisorhercontrol,whichheorshehasbeensummonedtoproduce, 15
+isguiltyofanoffence.
+(2)Any person who after having been sworn or having made an affirmation, gives
+falseevidencebeforetheRegulatoronanymatter,knowingsuchevidencetobefalseor
+notknowingorbelievingittobetrue,isguiltyofanoffence.
+Unlawfulactsbyresponsiblepartyinconnectionwithaccountnumber 20
+105. (1)Aresponsible party who contravenes the provisions of section 8 insofar as
+those provisions relate to the processing of an account number of a data subject is,
+subjecttosubsections(2)and(3),guiltyofanoffence.
+(2)Thecontraventionreferredtoinsubsection(1)must—
+(a) beofaseriousorpersistentnature;and 25
+(b) likelycausesubstantialdamageordistresstothedatasubject.
+(3)Theresponsiblepartymust—
+(a) haveknownoroughttohaveknownthat—
+(i) therewasariskthatthecontraventionwouldoccur;or
+(ii) suchcontraventionwouldlikelycausesubstantialdamageordistressto 30
+thedatasubject;and
+(b) havefailedtotakereasonablestepstopreventthecontravention.
+(4)Wheneveraresponsiblepartyischargedwithanoffenceundersubsection(1),it
+isavaliddefencetosuchachargetocontendthatheorshehastakenallreasonablesteps
+tocomplywiththeprovisionsofsection8. 35
+(5) ‘‘Account number’’, for purposes of this section and section 106, means any
+uniqueidentifierthathasbeenassigned—
+(a) toonedatasubjectonly;or
+(b) jointlytomorethanonedatasubject,
+byafinancialorotherinstitutionwhichenablesthedatasubject,referredtoinparagraph 40
+(a),toaccesshis,heroritsownfundsortoaccesscreditfacilitiesorwhichenablesa
+datasubject,referredtoinparagraph(b),toaccessjointfundsortoaccessjointcredit
+facilities.
+Unlawfulactsbythirdpartiesinconnectionwithaccountnumber
+106.(1)Apersonwhoknowinglyorrecklessly,withouttheconsentoftheresponsible 45
+party—
+(a) obtainsordisclosesanaccountnumberofadatasubject;or
+(b) procures the disclosure of an account number of a data subject to another
+person,
+is,subjecttosubsection(2),guiltyofanoffence. 50
+
+100 No. 37067 GOVERNMENT GAZETTE, 26 November 2013
+Act No. 4 of 2013 Protection of Personal Information Act, 2013
+100
+(2)Wheneverapersonischargedwithanoffenceundersubsection(1),itisavalid
+defencetosuchachargetocontendthat—
+(a) theobtaining,disclosureorprocuringoftheaccountnumberwas—
+(i) necessary for the purpose of the prevention, detection, investigation or
+proofofanoffence;or 5
+(ii) requiredorauthorisedintermsofthelaworintermsofacourtorder;
+(b) heorsheactedinthereasonablebeliefthatheorshewaslegallyentitledto
+obtainordisclosetheaccountnumberor,asthecasemaybe,toprocurethe
+disclosureoftheaccountnumbertotheotherperson;
+(c) he or she acted in the reasonable belief that he or she would have had the 10
+consent of the responsible party if the responsible party had known of the
+obtaining,disclosingorprocuringandthecircumstancesofit;or
+(d) intheparticularcircumstancestheobtaining,disclosingorprocuringwasin
+thepublicinterest.
+(3) A person who sells an account number which he or she has obtained in 15
+contraventionofsubsection(1),isguiltyofanoffence.
+(4) A person who offers to sell the account number of a data subject which that
+person—
+(a) hasobtained;or
+(b) subsequentlyobtained, 20
+incontraventionofsubsection(1),isguiltyofanoffence.
+(5) For the purposes of subsection (4), an advertisement indicating that an account
+numberofadatasubjectisormaybeforsaleisanoffertoselltheinformation.
+Penalties
+107.AnypersonconvictedofanoffenceintermsofthisAct,isliable,inthecaseof 25
+acontraventionof—
+(a) section 100, 103(1), 104(2), 105(1), 106(1), (3) or (4) to a fine or to
+imprisonmentforaperiodnotexceeding10years,ortobothafineandsuch
+imprisonment;or
+(b) section 59, 101, 102, 103(2) or 104(1), to a fine or to imprisonment for a 30
+periodnotexceeding12months,ortobothafineandsuchimprisonment.
+Magistrate’sCourtjurisdictiontoimposepenalties
+108.Despiteanythingtothecontrarycontainedinanyotherlaw,aMagistrate’sCourt
+hasjurisdictiontoimposeanypenaltyprovidedforinsection107.
+Administrativefines 35
+109.(1)Ifaresponsiblepartyisallegedtohavecommittedanoffenceintermsofthis
+Act,theRegulatormaycausetobedeliveredbyhandtothatperson(hereinafterreferred
+to as the infringer) an infringement notice which must contain the particulars
+contemplatedinsubsection(2).
+(2)Anoticereferredtoinsubsection(1)must— 40
+(a) specifythenameandaddressoftheinfringer;
+(b) specifytheparticularsoftheallegedoffence;
+(c) specify the amount of the administrative fine payable, which amount may,
+subjecttosubsection(10),notexceedR10million;
+(d) informtheinfringerthat,notlaterthan30daysafterthedateofserviceofthe 45
+infringementnotice,theinfringermay—
+(i) paytheadministrativefine;
+(ii) makearrangementswiththeRegulatortopaytheadministrativefinein
+instalments;or
+(iii) elect to be tried in court on a charge of having committed the alleged 50
+offencereferredtointermsofthisAct;and
+
+102 No. 37067 GOVERNMENT GAZETTE, 26 November 2013
+Act No. 4 of 2013 Protection of Personal Information Act, 2013
+102
+(e) state that a failure to comply with the requirements of the notice within the
+timepermitted,willresultintheadministrativefinebecomingrecoverableas
+contemplatedinsubsection(5).
+(3)Whendetermininganappropriatefine,theRegulatormustconsiderthefollowing
+factors: 5
+(a) Thenatureofthepersonalinformationinvolved;
+(b) thedurationandextentofthecontravention;
+(c) thenumberofdatasubjectsaffectedorpotentiallyaffectedbythecontraven-
+tion;
+(d) whetherornotthecontraventionraisesanissueofpublicimportance; 10
+(e) thelikelihoodofsubstantialdamageordistress,includinginjurytofeelingsor
+anxietysufferedbydatasubjects;
+(f) whether the responsible party or a third party could have prevented the
+contraventionfromoccurring;
+(g) anyfailuretocarryoutariskassessmentorafailuretooperategoodpolicies, 15
+proceduresandpracticestoprotectpersonalinformation;and
+(h) whethertheresponsiblepartyhaspreviouslycommittedanoffenceintermsof
+thisAct.
+(4) If an infringer elects to be tried in court on a charge of having committed the
+allegedoffenceintermsofthisAct,theRegulatormusthandthematterovertotheSouth 20
+AfricanPoliceServiceandinformtheinfringeraccordingly.
+(5)Ifaninfringerfailstocomplywiththerequirementsofanotice,theRegulatormay
+file with the clerk or registrar of any competent court a statement certified by it as
+correct,settingforththeamountoftheadministrativefinepayablebytheinfringer,and
+such statement thereupon has all the effects of a civil judgment lawfully given in that 25
+courtinfavouroftheRegulatorforaliquiddebtintheamountspecifiedinthestatement.
+(6)TheRegulatormaynotimposeanadministrativefinecontemplatedinthissection
+iftheresponsiblepartyconcernedhasbeenchargedwithanoffenceintermsofthisAct
+inrespectofthesamesetoffacts.
+(7) No prosecution may be instituted against a responsible party if the responsible 30
+partyconcernedhaspaidanadministrativefineintermsofthissectioninrespectofthe
+samesetoffacts.
+(8) An administrative fine imposed in terms of this section does not constitute a
+previousconvictionascontemplatedinChapter27oftheCriminalProcedureAct,1977
+(ActNo.51of1977). 35
+(9)Afine payable in terms of this section must be paid into the National Revenue
+Fundreferredtoinsection213oftheConstitution.
+(10)TheMinistermay,fromtimetotimeandafterconsultationwiththeRegulator,by
+notice in the Gazette, adjust the amount referred to in subsection (2)(c) in accordance
+with the average of the consumer price index, as published from time to time in the 40
+Gazette,fortheimmediatelyprecedingperiodof12monthsmultipliedbythenumberof
+yearsthattheamountreferredtoinsubsection(2)(c)hasremainedthesame.
+CHAPTER12
+GENERALPROVISIONS
+Amendmentoflaws 45
+110.ThelawsmentionedintheScheduleareamendedtotheextentindicatedinthe
+thirdcolumnoftheSchedule.
+Fees
+111. (1) The Minister may, subject to section 113 and after consultation with the
+Regulator,prescribefeestobepaidbydatasubjects— 50
+(a) toresponsiblepartiesasreferredtoinsection23(1)(b)(ii);and
+(b) totheRegulatorasreferredtoinsection63(3).
+
+104 No. 37067 GOVERNMENT GAZETTE, 26 November 2013
+Act No. 4 of 2013 Protection of Personal Information Act, 2013
+104
+(2)Differentfeesmaybeprescribedinrespectofdifferentcategoriesofresponsible
+partiesanddatasubjectsreferredtoinsubsection(1)(a)and(b),respectively.
+Regulations
+112.(1)TheMinistermay,subjecttosection113,makeregulationsrelatingto—
+(a) theestablishmentoftheRegulator;and 5
+(b) feesreferredtoinsection111(1).
+(2)TheRegulatormay,subjecttosection113,makeregulationsrelatingto—
+(a) themannerintermsofwhichadatasubjectmayobjecttotheprocessingof
+personalinformationasreferredtoinsection11(3);
+(b) themannerinwhichadatasubjectmaysubmitarequesttoaresponsibleparty 10
+asreferredtoinsection24(1);
+(c) theprocessingofhealthinformationbycertainresponsiblepartiesasreferred
+toinsection32(6);
+(d) theresponsibilitiesofinformationofficersasreferredtoinsection55(1)(e);
+(e) the form in terms of which an application for a code of conduct must be 15
+submittedtotheRegulatorasreferredtoinsection61(1)(b);
+(f) the manner and form within which the data subject’s consent must be
+requestedasreferredtoinsection69(2)
+(g) the manner and form in terms of which a complaint must be submitted in
+termsofsection74; 20
+(h) the Regulator acting as conciliator in relation to any interference with the
+protectionofpersonalinformationasreferredtoinsection76(1)(b);
+(i) thenotificationofthepartiesconcernedofaninvestigationtobeconductedas
+referredtoinsection79;
+(j) thesettlementofcomplaintsasreferredtoinsection80; 25
+(k) themannerinwhichanassessmentoftheprocessingofpersonalinformation
+willbemadeasreferredtoinsection89(1);
+(l) themannerintermsofwhichthepartiesconcernedmustbeinformedofthe
+developmentsduringandresultofaninvestigationasreferredtoinsection94;
+and 30
+(m) matters incidental to the imposition of administrative fines as referred to in
+section109.
+Procedureformakingregulations
+113. (1) The Minister, before making or amending any regulations referred to in
+section112(1),mustpublishanoticeintheGazette— 35
+(a) settingoutthatdraftregulationshavebeendeveloped;
+(b) specifyingwhereacopyofthedraftregulationsmaybeobtained;and
+(c) invitingwrittencommentstobesubmittedontheproposedregulationswithin
+aspecifiedperiod.
+(2)Aftercomplyingwithsubsection(1)andafterconsultationwiththeRegulatorin 40
+respectofthedraftregulationsreferredtoinsection112,theMinistermay—
+(a) amendthedraftregulations;and
+(b) subjecttosubsection(5),publishtheregulationsinfinalformintheGazette.
+(3)TheRegulator,beforemakingoramendinganyregulationsreferredtoinsection
+112(2),mustpublishanoticeintheGazette— 45
+(a) settingoutthatdraftregulationshavebeendeveloped;
+(b) specifyingwhereacopyofthedraftregulationsmaybeobtained;and
+(c) invitingwrittencommentstobesubmittedontheproposedregulationswithin
+aspecifiedperiod.
+(4)Aftercomplyingwithsubsection(3),theRegulatormay— 50
+(a) amendthedraftregulations;and
+
+106 No. 37067 GOVERNMENT GAZETTE, 26 November 2013
+Act No. 4 of 2013 Protection of Personal Information Act, 2013
+106
+(b) subjecttosubsection(5),publishtheregulationsinfinalformintheGazette.
+(5)(a)TheMinisterortheRegulator,asthecasemaybe,must,within30daysbefore
+publicationoftheregulationsintheGazette,asreferredtoinsubsection(2)(b)or(4)(b),
+tabletheminParliament.
+(b) Subsection (1) or (3) does not apply in respect of any amendment of the 5
+regulationsasaresultoftheprocessreferredtoinparagraph(a).
+Transitionalarrangements
+114. (1) All processing of personal information must within one year after the
+commencementofthissectionbemadetoconformtothisAct.
+(2) The period of one year referred to in subsection (1) may be extended by the 10
+Minister, on request or of his or her own accord and after consultation with the
+Regulator,bynoticeintheGazetteinrespectofdifferentclassorclassesofinformation
+andbodiesbyanadditionalperiodwhichperiodmaynotexceedthreeyears.
+(3) Section 58(2) does not apply to processing referred to in section 57, which is
+takingplaceonthedateofcommencementofthisAct,untiltheRegulatordetermines 15
+otherwisebynoticeinGazette.
+(4) The South African Human Rights Commission must, in consultation with the
+InformationRegulator,finaliseorconcludeitsfunctionsreferredtoinsections83and84
+ofthePromotionofAccesstoInformationAct,assoonasreasonablypossibleafterthe
+amendmentofthosesectionsintermsofthisAct. 20
+Shorttitleandcommencement
+115. (1) This Act is called the Protection of Personal Information Act, 2013, and
+commencesonadatedeterminedbythePresidentbyproclamationintheGazette.
+(2) Different dates of commencement may be determined in respect of different
+provisionsofthisActorinrespectofdifferentclassorclassesofinformationandbodies. 25
+
+108 No. 37067 GOVERNMENT GAZETTE, 26 November 2013
+Act No. 4 of 2013 Protection of Personal Information Act, 2013
+108
+SCHEDULE
+LAWSAMENDEDBYSECTION110
+No.andyearoflaw Shorttitle Extentofrepealoramendment
+Act23of1994 PublicProtectorAct, 1.Theamendmentofsection6bythe—
+1994 (a) substitutionforparagraph(b)of
+subsection(4)ofthefollowing
+paragraph:
+‘‘(b)toendeavour,inhisorher
+solediscretion,toresolveanydispute
+orrectifyanyactoromissionby—
+(i) mediation,conciliationor
+negotiation;
+(ii) advising,wherenecessary,any
+complainantregarding
+appropriateremedies;or
+(iii) anyothermeansthatmaybeex-
+pedientinthecircumstances;
+and’’;
+(b) substitutionforparagraph(c)of
+subsection(4)ofthefollowing
+paragraph:
+‘‘(c) atatimepriorto,duringorafter
+aninvestigation—
+(i) ifheorsheisofthe
+opinionthatthefacts
+disclosethecommissionof
+anoffencebyanyperson,
+tobringthemattertothe
+noticeoftherelevant
+authority;andchargedwith
+prosecutions;or
+(ii) ifheorshedeemsit
+advisable,toreferany
+matterwhichhasabearing
+onaninvestigation,tothe
+appropriatepublicbodyor
+authority;andaffectedbyit
+ortomakeanappropriate
+recommendationregarding
+theredressoftheprejudice
+resultingtherefromormake
+anyotherappropriate
+recommendationheorshe
+deemsexpedienttothe
+affectedpublicbodyor
+authority[;and].’’;and
+(c) deletionofparagraph(d)ofsubsection
+(4).
+Act2of2000 PromotionofAccess 1.Theamendmentofsection1bythe—
+toInformationAct, (a) insertion,afterthedefinitionof
+2000 ‘‘application’’ofthefollowing
+definition:
+‘‘‘biometrics’meansatechniqueof
+personalidentificationthatisbasedon
+physical,physiologicalorbehavioural
+characterisationincludingblood
+typing,fingerprinting,DNAanalysis,
+retinalscanningandvoicerecogni-
+tion;’’;
+
+110 No. 37067 GOVERNMENT GAZETTE, 26 November 2013
+Act No. 4 of 2013 Protection of Personal Information Act, 2013
+110
+No.andyearoflaw Shorttitle Extentofrepealoramendment
+(b) omissionofthedefinitionof‘‘Human
+RightsCommission’’;
+(c) substitutionforthedefinitionof
+‘‘personalinformation’’ofthefollowing
+definition:
+‘‘‘personalinformation’means
+informationrelatingtoanidentifiable
+naturalperson,including,butnot
+limitedto—
+(a) informationrelatingtotherace,
+gender,sex,pregnancy,marital
+status,national,ethnicorsocial
+origin,colour,sexualorientation,
+age,physicalormentalhealth,
+well-being,disability,religion,
+conscience,belief,culture,
+languageandbirthoftheperson;
+(b) informationrelatingtothe
+educationorthemedical,
+financial,criminaloremployment
+historyoftheperson;
+(c) anyidentifyingnumber,symbol,
+emailaddress,physicaladdress,
+telephonenumber,location
+information,onlineidentifieror
+otherparticularassignedtothe
+person;
+(d) thebiometricinformationofthe
+person;
+(e) thepersonalopinions,viewsor
+preferencesoftheperson;
+(f) correspondencesentbytheperson
+thatisimplicitlyorexplicitlyofa
+privateorconfidentialnatureor
+furthercorrespondencethatwould
+revealthecontentsoftheoriginal
+correspondence;
+(g) theviewsoropinionsofanother
+individualabouttheperson;and
+(h) thenameofthepersonifit
+appearswithotherpersonal
+informationrelatingtotheperson
+orifthedisclosureofthename
+itselfwouldrevealinformation
+abouttheperson,
+butexcludesinformationaboutan
+individualwhohasbeendeadfor
+morethan20years;’’;
+(d) omissionofthedefinitionof‘‘personal
+requester’’;and
+(e) insertionafterthedefinitionof‘‘record’’
+ofthefollowingdefinition:
+‘‘‘InformationRegulator’meansthe
+InformationRegulatorestablishedin
+termsofsection39oftheProtection
+ofPersonalInformationAct,2013;’’.
+
+112 No. 37067 GOVERNMENT GAZETTE, 26 November 2013
+Act No. 4 of 2013 Protection of Personal Information Act, 2013
+112
+No.andyearoflaw Shorttitle Extentofrepealoramendment
+2.Theamendmentofsection10bythe
+substitutionofthefollowingsection:
+‘‘10.(1)The[HumanRights
+Commission]InformationRegulator
+must[,withinthreeyearsafterthe
+commencementofthissection,compile
+ineachofficiallanguagea]updateand
+makeavailabletheexistingguidethathas
+beencompiledbytheSouthAfrican
+HumanRightsCommissioncontaining
+suchinformation,inaneasilycomprehen-
+sibleformandmanner,asmayreasonably
+berequiredbyapersonwhowishesto
+exerciseanyrightcontemplatedinthis
+ActandtheProtectionofPersonal
+InformationAct,2013.
+(2)Theguidemust,withoutlimiting
+thegeneralityofsubsection(1),includea
+descriptionof—
+(a) theobjectsofthisActandthe
+ProtectionofPersonalInformation
+Act,2013;
+[(b) thepostalandstreetaddress,
+phoneandfaxnumberand,if
+available,electronicmailaddress
+of—
+(i) theinformationofficerofevery
+publicbody;and
+(ii) everydeputyinformation
+officerofeverypublicbody
+designatedintermsofsection
+17(1);
+(c) suchparticularsofeveryprivate
+bodyasarepracticable;
+(d)](b) themannerandformofarequest
+for—
+(i) accesstoarecordofapublic
+bodycontemplatedinsection
+11;and
+(ii) accesstoarecordofaprivate
+bodycontemplatedinsection
+50;
+[(e)](c) theassistanceavailablefromthe
+informationofficerofapublic
+bodyintermsofthisActandthe
+ProtectionofPersonalInforma-
+tionAct,2013;
+[(f)](d) theassistanceavailablefromthe
+[HumanRightsCommission]
+InformationRegulatorintermsof
+thisActandtheProtectionof
+PersonalInformationAct,2013;
+[(g)](e) allremediesinlawavailable
+regardinganactorfailuretoact
+inrespectofarightorduty
+conferredorimposedbythisAct
+andtheProtectionofPersonal
+InformationAct,2013,including
+themanneroflodging—
+(i) aninternalappeal;[and]
+(ii) acomplainttothe
+InformationRegulator;and
+
+114 No. 37067 GOVERNMENT GAZETTE, 26 November 2013
+Act No. 4 of 2013 Protection of Personal Information Act, 2013
+114
+No.andyearoflaw Shorttitle Extentofrepealoramendment
+(iii) anapplicationwithacourt
+againstadecisionbythe
+informationofficerofa
+publicbody,adecisionon
+internalappeal,adecisionby
+theInformationRegulatoror
+adecisionoftheheadofa
+privatebody;
+[(h)](f) theprovisionsofsections14and
+51requiringapublicbodyand
+privatebody,respectively,to
+compileamanual,andhowto
+obtainaccesstoamanual;
+[(i)](g) theprovisionsofsections15and
+52providingforthevoluntary
+disclosureofcategoriesofrecords
+byapublicbodyandprivate
+body,respectively;
+[(j)](h) thenoticesissuedintermsof
+sections22and54regardingfees
+tobepaidinrelationtorequests
+foraccess;and
+[(k)](i) theregulationsmadeintermsof
+section92.
+(3)The[HumanRightsCommission]
+InformationRegulatormust,ifnecessary,
+updateandpublishtheguideatintervals
+ofnotmorethantwoyears.
+(4)Theguidemustbemadeavailable
+asprescribed.’’.
+3.Theamendmentofsection11bythe
+substitutionforsubsection(2)ofthe
+followingsubsection:
+‘‘(2)Arequestcontemplatedin
+subsection(1)[includes]excludesa
+requestforaccesstoarecordcontaining
+personalinformationaboutthe
+requester.’’.
+4.Theamendmentofsection14bythe—
+(a) substitutionforsubsection(1)forthe
+followingsubsection:
+‘‘(1)[Withinsixmonthsafterthe
+commencementofthissectionor
+thecomingintoexistenceofa
+publicbody,the]Theinformation
+officerof[the]apublicbody
+[concerned]must[compile]inat
+leastthreeofficiallanguagesmake
+available,asreferredtoinsubsection
+(3),amanualcontaining—
+(a) ingeneral
+(i) adescriptionofitsstructure
+andfunctions;
+[(b)](ii) thepostalandstreetaddress,
+phoneandfaxnumberand,if
+available,electronicmail
+addressoftheinformation
+officerofthebodyandof
+everydeputyinformation
+officerofthebodydesignated
+intermsofsection17(1);
+
+116 No. 37067 GOVERNMENT GAZETTE, 26 November 2013
+Act No. 4 of 2013 Protection of Personal Information Act, 2013
+116
+No.andyearoflaw Shorttitle Extentofrepealoramendment
+(iii) adescriptionofallremedies
+availableinrespectofanact
+orafailuretoactbythebody;
+and
+(iv) suchotherinformationasmay
+beprescribed;
+(b) insofarasthisActisconcerned—
+(i) adescriptionoftheguide
+referredtoinsection10,if
+available,andhowtoobtain
+accesstoit;
+[(d)](ii) sufficientdetailtofacilitatea
+requestforaccesstoarecord
+ofthebody,adescriptionof
+thesubjectsonwhichthe
+bodyholdsrecordsandthe
+categoriesofrecordsheldon
+eachsubject;
+[(e)](iii) thelatestnotice,intermsof
+section15(2),ifany,regarding
+thecategoriesofrecordsof
+thebodywhichareavailable
+withoutapersonhavingto
+requestaccessintermsofthis
+Act;
+[(f)](iv) adescriptionoftheservices
+availabletomembersofthe
+publicfromthebodyandhow
+togainaccesstothose
+services;and
+[(g)](v) adescriptionofany
+arrangementorprovisionfora
+person(otherthanapublic
+bodyreferredtoinparagraph
+(a)or(b)(i)ofthedefinitionof
+‘‘publicbody’’insection1)by
+consultation,making
+representationsorotherwise,to
+participateinorinfluence—
+[(i)](aa) theformulationof
+policy;or
+[(ii)](bb) theexerciseof
+powersorperfor-
+manceofduties,
+bythebody;
+(c) insofarastheProtectionofPersonal
+InformationAct,2013,is
+concerned—
+(i) thepurposeoftheprocessing;
+(ii) adescriptionofthecategories
+ofdatasubjectsandofthe
+informationorcategoriesof
+informationrelatingthereto;
+
+118 No. 37067 GOVERNMENT GAZETTE, 26 November 2013
+Act No. 4 of 2013 Protection of Personal Information Act, 2013
+118
+No.andyearoflaw Shorttitle Extentofrepealoramendment
+(iii) therecipientsorcategoriesof
+recipientstowhomthepersonal
+informationmaybesupplied;
+(iv) plannedtransborderflowsof
+personalinformation;and
+(v) ageneraldescriptionallowinga
+preliminaryassessmentofthe
+suitabilityoftheinformation
+securitymeasurestobe
+implementedbytheresponsible
+partytoensuretheconfidential-
+ity,integrityandavailabilityof
+theinformationwhichistobe
+processed.
+[(h) adescriptionofallremedies
+availableinrespectofanact
+orafailuretoactbythe
+body;and
+(i) suchotherinformationasmay
+beprescribed.]’’;and
+(b) bythesubstitutionforsubsection(3)of
+thefollowingsubsection:
+‘‘(3)[Eachmanualmustbemade
+availableasprescribed]Themanual
+referredtoinsubsection(1),orthe
+updatedversionthereofasreferredto
+insubsection(2)mustbemade
+available—
+(a) onthewebsite,ifany,ofthe
+publicbody;
+(b) attheheadofficeofthepublic
+bodyforpublicinspectionduring
+normalbusinesshours;
+(c) toanypersonuponrequestand
+uponthepaymentofareasonable
+amount;and
+(d) totheInformationRegulatorupon
+request.’’.
+5.Theamendmentofsection15bythe—
+(a) substitutionforthewordspreceding
+paragraph(a)ofsubsection(1)ofthe
+followingwords:
+‘‘(1)Theinformationofficerofa
+publicbody,referredtoinparagraph
+(a)or(b)(i)ofthedefinitionof
+‘publicbody’insection1,must[,on
+aperiodicbasisnotlessfrequently
+thanonceayear,submittothe
+Minister]makeavailableinthe
+prescribedmanneradescription
+of—’’;
+(b) deletionofsubsection(2);and
+(c) substitutionofsubsection(3)ofthe
+followingsubsection:
+‘‘(3)Theonlyfeepayable(ifany)
+foraccesstoarecord[includedina
+noticeintermsofsubsection(2)]
+referredtoinsubsection(1)isa
+prescribedfeeforreproduction.’’.
+
+120 No. 37067 GOVERNMENT GAZETTE, 26 November 2013
+Act No. 4 of 2013 Protection of Personal Information Act, 2013
+120
+No.andyearoflaw Shorttitle Extentofrepealoramendment
+6.Theamendmentofsection21bythe
+substitutionofparagraphs(a)and(b)ofthe
+followingparagraphs:
+‘‘(a) theperiodsforlodginganinternal
+appeal,acomplainttotheInformation
+Regulator,anapplicationwithacourt
+oranappealagainstadecisionofthat
+courthaveexpired;or
+(b) thatinternalappeal,complainttothe
+InformationRegulator,applicationor
+appealagainstadecisionofthatcourtor
+otherlegalproceedingsinconnection
+withtherequesthasbeenfinally
+determined,’’.
+7.Theamendmentofsection22bythe
+substitutionfor—
+(a) subsection(1)ofthefollowing
+subsection:
+‘‘(1)Theinformationofficerofa
+publicbodytowhomarequestfor
+accessismade,mustbynotice
+requiretherequester[,otherthana
+personalrequester,]topaythe
+prescribedrequestfee(ifany),before
+furtherprocessingtherequest.’’;
+(b) subsection(2)ofthefollowing
+subsection:
+‘‘(2)If—
+(a) thesearchforarecordofapublic
+bodyinrespectofwhicharequest
+foraccessbyarequester[,other
+thanapersonalrequester,]has
+beenmade;and
+(b) thepreparationoftherecordfor
+disclosure(includinganyarrange-
+mentscontemplatedinsection
+29(2)(a)and(b)(i)and(ii)(aa)),
+would,intheopinionoftheinformation
+officerofthebody,requiremorethan
+thehoursprescribedforthispurposefor
+requesters,theinformationofficermust
+bynoticerequiretherequester[,other
+thanapersonalrequester,]topayasa
+deposittheprescribedportion(beingnot
+morethanonethird)oftheaccessfee
+whichwouldbepayableiftherequestis
+granted.’’;and
+(c) forsubsection(3)ofthefollowing
+subsection:
+‘‘(3)Thenoticereferredtoin
+subsection(1)or(2)muststate—
+(a) theamountofthedepositpayable
+intermsofsubsection(2),if
+applicable;
+
+122 No. 37067 GOVERNMENT GAZETTE, 26 November 2013
+Act No. 4 of 2013 Protection of Personal Information Act, 2013
+122
+No.andyearoflaw Shorttitle Extentofrepealoramendment
+(b) thattherequestermaylodgean
+internalappeal,acomplainttothe
+InformationRegulatororan
+applicationwithacourt,asthe
+casemaybe,againstthetenderor
+paymentoftherequestfeein
+termsofsubsection(1),orthe
+tenderorpaymentofadepositin
+termsofsubsection(2),asthe
+casemaybe;and
+(c) theprocedure(includingthe
+period)forlodgingtheinternal
+appeal,complainttothe
+InformationRegulatoror
+application,asthecasemay.’’.
+8.Theamendmentofsection25bythe—
+(a) substitutionforparagraph(c)of
+subsection(2)ofthefollowing
+paragraph:
+‘‘(c) thattherequestermaylodgean
+internalappeal,acomplainttothe
+InformationRegulatororan
+applicationwithacourt,asthe
+casemaybe,againsttheaccessfee
+tobepaidortheformofaccess
+granted,andtheprocedure
+(includingtheperiod)forlodging
+theinternalappeal,complaintto
+theInformationRegulatoror
+application,asthecasemaybe.’’;
+and
+(b) substitutionforparagraph(c)of
+subsection(3)ofthefollowing
+paragraph:
+‘‘(c) statethattherequestermaylodge
+aninternalappeal,complainttothe
+InformationRegulatororan
+applicationwithacourt,asthe
+casemaybe,againsttherefusalof
+therequest,andtheprocedure
+(includingtheperiod)forlodging
+theinternalappeal,complaintto
+theInformationRegulatoror
+application,asthecasemaybe.’’.
+9.Theamendmentofsection26bythe
+substitutionforparagraph(c)ofsubsection
+(3)ofthefollowingparagraph:
+‘‘(c) thattherequestermaylodgean
+internalappeal,complainttothe
+InformationRegulatororanapplication
+withacourt,asthecasemaybe,
+againsttheextension,andthe
+procedure(includingtheperiod)for
+lodgingtheinternalappeal,complaint
+totheInformationRegulatoror
+application,asthecasemaybe.’’.
+
+124 No. 37067 GOVERNMENT GAZETTE, 26 November 2013
+Act No. 4 of 2013 Protection of Personal Information Act, 2013
+124
+No.andyearoflaw Shorttitle Extentofrepealoramendment
+10.Theamendmentofsection29bythe
+substitutionofsubsection(9)forthe
+followingsubsection:
+‘‘(9)Ifaninternalappeal,complaintto
+theInformationRegulatororan
+applicationtoacourt,asthecasemaybe,
+islodgedagainstthegrantingofarequest
+foraccesstoarecord,accesstothe
+recordmaybegivenonlywhenthe
+decisiontogranttherequestisfinally
+confirmed.’’.
+11.Theamendmentofsection49bythe—
+(a) substitutionofparagraphs(b)and(c)of
+subsection(3)forthefollowing
+paragraphs:
+‘‘(b) thatthethirdpartymaylodgean
+internalappeal,complainttothe
+InformationRegulatororan
+application,asthecasemaybe,
+againstthedecisionwithin30days
+afternoticeisgiven,andthe
+procedureforlodgingtheinternal
+appeal,complainttothe
+InformationRegulatoror
+application,asthecasemaybe;
+and
+(c) thattherequesterwillbegiven
+accesstotherecordafterthe
+expiryoftheapplicableperiod
+contemplatedinparagraph(b),
+unlesssuchinternalappeal,
+complainttotheInformation
+Regulatororapplicationwitha
+courtislodgedwithinthat
+period.’’;and
+(b) substitutionofsubsection(4)ofthe
+followingsubsection:
+‘‘(4)Iftheinformationofficerofa
+publicbodydecidesintermsof
+subsection(1)togranttherequestfor
+accessconcerned,heorshemustgive
+therequesteraccesstotherecord
+concernedaftertheexpiryof30days
+afternoticeisgivenintermsof
+subsection(1)(b),unlessaninternal
+appeal,complainttotheInformation
+Regulatororanapplicationwitha
+court,asthecasemaybe,islodged
+againstthedecisionwithinthat
+period.’’.
+12.Theamendmentofsection51by—
+(a) bythesubstitutionofsubsection(1)for
+thefollowingsubsection:
+‘‘(1)[Withinsixmonthsafterthe
+commencementofthissectionor
+thecomingintoexistenceofthe
+privatebodyconcerned,the]The
+headofaprivatebodymust
+[compile]makeamanualavailablein
+termsofsubsection(3)containing—
+(a) ingeneral—
+(i) thepostalandstreetaddress,
+phoneandfaxnumberand,if
+available,electronicmail
+addressoftheheadofthe
+body;and
+(ii) suchotherinformationasmay
+beprescribed;
+(b) insofarasthisActisconcerned—
+
+126 No. 37067 GOVERNMENT GAZETTE, 26 November 2013
+Act No. 4 of 2013 Protection of Personal Information Act, 2013
+126
+No.andyearoflaw Shorttitle Extentofrepealoramendment
+[(b)] (i) adescriptionoftheguide
+referredtoinsection10,
+ifavailable,andhowto
+obtainaccesstoit;
+[(c)](ii) thelatestnoticeinterms
+ofsection52(2),ifany,
+regardingthecategoriesof
+recordofthebodywhich
+areavailablewithouta
+personhavingtorequest
+accessintermsofthisAct;
+[(d)](iii) adescriptionoftherecords
+ofthebodywhichare
+availableinaccordance
+withanyotherlegislation;
+and
+[(e)](iv) sufficientdetailtofacilitate
+arequestforaccesstoa
+recordofthebody,a
+descriptionofthesubjects
+onwhichthebodyholds
+recordsandthecategories
+ofrecordsheldoneach
+subject;[and]
+(c) insofarastheProtectionofPersonal
+InformationAct,2013,is
+concerned—
+(i) thepurposeoftheprocessing;
+(ii) adescriptionofthecategoriesof
+datasubjectsandofthe
+informationorcategoriesof
+informationrelatingthereto;
+(iii) therecipientsorcategoriesof
+recipientstowhomthepersonal
+informationmaybesupplied;
+(iv) plannedtransborderflowsof
+personalinformation;and
+(v) ageneraldescriptionallowinga
+preliminaryassessmentofthe
+suitabilityoftheinformation
+securitymeasurestobe
+implementedbytheresponsible
+partytoensuretheconfidential-
+ity,integrityandavailabilityof
+theinformationwhichistobe
+processed.’’.
+[(f) ingeneralsuchother
+informationasmaybe
+prescribed.]’’;and
+(b) bythesubstitutionforsubsection(3)ofthe
+followingsubsection:
+‘‘(3)[Eachmanualmustbemade
+availableasprescribed]Themanual
+referredtoinsubsection(1),orthe
+updatedversionthereofasreferredtoin
+subsection(2)mustbemadeavailable—
+
+128 No. 37067 GOVERNMENT GAZETTE, 26 November 2013
+Act No. 4 of 2013 Protection of Personal Information Act, 2013
+128
+No.andyearoflaw Shorttitle Extentofrepealoramendment
+(a) onthewebsite,ifany,ofthe
+privatebody;
+(b) attheprincipalplaceofbusinessof
+theprivatebodyforpublic
+inspectionduringnormalbusiness
+hours;
+(c) toanypersonuponrequestand
+uponthepaymentofareasonable
+amount;and
+(d) totheInformationRegulatorupon
+request.’’.
+13.Theamendmentofsection52bythe—
+(a) substitutionforthewordspreceding
+paragraph(a)ofsubsection(1)ofthe
+followingwords:
+‘‘(1)Theheadofaprivatebody
+may,onavoluntary[andperiodic]
+basis,[submittotheMinister]make
+availableintheprescribedmannera
+descriptionof—’’;
+(b) deletionofsubsection(2);and
+(c) substitutionofsubsection(3)ofthe
+followingsubsection:
+‘‘(3)Theonlyfee(ifany)for
+accesstoarecord[includedina
+noticeintermsofsubsection(2)]
+referredtoinsubsection(1)isa
+prescribedfeeforreproduction.’’.
+14.Theamendmentofsection54bythe
+substitutionfor—
+(a) subsection(1)ofthefollowing
+subsection:
+‘‘(1)Theheadofaprivatebodyto
+whomarequestforaccessismade
+mustbynoticerequiretherequester[,
+otherthanapersonalrequester,]to
+paytheprescribedrequestfee(if
+any),beforefurtherprocessingthe
+request.’’;
+(b) subsection(2)ofthefollowing
+subsection:
+‘‘(2)If—
+(a) thesearchforarecordofa
+privatebodyinrespectofwhicha
+requestforaccessbyarequester
+[,otherthanapersonal
+requester,]hasbeenmade;and
+(b) thepreparationoftherecordfor
+disclosure(includingany
+arrangementscontemplatedin
+section29(2)(a)and(b)(i)and
+(ii)(aa)),
+would,intheopinionoftheheadof
+theprivatebodyconcerned,require
+morethanthehoursprescribedfor
+thispurposeforrequesters,thehead
+mustbynoticerequiretherequester[,
+otherthanapersonalrequester,]to
+payasadeposittheprescribedportion
+(beingnotmorethanonethird)ofthe
+accessfeewhichwouldbepayableif
+therequestisgranted.’’;and
+
+130 No. 37067 GOVERNMENT GAZETTE, 26 November 2013
+Act No. 4 of 2013 Protection of Personal Information Act, 2013
+130
+No.andyearoflaw Shorttitle Extentofrepealoramendment
+(c) paragraphs(b)and(c)ofsubsection(3)
+ofthefollowingparagraphs:
+‘‘(b) thattherequestermaylodgea
+complainttotheInformation
+Regulatororanapplicationwitha
+courtagainstthetenderorpayment
+oftherequestfeeintermsof
+subsection(1),orthetenderor
+paymentofadepositintermsof
+subsection(2),asthecasemaybe;
+and
+(c) theprocedure(includingtheperiod)
+forlodgingthecomplainttothe
+InformationRegulatororthe
+application.’’.
+15.Theamendmentofsection56bythe—
+(a) substitutionforparagraph(c)of
+subsection(2)ofthefollowing
+paragraphbetween:
+‘‘(c) thattherequestermaylodgea
+complainttotheInformation
+Regulatororanapplicationwitha
+courtagainsttheaccessfeetobe
+paidortheformofaccessgranted,
+andtheprocedure,includingthe
+periodallowed,forlodginga
+complainttotheInformation
+Regulatorortheapplication.’’;and
+(b) substitutionforparagraph(c)of
+subsection(3)ofthefollowing
+paragraph:
+‘‘(c) statethattherequestermaylodgea
+complainttotheInformation
+Regulatoranapplicationwitha
+courtagainsttherefusalofthe
+request,andtheprocedure
+(includingtheperiod)forlodginga
+complainttotheInformation
+Regulatorortheapplication.’’.
+16.Theamendmentofsection57bythe
+substitutionforparagraph(c)ofsubsection
+(3)ofthefollowingparagraph:
+‘‘(c) thattherequestermaylodgea
+complainttotheInformationRegulator
+oranapplicationwithacourtagainst
+theextension,andtheprocedure
+(includingtheperiod)forlodgingthe
+application.’’.
+17.Theamendmentofsection73bythe—
+(a) substitutionforparagraphs(b)and(c)of
+subsection(3)ofthefollowing
+paragraphs:
+‘‘(b) thatthethirdpartymaylodgea
+complainttotheInformation
+Regulatororanapplicationwitha
+courtagainstthedecisionofthe
+headwithin30daysafternoticeis
+given,andtheprocedurefor
+lodgingthecomplainttothe
+InformationRegulatororthe
+application;and
+
+132 No. 37067 GOVERNMENT GAZETTE, 26 November 2013
+Act No. 4 of 2013 Protection of Personal Information Act, 2013
+132
+No.andyearoflaw Shorttitle Extentofrepealoramendment
+(c) thattherequesterwillbegivenaccess
+totherecordaftertheexpiryofthe
+applicableperiodcontemplatedin
+paragraph(b),unlessacomplaintto
+theInformationRegulatororan
+applicationwithacourtislodged
+withinthatperiod.’’;and
+(b) substitutionofsubsection(4)ofthe
+followingsubsection:
+‘‘(4)Iftheheadoftheprivatebody
+decidesintermsofsubsection(1)to
+granttherequestforaccess
+concerned,heorshemustgivethe
+requesteraccesstotherecord
+concernedaftertheexpiryof30days
+afternoticeisgivenintermsof
+subsection(1)(b),unlessacomplaint
+totheInformationRegulatororan
+applicationwithacourtislodged
+againstthedecisionwithinthat
+period.’’.
+18.TheamendmentofChapter1ofPart4
+bytheinsertionaftersection77ofthe
+followingsections:
+‘‘CHAPTER1A
+COMPLAINTSTOREGULATOR
+Complaints
+77A.(1)Arequesterorthirdparty
+referredtoinsection74mayonlysubmita
+complainttotheInformationRegulatorin
+termsofthissectionafterthatrequesteror
+thirdpartyhasexhaustedtheinternalappeal
+procedureagainstadecisionofthe
+informationofficerofapublicbody
+providedforinsection74.
+(2)Arequester—
+(a) thathasbeenunsuccessfulinaninternal
+appealtotherelevantauthorityofa
+publicbody;
+(b) aggrievedbyadecisionoftherelevant
+authorityofapublicbodytodisallow
+thelatelodgingofaninternalappealin
+termsofsection75(2);
+(c) aggrievedbyadecisionofthe
+informationofficerofapublicbody
+referredtoinparagraph(b)ofthe
+definitionof’publicbody’insection
+1—
+(i) torefusearequestforaccess;or
+(ii) takenintermsofsection22,26(1)
+or29(3);or
+(d) aggrievedbyadecisionoftheheadofa
+privatebody—
+(i) torefusearequestforaccess;or
+(ii) takenintermsofsection54,57(1)
+or60,
+maywithin180daysofthedecision,
+submitacomplaint,allegingthatthe
+decisionwasnotincompliancewiththis
+Act,totheInformationRegulatorinthe
+prescribedmannerandformfor
+appropriaterelief.
+
+134 No. 37067 GOVERNMENT GAZETTE, 26 November 2013
+Act No. 4 of 2013 Protection of Personal Information Act, 2013
+134
+No.andyearoflaw Shorttitle Extentofrepealoramendment
+(3)Athirdparty—
+(a) thathasbeenunsuccessfulinaninternal
+appealtotherelevantauthorityofa
+publicbody;
+(b) aggrievedbyadecisionofthe
+informationofficerofapublicbody
+referredtoinparagraph(b)ofthe
+definitionof‘publicbody’insection1
+tograntarequestforaccess;or
+(c) aggrievedbyadecisionoftheheadofa
+privatebodyinrelationtoarequestfor
+accesstoarecordofthatbody,
+maywithin180daysofthedecision,submit
+acomplaint,allegingthatthedecisionwas
+notincompliancewiththisAct,tothe
+InformationRegulatorintheprescribed
+mannerandformforappropriaterelief.
+ModesofcomplaintstoRegulator
+77B.(1)AcomplainttotheInformation
+Regulatormustbemadeinwriting.
+(2)TheInformationRegulatormustgive
+suchreasonableassistanceasisnecessaryin
+thecircumstancestoenableaperson,who
+wishestomakeacomplainttothe
+InformationRegulator,toputthecomplaint
+inwriting.
+Actiononreceiptofcomplaint
+77C.(1)TheInformationRegulator,after
+receiptofacomplaintmadeintermsof
+section77A,must—
+(a) investigatethecomplaintinthe
+prescribedmanner;
+(b) referthecomplainttotheEnforcement
+Committeeestablishedintermsof
+section50oftheProtectionofPersonal
+InformationAct,2013;or
+(c) decide,inaccordancewithsection77D,
+totakenoactiononthecomplaintor,as
+thecasemaybe,requirenofurther
+actioninrespectofthecomplaint.
+(2)Duringtheinvestigationthe
+InformationRegulatormay—
+(a) act,whereappropriate,asconciliatorin
+relationtosuchcomplaintinthe
+prescribedmanner;or
+(b) takesuchfurtheractionasiscontem-
+platedbythisChapter.
+(3)TheInformationRegulatormust,as
+soonasisreasonablypracticable,after
+receiptofacomplaint,advisethe
+complainantandtheinformationofficeror
+headofaprivatebody,asthecasemaybe,
+towhomthecomplaintrelatesofthecourse
+ofactionthattheInformationRegulator
+proposestoadoptundersubsection(1).
+
+136 No. 37067 GOVERNMENT GAZETTE, 26 November 2013
+Act No. 4 of 2013 Protection of Personal Information Act, 2013
+136
+No.andyearoflaw Shorttitle Extentofrepealoramendment
+Regulatormaydecidetotakenoaction
+oncomplaint
+77D.(1)TheInformationRegulator,after
+investigatingacomplaintreceivedinterms
+ofsection77A,maydecidetotakeno
+actionor,asthecasemaybe,requireno
+furtheractioninrespectofthecomplaintif,
+intheInformationRegulator’sopinion—
+(a) thecomplainthasnotbeensubmitted
+withintheperiodreferredtoinsection
+77A(2)andtherearenoreasonable
+groundstocondonethelatesubmission;
+(b) thecomplaintisfrivolousorvexatious
+orisnotmadeingoodfaith;or
+(c) itappearstotheInformationRegulator
+that,havingregardtoallthecircum-
+stancesofthecase,anyfurtheractionis
+unnecessaryorinappropriate.
+(2)InanycasewheretheInformation
+Regulatordecidestotakenoaction,orno
+furtheraction,onacomplaint,the
+InformationRegulatormustinformthe
+complainantofthatdecisionandthereasons
+forit.
+Pre-investigationproceedingsofRegulator
+77E.Beforeproceedingtoinvestigateany
+matterintermsofthisChapter,the
+InformationRegulatormust,inthe
+prescribedmanner,inform—
+(a) thecomplainantoftheInformation
+Regulator’sintentiontoconductthe
+investigation;and
+(b) theinformationofficerofthepublic
+bodyortheheadoftheprivatebody,as
+thecasemaybe,towhomthecomplaint
+relatesofthe—
+(i) detailsofthecomplaint;and
+(ii) rightoftheinformationofficeror
+theheadtosubmittotheInforma-
+tionRegulator,withinareasonable
+period,awrittenresponseinrelation
+tothecomplaint.
+Settlementofcomplaints
+77F.Ifitappearsfromacomplaint,or
+anywrittenresponsemadeinrelationtoa
+complaintundersection77E(b)(ii),thatit
+maybepossibletosecureasettlement
+betweenthepartiesconcerned,the
+InformationRegulatormay,without
+investigatingthecomplaintor,asthecase
+maybe,investigatingthecomplaintfurther,
+intheprescribedmanner,useitsbest
+endeavourstosecuresuchasettlement.
+
+138 No. 37067 GOVERNMENT GAZETTE, 26 November 2013
+Act No. 4 of 2013 Protection of Personal Information Act, 2013
+138
+No.andyearoflaw Shorttitle Extentofrepealoramendment
+InvestigationproceedingsofRegulator
+77G.(1)Forthepurposesofthe
+investigationofacomplainttheInformation
+Regulatorhaspowerssimilartothoseofthe
+HighCourtintermsofsection80relatingto
+thedisclosureofrecordstoitand
+non-disclosureofrecordsbyit.
+(2)Section81oftheProtectionof
+PersonalInformationAct,2013,appliesto
+theinvestigationofcomplaintsintermsof
+thisChapter.
+Assessment
+77H.(1)TheInformationRegulator,on
+itsowninitiative,orattherequestbyoron
+behalfofaninformationofficerorheadofa
+privatebodyoranyotherpersonmaymake
+anassessmentinthemannerprescribedof
+whetherapublicorprivatebodygenerally
+complieswiththeprovisionsofthisAct
+insofarasitspoliciesandimplementation
+proceduresareconcerned.
+(2)TheInformationRegulatormustmake
+theassessmentifitappearstobeappropri-
+ate,unless,wheretheassessmentismadeon
+request,theInformationRegulatorhasnot
+beensuppliedwithsuchinformationasit
+mayreasonablyrequireinorderto—
+(a) satisfyitselfastotheidentityofthe
+personmakingtherequest;and
+(b) enableittoidentifytheprivateorpublic
+bodyconcerned.
+(3)ThematterstowhichtheInformation
+Regulatormayhaveregardindetermining
+whetheritisappropriatetomakean
+assessmentinclude—
+(a) theextenttowhichtherequestappears
+toittoraiseamatterofsubstance;
+(b) determiningthattherequestisnot
+frivolousorvexatious;and
+(c) whetherornotthepersonmakingthe
+requestisentitledtomakeanapplication
+intermsofthisActinrespectofthe
+informationinquestion.
+(4)IftheInformationRegulatorhas
+receivedarequestunderthissectionitmust
+notifythepersonreferredtoinsubsection
+(1)—
+(a) whetherithasmadeanassessmentasa
+resultoftherequest;and
+(b) ofanyviewformedoractiontakenasa
+resultoftherequest.
+
+140 No. 37067 GOVERNMENT GAZETTE, 26 November 2013
+Act No. 4 of 2013 Protection of Personal Information Act, 2013
+140
+No.andyearoflaw Shorttitle Extentofrepealoramendment
+InformationNotice
+77I.(1)Forthepurposesofthe
+investigationofacomplainttheInformation
+Regulatormayservetheinformationofficer
+orheadofaprivatebodywithan
+informationnoticerequiringsaidpartyto
+furnishtheInformationRegulator,withina
+specifiedperiod,inaformspecifiedinthe
+notice,withtheinformationspecifiedinthe
+notice.
+(2)Aninformationnoticeintermsof
+sub-section(1)mustbeaccompaniedby—
+(a) reasonsfortheissuingofthenotice;and
+(b) particularsoftherighttoappeal
+conferredbysection78(4).
+(3)Section90(3)to(9)oftheProtection
+ofPersonalInformationAct,2013,applies
+totheservingofaninformationnoticein
+termsofthisChapter.
+EnforcementNotice
+77J.(1)TheInformationRegulator,after
+havingconsideredtherecommendationof
+theEnforcementCommittee,mayservethe
+informationofficerofapublicbodyorthe
+headofaprivatebodywithanenforcement
+notice—
+(a) confirming,amendingorsettingaside
+thedecisionwhichisthesubjectofthe
+complaint;or
+(b) requiringthesaidofficerorheadtotake
+suchactionortorefrainfromtaking
+suchactionastheInformationRegulator
+hasspecifiedinthenotice.
+(2)Anoticeintermsofsubsection(1)
+mustbeaccompaniedby—
+(a) reasonsforthenotice;and
+(b) particularsoftherighttomakean
+applicationtocourtconferredby
+Chapter2ofthisPart.
+(3)Section95(3)to(5)oftheProtection
+ofPersonalInformationAct,2013,applies,
+withthenecessarychanges,totheservingof
+anenforcementnoticeintermsofthis
+Chapter.
+(4)Acopyofthenoticereferredtoin
+subsection(1)thathasbeencertifiedbythe
+InformationRegulatoris,forpurposesofthe
+applicationreferredtoinsection78,
+conclusiveproofofthecontentsofthe
+enforcementnoticethathasbeenservedby
+theRegulator.
+
+142 No. 37067 GOVERNMENT GAZETTE, 26 November 2013
+Act No. 4 of 2013 Protection of Personal Information Act, 2013
+142
+No.andyearoflaw Shorttitle Extentofrepealoramendment
+Non-compliancewithEnforcementNotice
+77K.Aninformationofficerofapublic
+bodyorheadofaprivatebodywhorefuses
+tocomplywithanenforcementnotice
+referredtoinsection77J,isguiltyofan
+offenceandliableuponconvictiontofineor
+toimprisonmentforaperiodnotexceeding
+threeyearsortobothsuchafineandsuch
+imprisonment.’’.
+19.Theamendmentofsection78bythe
+substitutionforthefollowingsection:
+‘‘Applicationsregardingdecisionsof
+informationofficersorrelevantauthori-
+tiesofpublicbodiesorheadsofprivate
+bodiesorRegulator
+78.(1)Arequesterorthirdparty
+[referredtoinsection74]mayonlyapply
+toacourtforappropriatereliefintermsof
+section82[afterthatrequesterorthird
+partyhasexhaustedtheinternalappeal
+procedureagainstadecisionofthe
+informationofficerofapublicbody
+providedforinsection74]inthefollowing
+circumstances:
+(a) Afterthatrequesterorthirdpartyhas
+exhaustedtheinternalappealprocedure
+referredtoinsection74;or
+(b) afterthatrequesterorthirdpartyhas
+exhaustedthecomplaintsprocedure
+referredtoinsection77A.
+(2)Arequester—
+(a) thathasbeenunsuccessfulinaninternal
+appealtotherelevantauthorityofa
+publicbody;
+(b) aggrievedbyadecisionoftherelevant
+authorityofapublicbodytodisallow
+thelatelodgingofaninternalappealin
+termsofsection75(2);
+(c) aggrievedbyadecisionofthe
+informationofficerofapublicbody
+referredtoinparagraph(b)ofthe
+definitionof‘publicbody’insection1—
+(i) torefusearequestforaccess;or
+(ii) takenintermsofsection22,26(1)
+or29(3);[or]
+(d) aggrievedbyadecisionoftheheadofa
+privatebody—
+(i) torefusearequestforaccess;or
+(ii) takenintermsofsection54,57(1)
+or60[,];or
+(e) thatisaggrievedbyanydecisionofthe
+InformationRegulator,
+may,bywayofanapplication,within[30]
+180daysapplytoacourtforappropriate
+reliefintermsofsection82.
+
+144 No. 37067 GOVERNMENT GAZETTE, 26 November 2013
+Act No. 4 of 2013 Protection of Personal Information Act, 2013
+144
+No.andyearoflaw Shorttitle Extentofrepealoramendment
+(3)Athirdparty—
+(a) thathasbeenunsuccessfulinaninternal
+appealtotherelevantauthorityofa
+publicbody;
+(b) aggrievedbyadecisionofthe
+informationofficerofapublicbody
+referredtoinparagraph(b)ofthe
+definitionof‘publicbody’insection1
+tograntarequestforaccess;[or]
+(c) aggrievedbyadecisionoftheheadofa
+privatebodyinrelationtoarequestfor
+accesstoarecordofthatbody[,];or
+(d) thatisaggrievedbyanydecisionofthe
+InformationRegulator,
+may,bywayofanapplication,within[30]
+180daysapplytoacourtforappropriate
+reliefintermsofsection82.
+(4)Aninformationofficerorrelevant
+authorityofapublicbodyortheheadofa
+privatebody,asthecasemaybe,aggrieved
+byadecisionoftheInformationRegulator
+intermsofsection77E(2)(b)or(c)may,by
+wayofanapplication,within180days
+applytoacourtforappropriatereliefin
+termsofsection82.’’.
+20.TheamendmentoftheheadingofPart
+5bysubstitutingthewords‘‘HumanRights
+Commission’’withthewords‘‘Information
+Regulator’’.
+21.Theamendmentofsections32,83,84
+and85bysubstitutingthewords‘‘Human
+RightsCommission’’wherevertheyoccur,
+withthewords‘‘InformationRegulator’’.
+22.Therepealofsection88.
+23.Theamendmentofthelongtitlefor
+thefollowinglongtitle:
+‘‘Togiveeffecttotheconstitutional
+rightofaccesstoanyinformationheld
+bytheStateandanyinformationthat
+isheldbyanotherpersonandthatis
+requiredfortheexerciseorprotection
+ofanyrights;toprovidethatthe
+InformationRegulator,establishedin
+termsoftheProtectionofPersonal
+InformationAct,2013,mustexercise
+certainpowersandperformcertain
+dutiesandfunctionsintermsofthis
+Act;andtoprovideformatters
+connectedtherewith.’’
+
+146 No. 37067 GOVERNMENT GAZETTE, 26 November 2013
+Act No. 4 of 2013 Protection of Personal Information Act, 2013
+146
+No.andyearoflaw Shorttitle Extentofrepealoramendment
+Act25of2002 ElectronicCommuni- 1.Theamendmentofsection1bythe
+cationsand substitutionforthedefinitionof‘‘personal
+TransactionsAct, information’’ofthefollowingdefinition:
+2002 ‘‘‘personalinformation’means
+informationrelatingtoanidentifiable
+naturalperson,including,butnotlimited
+to—
+(a) informationrelatingtotherace,
+gender,sex,pregnancy,maritalstatus,
+national,ethnicorsocialorigin,
+colour,sexualorientation,age,
+physicalormentalhealth,well-being,
+disability,religion,conscience,belief,
+culture,languageandbirthofthe
+person;
+(b) informationrelatingtotheeducation
+orthemedical,financial,criminalor
+employmenthistoryoftheperson;
+(c) anyidentifyingnumber,symbol,email
+address,physicaladdress,telephone
+number,locationinformation,online
+identifierorotherparticularassigned
+totheperson;
+(d) thebiometricinformationofthe
+person;
+(e) thepersonalopinions,viewsor
+preferencesoftheperson;
+(f) correspondencesentbythepersonthat
+isimplicitlyorexplicitlyofaprivate
+orconfidentialnatureorfurther
+correspondencethatwouldrevealthe
+contentsoftheoriginalcorrespon-
+dence;
+(g) theviewsoropinionsofanother
+individualabouttheperson;and
+(h) thenameofthepersonifitappears
+withotherpersonalinformation
+relatingtothepersonorifthe
+disclosureofthenameitselfwould
+revealinformationabouttheperson,
+butexcludesinformationaboutan
+individualwhohasbeendeadformore
+than20years;’’.
+2.Therepealofsections45,50and51.
+Act34of2005 NationalCreditAct, 1.Theamendmentofsection1bythe
+2005 substitutionofthedefinitionof‘‘prohibited
+conduct’’withthefollowingdefinition:
+‘‘‘prohibitedconduct’meansanyactor
+omissionincontraventionoftheAct,
+otherthananactoromissionas
+contemplatedinsection55(2)(b)orthat
+constitutesanoffenceunderthisAct,
+by—
+(a) anunregisteredpersonwhois
+requiredtoberegisteredtoengagein
+suchanact;or
+(b) acreditprovider,creditbureauor
+debtcounselor;’’.
+
+148 No. 37067 GOVERNMENT GAZETTE, 26 November 2013
+Act No. 4 of 2013 Protection of Personal Information Act, 2013
+148
+No.andyearoflaw Shorttitle Extentofrepealoramendment
+2.Theamendmentofsection55bythe
+substitutionforsubsection(2)ofthe
+followingsubsection:
+‘‘(2)(a)Beforeissuinganoticein
+termsofsubsection(1)(a)toaregulated
+financialinstitution,theNationalCredit
+Regulatormustconsultwiththe
+regulatoryauthoritythatissuedalicence
+tothatregulatedfinancialinstitution.
+(b)Sections68,70(1),(2)(b)to(g)and
+(i),(3)and(4)and72(1),(3)and(5)will
+besubjecttothecomplianceprocedures
+setoutinChapters10and11ofthe
+ProtectionofPersonalInformationAct,
+2013.’’.
+3.Theamendmentofsection68bythe
+deletionofsubsection(2).
+4.Theamendmentofsection136bythe
+substitutionforsubsection(1)ofthe
+followingsubsection:
+‘‘(1)Anypersonmay,subjectto
+section55(2)(b),submitacomplaint
+concerninganallegedcontraventionof
+thisActtotheNationalCreditRegulator
+intheprescribedmannerandform.’’
+5.Theamendmentofsection137bythe
+deletionofsubparagraph(a)ofsubsection
+(1).

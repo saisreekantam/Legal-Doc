@@ -1,0 +1,11 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(awk '{print $1}')",
+      "Bash(git status *)",
+      "Bash(grep -i \"\\\\.db$\")",
+      "Bash(git add *)",
+      "Bash(grep -v \"\\\\.md$\")"
+    ]
+  }
+}

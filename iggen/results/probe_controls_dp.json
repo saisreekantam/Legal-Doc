@@ -1,0 +1,43 @@
+{
+  "model": "sentence-transformers/LaBSE",
+  "n_items": 1886,
+  "lexical_ceilings": {
+    "modal_token_only": 0.9481,
+    "tfidf": 0.9371
+  },
+  "pooled_probe": {
+    "auc": 0.8836,
+    "auc_std": 0.0061
+  },
+  "modal_token_probe": {
+    "auc": 1.0,
+    "auc_std": 0.0
+  },
+  "heldout_operators": {
+    "trained_on": "A_shall_may",
+    "n_train": 1886,
+    "evaluated": {
+      "A_shall_may": {
+        "n": 1886,
+        "auc": 0.9059,
+        "held_out": false
+      },
+      "B_must_may": {
+        "n": 1886,
+        "auc": 0.9025,
+        "held_out": true
+      },
+      "C_periphrastic": {
+        "n": 1886,
+        "auc": 0.8737,
+        "held_out": true
+      },
+      "D_obliged_entitled": {
+        "n": 1886,
+        "auc": 0.8107,
+        "held_out": true
+      }
+    },
+    "direction": []
+  }
+}

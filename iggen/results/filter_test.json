@@ -1,0 +1,362 @@
+[
+  {
+    "threshold": 0.45,
+    "n_raw_clusters": 649,
+    "n_dimensions": 162,
+    "mean_dims_present": 31.3,
+    "docs_with_zero_dims": 1,
+    "auc": 0.8120540265035678,
+    "mean_same": 0.0859,
+    "mean_cross": 0.0309,
+    "delta_sep": 0.055,
+    "conformity_by_mechanism": {
+      "admin": 0.2045,
+      "arbitration": 0.1076,
+      "judicial": 0.044
+    },
+    "auc_conformity": 0.89,
+    "filter": "baseline (all statements)",
+    "linkage": "average",
+    "n_kept": 2742
+  },
+  {
+    "threshold": 0.45,
+    "n_raw_clusters": 614,
+    "n_dimensions": 148,
+    "mean_dims_present": 27.9,
+    "docs_with_zero_dims": 1,
+    "auc": 0.7844036697247707,
+    "mean_same": 0.0835,
+    "mean_cross": 0.0312,
+    "delta_sep": 0.0523,
+    "conformity_by_mechanism": {
+      "admin": 0.1907,
+      "arbitration": 0.1113,
+      "judicial": 0.046
+    },
+    "auc_conformity": 0.85,
+    "filter": "function phrase >= 3 words",
+    "linkage": "average",
+    "n_kept": 2017
+  },
+  {
+    "threshold": 0.45,
+    "n_raw_clusters": 596,
+    "n_dimensions": 132,
+    "mean_dims_present": 24.0,
+    "docs_with_zero_dims": 1,
+    "auc": 0.7661187563710499,
+    "mean_same": 0.0735,
+    "mean_cross": 0.0279,
+    "delta_sep": 0.0455,
+    "conformity_by_mechanism": {
+      "admin": 0.1723,
+      "arbitration": 0.0796,
+      "judicial": 0.0393
+    },
+    "auc_conformity": 0.85,
+    "filter": "function phrase >= 4 words",
+    "linkage": "average",
+    "n_kept": 1818
+  },
+  {
+    "threshold": 0.45,
+    "n_raw_clusters": 550,
+    "n_dimensions": 124,
+    "mean_dims_present": 21.5,
+    "docs_with_zero_dims": 1,
+    "auc": 0.7502548419979613,
+    "mean_same": 0.0683,
+    "mean_cross": 0.027,
+    "delta_sep": 0.0412,
+    "conformity_by_mechanism": {
+      "admin": 0.1681,
+      "arbitration": 0.0498,
+      "judicial": 0.0341
+    },
+    "auc_conformity": 0.87,
+    "filter": "function phrase >= 5 words",
+    "linkage": "average",
+    "n_kept": 1641
+  },
+  {
+    "threshold": 0.45,
+    "n_raw_clusters": 401,
+    "n_dimensions": 84,
+    "mean_dims_present": 14.5,
+    "docs_with_zero_dims": 0,
+    "auc": 0.6929153924566769,
+    "mean_same": 0.0609,
+    "mean_cross": 0.0282,
+    "delta_sep": 0.0326,
+    "conformity_by_mechanism": {
+      "admin": 0.1484,
+      "arbitration": 0.1159,
+      "judicial": 0.0152
+    },
+    "auc_conformity": 0.81,
+    "filter": "has Object",
+    "linkage": "average",
+    "n_kept": 1121
+  },
+  {
+    "threshold": 0.45,
+    "n_raw_clusters": 378,
+    "n_dimensions": 72,
+    "mean_dims_present": 11.9,
+    "docs_with_zero_dims": 0,
+    "auc": 0.6542218824328915,
+    "mean_same": 0.0528,
+    "mean_cross": 0.0255,
+    "delta_sep": 0.0273,
+    "conformity_by_mechanism": {
+      "admin": 0.1373,
+      "arbitration": 0.1352,
+      "judicial": 0.0178
+    },
+    "auc_conformity": 0.745,
+    "filter": "has Object + >= 4 words",
+    "linkage": "average",
+    "n_kept": 979
+  },
+  {
+    "threshold": 0.45,
+    "n_raw_clusters": 493,
+    "n_dimensions": 125,
+    "mean_dims_present": 23.6,
+    "docs_with_zero_dims": 1,
+    "auc": 0.6647341148487937,
+    "mean_same": 0.0696,
+    "mean_cross": 0.0306,
+    "delta_sep": 0.039,
+    "conformity_by_mechanism": {
+      "admin": 0.2058,
+      "arbitration": 0.0857,
+      "judicial": 0.0487
+    },
+    "auc_conformity": 0.775,
+    "filter": "has Deontic",
+    "linkage": "average",
+    "n_kept": 1674
+  },
+  {
+    "threshold": 0.45,
+    "n_raw_clusters": 324,
+    "n_dimensions": 77,
+    "mean_dims_present": 12.5,
+    "docs_with_zero_dims": 2,
+    "auc": 0.6549014610941215,
+    "mean_same": 0.0553,
+    "mean_cross": 0.0254,
+    "delta_sep": 0.0299,
+    "conformity_by_mechanism": {
+      "admin": 0.1479,
+      "arbitration": 0.1159,
+      "judicial": 0.0152
+    },
+    "auc_conformity": 0.78,
+    "filter": "has Deontic + Object",
+    "linkage": "average",
+    "n_kept": 915
+  },
+  {
+    "threshold": 0.45,
+    "n_raw_clusters": 312,
+    "n_dimensions": 63,
+    "mean_dims_present": 10.1,
+    "docs_with_zero_dims": 2,
+    "auc": 0.6290349983010535,
+    "mean_same": 0.0493,
+    "mean_cross": 0.0231,
+    "delta_sep": 0.0263,
+    "conformity_by_mechanism": {
+      "admin": 0.1472,
+      "arbitration": 0.0725,
+      "judicial": 0.0194
+    },
+    "auc_conformity": 0.77,
+    "filter": "has Deontic + Object + >=4w",
+    "linkage": "average",
+    "n_kept": 803
+  },
+  {
+    "threshold": 0.45,
+    "n_raw_clusters": 834,
+    "n_dimensions": 182,
+    "mean_dims_present": 28.8,
+    "docs_with_zero_dims": 0,
+    "auc": 0.757262996941896,
+    "mean_same": 0.0571,
+    "mean_cross": 0.0217,
+    "delta_sep": 0.0354,
+    "conformity_by_mechanism": {
+      "admin": 0.1563,
+      "arbitration": 0.037,
+      "judicial": 0.0481
+    },
+    "auc_conformity": 0.8400000000000001,
+    "filter": "baseline (all statements)",
+    "linkage": "complete",
+    "n_kept": 2742
+  },
+  {
+    "threshold": 0.45,
+    "n_raw_clusters": 783,
+    "n_dimensions": 161,
+    "mean_dims_present": 24.9,
+    "docs_with_zero_dims": 0,
+    "auc": 0.7238574583758071,
+    "mean_same": 0.0566,
+    "mean_cross": 0.0224,
+    "delta_sep": 0.0343,
+    "conformity_by_mechanism": {
+      "admin": 0.1526,
+      "arbitration": 0.0,
+      "judicial": 0.0519
+    },
+    "auc_conformity": 0.8300000000000001,
+    "filter": "function phrase >= 3 words",
+    "linkage": "complete",
+    "n_kept": 2017
+  },
+  {
+    "threshold": 0.45,
+    "n_raw_clusters": 744,
+    "n_dimensions": 139,
+    "mean_dims_present": 21.0,
+    "docs_with_zero_dims": 0,
+    "auc": 0.6851851851851852,
+    "mean_same": 0.0481,
+    "mean_cross": 0.0198,
+    "delta_sep": 0.0283,
+    "conformity_by_mechanism": {
+      "admin": 0.1303,
+      "arbitration": 0.0,
+      "judicial": 0.0576
+    },
+    "auc_conformity": 0.76,
+    "filter": "function phrase >= 4 words",
+    "linkage": "complete",
+    "n_kept": 1818
+  },
+  {
+    "threshold": 0.45,
+    "n_raw_clusters": 687,
+    "n_dimensions": 126,
+    "mean_dims_present": 18.5,
+    "docs_with_zero_dims": 1,
+    "auc": 0.7220735643900783,
+    "mean_same": 0.0482,
+    "mean_cross": 0.0166,
+    "delta_sep": 0.0316,
+    "conformity_by_mechanism": {
+      "admin": 0.1351,
+      "arbitration": 0.0,
+      "judicial": 0.0234
+    },
+    "auc_conformity": 0.8300000000000001,
+    "filter": "function phrase >= 5 words",
+    "linkage": "complete",
+    "n_kept": 1641
+  },
+  {
+    "threshold": 0.45,
+    "n_raw_clusters": 486,
+    "n_dimensions": 89,
+    "mean_dims_present": 12.8,
+    "docs_with_zero_dims": 0,
+    "auc": 0.6661782195039077,
+    "mean_same": 0.0407,
+    "mean_cross": 0.0186,
+    "delta_sep": 0.0222,
+    "conformity_by_mechanism": {
+      "admin": 0.0951,
+      "arbitration": 0.0,
+      "judicial": 0.0133
+    },
+    "auc_conformity": 0.8400000000000001,
+    "filter": "has Object",
+    "linkage": "complete",
+    "n_kept": 1121
+  },
+  {
+    "threshold": 0.45,
+    "n_raw_clusters": 451,
+    "n_dimensions": 68,
+    "mean_dims_present": 9.4,
+    "docs_with_zero_dims": 0,
+    "auc": 0.6516097519537887,
+    "mean_same": 0.0353,
+    "mean_cross": 0.015,
+    "delta_sep": 0.0202,
+    "conformity_by_mechanism": {
+      "admin": 0.0842,
+      "arbitration": 0.0,
+      "judicial": 0.0164
+    },
+    "auc_conformity": 0.7300000000000001,
+    "filter": "has Object + >= 4 words",
+    "linkage": "complete",
+    "n_kept": 979
+  },
+  {
+    "threshold": 0.45,
+    "n_raw_clusters": 631,
+    "n_dimensions": 141,
+    "mean_dims_present": 21.5,
+    "docs_with_zero_dims": 2,
+    "auc": 0.6521194359497111,
+    "mean_same": 0.0466,
+    "mean_cross": 0.0196,
+    "delta_sep": 0.027,
+    "conformity_by_mechanism": {
+      "admin": 0.1396,
+      "arbitration": 0.0308,
+      "judicial": 0.0423
+    },
+    "auc_conformity": 0.75,
+    "filter": "has Deontic",
+    "linkage": "complete",
+    "n_kept": 1674
+  },
+  {
+    "threshold": 0.45,
+    "n_raw_clusters": 397,
+    "n_dimensions": 74,
+    "mean_dims_present": 10.6,
+    "docs_with_zero_dims": 2,
+    "auc": 0.6268263676520558,
+    "mean_same": 0.0382,
+    "mean_cross": 0.0168,
+    "delta_sep": 0.0215,
+    "conformity_by_mechanism": {
+      "admin": 0.1187,
+      "arbitration": 0.0,
+      "judicial": 0.0178
+    },
+    "auc_conformity": 0.76,
+    "filter": "has Deontic + Object",
+    "linkage": "complete",
+    "n_kept": 915
+  },
+  {
+    "threshold": 0.45,
+    "n_raw_clusters": 371,
+    "n_dimensions": 57,
+    "mean_dims_present": 8.0,
+    "docs_with_zero_dims": 2,
+    "auc": 0.6079255861365953,
+    "mean_same": 0.0339,
+    "mean_cross": 0.0152,
+    "delta_sep": 0.0186,
+    "conformity_by_mechanism": {
+      "admin": 0.0954,
+      "arbitration": 0.0,
+      "judicial": 0.0213
+    },
+    "auc_conformity": 0.67,
+    "filter": "has Deontic + Object + >=4w",
+    "linkage": "complete",
+    "n_kept": 803
+  }
+]

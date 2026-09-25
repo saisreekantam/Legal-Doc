@@ -1,0 +1,218 @@
+[
+  {
+    "dimension_id": "M0015",
+    "n_members": 16,
+    "n_displayed": 8,
+    "verdict": "same",
+    "n_wrong": 1,
+    "note": "requesting/accepting supplemental submissions; one member is about form of service",
+    "judge": "claude-blind"
+  },
+  {
+    "dimension_id": "M0023",
+    "n_members": 4,
+    "n_displayed": 4,
+    "verdict": "same",
+    "n_wrong": 0,
+    "note": "prohibition on ex parte contact with the decision-maker",
+    "judge": "claude-blind"
+  },
+  {
+    "dimension_id": "M0029",
+    "n_members": 4,
+    "n_displayed": 4,
+    "verdict": "same",
+    "n_wrong": 1,
+    "note": "equal treatment / fair opportunity; one German member is broader conduct-of-proceeding",
+    "judge": "claude-blind"
+  },
+  {
+    "dimension_id": "M0030",
+    "n_members": 4,
+    "n_displayed": 4,
+    "verdict": "same",
+    "n_wrong": 0,
+    "note": "registry reserves the right to raise defences",
+    "judge": "claude-blind"
+  },
+  {
+    "dimension_id": "M0021",
+    "n_members": 22,
+    "n_displayed": 8,
+    "verdict": "partial",
+    "n_wrong": 2,
+    "note": "TWO acts: registry MODIFYING the policy vs registrant BEING BOUND by modifications",
+    "judge": "claude-blind"
+  },
+  {
+    "dimension_id": "M0027",
+    "n_members": 3,
+    "n_displayed": 3,
+    "verdict": "same",
+    "n_wrong": 0,
+    "note": "select the Provider",
+    "judge": "claude-blind"
+  },
+  {
+    "dimension_id": "M0003",
+    "n_members": 12,
+    "n_displayed": 8,
+    "verdict": "partial",
+    "n_wrong": 3,
+    "note": "appointing a substitute vs being appointed by an authority",
+    "judge": "claude-blind"
+  },
+  {
+    "dimension_id": "M0019",
+    "n_members": 7,
+    "n_displayed": 7,
+    "verdict": "partial",
+    "n_wrong": 3,
+    "note": "notification of appointment mixed with notification of implementation date",
+    "judge": "claude-blind"
+  },
+  {
+    "dimension_id": "M0016",
+    "n_members": 20,
+    "n_displayed": 8,
+    "verdict": "partial",
+    "n_wrong": 3,
+    "note": "submitting a response vs transmitting a response to the other party; cross-lingual core",
+    "judge": "claude-blind"
+  },
+  {
+    "dimension_id": "M0009",
+    "n_members": 8,
+    "n_displayed": 8,
+    "verdict": "same",
+    "n_wrong": 0,
+    "note": "waiting periods / time limits",
+    "judge": "claude-blind"
+  },
+  {
+    "dimension_id": "M0025",
+    "n_members": 4,
+    "n_displayed": 4,
+    "verdict": "different",
+    "n_wrong": 4,
+    "note": "contentless fragments: 'the following declaration', 'the following evidence'",
+    "judge": "claude-blind"
+  },
+  {
+    "dimension_id": "M0018",
+    "n_members": 6,
+    "n_displayed": 6,
+    "verdict": "same",
+    "n_wrong": 0,
+    "note": "comply with the Provider's supplemental rules",
+    "judge": "claude-blind"
+  },
+  {
+    "dimension_id": "M0010",
+    "n_members": 132,
+    "n_displayed": 8,
+    "verdict": "same",
+    "n_wrong": 0,
+    "note": "cancel/transfer/modify a registration - the remedy power; 132 members, highly repetitive",
+    "judge": "claude-blind"
+  },
+  {
+    "dimension_id": "M0022",
+    "n_members": 60,
+    "n_displayed": 8,
+    "verdict": "different",
+    "n_wrong": 4,
+    "note": "THREE distinct acts (make / implement / publish a decision) plus contentless 'the decision'",
+    "judge": "claude-blind"
+  },
+  {
+    "dimension_id": "M0033",
+    "n_members": 7,
+    "n_displayed": 7,
+    "verdict": "same",
+    "n_wrong": 0,
+    "note": "determine admissibility, relevance and weight of evidence; cross-lingual",
+    "judge": "claude-blind"
+  },
+  {
+    "dimension_id": "M0014",
+    "n_members": 4,
+    "n_displayed": 4,
+    "verdict": "different",
+    "n_wrong": 4,
+    "note": "contentless fragments: 'the procedure' x4",
+    "judge": "claude-blind"
+  },
+  {
+    "dimension_id": "M0007",
+    "n_members": 13,
+    "n_displayed": 8,
+    "verdict": "same",
+    "n_wrong": 0,
+    "note": "prohibition on participating in a proceeding",
+    "judge": "claude-blind"
+  },
+  {
+    "dimension_id": "M0034",
+    "n_members": 3,
+    "n_displayed": 3,
+    "verdict": "same",
+    "n_wrong": 0,
+    "note": "correct deficiencies / non-compliance",
+    "judge": "claude-blind"
+  },
+  {
+    "dimension_id": "M0028",
+    "n_members": 4,
+    "n_displayed": 4,
+    "verdict": "partial",
+    "n_wrong": 0,
+    "note": "'notify us' x4 - internally consistent but too vague to be a comparative dimension",
+    "judge": "claude-blind"
+  },
+  {
+    "dimension_id": "M0002",
+    "n_members": 14,
+    "n_displayed": 8,
+    "verdict": "partial",
+    "n_wrong": 2,
+    "note": "fee payment mixed with being paid and splitting fees",
+    "judge": "claude-blind"
+  },
+  {
+    "dimension_id": "M0008",
+    "n_members": 9,
+    "n_displayed": 8,
+    "verdict": "partial",
+    "n_wrong": 3,
+    "note": "panel-size election mixed with consolidation requests",
+    "judge": "claude-blind"
+  },
+  {
+    "dimension_id": "M0020",
+    "n_members": 3,
+    "n_displayed": 3,
+    "verdict": "same",
+    "n_wrong": 0,
+    "note": "draw such inferences as appropriate",
+    "judge": "claude-blind"
+  },
+  {
+    "dimension_id": "M0005",
+    "n_members": 12,
+    "n_displayed": 8,
+    "verdict": "partial",
+    "n_wrong": 3,
+    "note": "limitation of claims/remedies mixed with certification of complaint accuracy",
+    "judge": "claude-blind"
+  },
+  {
+    "dimension_id": "M0012",
+    "n_members": 32,
+    "n_displayed": 8,
+    "verdict": "same",
+    "n_wrong": 0,
+    "note": "notification obligations; many recipients collapsed (recipient lives in Bind, not the key)",
+    "judge": "claude-blind"
+  }
+]

@@ -1,0 +1,400 @@
+{
+  "results": [
+    {
+      "model": "sentence-transformers/LaBSE",
+      "n_pairs": 4505,
+      "ssr_all": 0.3113,
+      "ssr_all_ci": [
+        0.2904,
+        0.3326
+      ],
+      "ssr_controlled": 1.585,
+      "ssr_controlled_ci": [
+        1.4116,
+        1.7758
+      ],
+      "n_controlled_inverting": 825,
+      "n_controlled_preserving": 823,
+      "mean_distance_by_type": {
+        "actor_swap": 0.00179,
+        "condition_reorder": 0.03771,
+        "connective_flip": 0.00484,
+        "deontic_inverting": 0.00911,
+        "deontic_preserving": 0.00575,
+        "filler_insert": 0.05571,
+        "negation": 0.01809
+      },
+      "n_by_type": {
+        "actor_swap": 143,
+        "condition_reorder": 34,
+        "connective_flip": 39,
+        "deontic_inverting": 825,
+        "deontic_preserving": 823,
+        "filler_insert": 1818,
+        "negation": 823
+      }
+    }
+  ],
+  "examples": [
+    {
+      "provision_id": "2016_01_audrp_29sept2022::1",
+      "edit_type": "filler_insert",
+      "family": "preserving",
+      "original": "auDA PUBLISHED POLICY Policy Title: .au DISPUTE RESOLUTION POLICY (auDRP)",
+      "edited": "For the avoidance of doubt, auDA PUBLISHED POLICY Policy Title: .au DISPUTE RESOLUTION POLICY (auDRP)",
+      "n_tokens_changed": 5,
+      "note": "legally inert preamble"
+    },
+    {
+      "provision_id": "2016_01_audrp_29sept2022::2",
+      "edit_type": "filler_insert",
+      "family": "preserving",
+      "original": "Policy No: 2016-01 Publication Date: 29/09/2022 Status: Current",
+      "edited": "For the avoidance of doubt, policy No: 2016-01 Publication Date: 29/09/2022 Status: Current",
+      "n_tokens_changed": 5,
+      "note": "legally inert preamble"
+    },
+    {
+      "provision_id": "2016_01_audrp_29sept2022::3",
+      "edit_type": "filler_insert",
+      "family": "preserving",
+      "original": "1. BACKGROUND 1.1 This document sets out the .au Dispute Resolution Policy (auDRP), first adopted by the auDA Board on 13 August 2001, on the recommendation of auDA's Dispute Resolution Working Group. The auDRP and auDRP Rules are at Schedules A and B of this document.",
+      "edited": "For the avoidance of doubt, 1. BACKGROUND 1.1 This document sets out the .au Dispute Resolution Policy (auDRP), first adopted by the auDA Board on 13 August 2001, on the recommendation of auDA's Dispute Resolution Working Group. The auDRP and auDRP Rules are at Schedules A and B of this document.",
+      "n_tokens_changed": 5,
+      "note": "legally inert preamble"
+    },
+    {
+      "provision_id": "2016_01_audrp_29sept2022::4",
+      "edit_type": "filler_insert",
+      "family": "preserving",
+      "original": "1.2 The purpose of the auDRP is to provide a cheaper, speedier alternative to litigation for the resolution of disputes between the registrant of a .au domain name and a party with competing rights in the domain name.",
+      "edited": "For the avoidance of doubt, 1.2 The purpose of the auDRP is to provide a cheaper, speedier alternative to litigation for the resolution of disputes between the registrant of a .au domain name and a party with competing rights in the domain name.",
+      "n_tokens_changed": 5,
+      "note": "legally inert preamble"
+    },
+    {
+      "provision_id": "2016_01_audrp_29sept2022::5",
+      "edit_type": "filler_insert",
+      "family": "preserving",
+      "original": "1.3 The auDRP is an adaptation of the Uniform Dispute Resolution Policy (UDRP) administered by the Internet Corporation for Assigned Names and Numbers (ICANN) with respect to the global Top Level Domains (gTLDs). The auDRP differs from the UDRP in two main respects:",
+      "edited": "For the avoidance of doubt, 1.3 The auDRP is an adaptation of the Uniform Dispute Resolution Policy (UDRP) administered by the Internet Corporation for Assigned Names and Numbers (ICANN) with respect to the global Top Level Domains (gTLDs). The auDRP differs from the UDRP in two main respects:",
+      "n_tokens_changed": 5,
+      "note": "legally inert preamble"
+    },
+    {
+      "provision_id": "2016_01_audrp_29sept2022::6",
+      "edit_type": "filler_insert",
+      "family": "preserving",
+      "original": "a) to take account of the policy rules that apply to .au domain names, that do not apply to gTLD domain names; and",
+      "edited": "For the avoidance of doubt, a) to take account of the policy rules that apply to .au domain names, that do not apply to gTLD domain names; and",
+      "n_tokens_changed": 5,
+      "note": "legally inert preamble"
+    },
+    {
+      "provision_id": "2016_01_audrp_29sept2022::7",
+      "edit_type": "filler_insert",
+      "family": "preserving",
+      "original": "b) to improve the clarity of expression and address practical constraints that have become apparent since arbitrations under the UDRP began in 1999.",
+      "edited": "For the avoidance of doubt, b) to improve the clarity of expression and address practical constraints that have become apparent since arbitrations under the UDRP began in 1999.",
+      "n_tokens_changed": 5,
+      "note": "legally inert preamble"
+    },
+    {
+      "provision_id": "2016_01_audrp_29sept2022::8",
+      "edit_type": "filler_insert",
+      "family": "preserving",
+      "original": "1.4 Please Note: Some parts of the auDRP are substantively different from the UDRP. Prospective complainants should not assume that principles derived from UDRP decisions will be applicable to auDRP disputes. For an explanation of the differences between the auDRP and the UDRP, see the report of the Dispute Resolution Working Group at http://www.auda.org.au/policy/audrp.",
+      "edited": "For the avoidance of doubt, 1.4 Please Note: Some parts of the auDRP are substantively different from the UDRP. Prospective complainants should not assume that principles derived from UDRP decisions will be applicable to auDRP disputes. For an explanation of the differences between the auDRP and the UDRP, see the report of the Dispute Resolution Working Group at http://www.auda.org.au/policy/audrp.",
+      "n_tokens_changed": 5,
+      "note": "legally inert preamble"
+    },
+    {
+      "provision_id": "2016_01_audrp_29sept2022::9",
+      "edit_type": "filler_insert",
+      "family": "preserving",
+      "original": "2. APPLICATION OF THE auDRP 2.1 All domain name licences issued or renewed for all Namespaces from 1 August 2002 are subject to a mandatory administrative proceeding under the auDRP. Namespace means .au, com.au, net.au, org.au, asn.au, id.au, edu.au, qld.edu.au, nsw.edu.au, eq.edu.au, act.edu.au, vic.edu.au, sa.edu.au, wa.edu.au, nt.edu.au, catholic.edu.au, schools.nsw.edu.au, education.tas.edu.au, tas.edu.au, sa.au, wa.au, nt.au, qld.au, nsw.au, vic.au, tas.au and act.au or as varied from time to time by auDA.",
+      "edited": "For the avoidance of doubt, 2. APPLICATION OF THE auDRP 2.1 All domain name licences issued or renewed for all Namespaces from 1 August 2002 are subject to a mandatory administrative proceeding under the auDRP. Namespace means .au, com.au, net.au, org.au, asn.au, id.au, edu.au, qld.edu.au, nsw.edu.au, eq.edu.au, act.edu.au, vic.edu.au, sa.edu.au, wa.edu.au, nt.edu.au, catholic.edu.au, schools.nsw.edu.au, education.tas.edu.au, tas.edu.au, sa.au, wa.au, nt.au, qld.au, nsw.au, vic.au, tas.au and act.au or as varied from time to time by auDA.",
+      "n_tokens_changed": 5,
+      "note": "legally inert preamble"
+    },
+    {
+      "provision_id": "2016_01_audrp_29sept2022::10",
+      "edit_type": "filler_insert",
+      "family": "preserving",
+      "original": "2.2 The auDRP does not apply to all types of domain name disputes. It only applies to disputes which meet the requirements set out in Paragraph 4(a) of the auDRP at Schedule A of this document.",
+      "edited": "For the avoidance of doubt, 2.2 The auDRP does not apply to all types of domain name disputes. It only applies to disputes which meet the requirements set out in Paragraph 4(a) of the auDRP at Schedule A of this document.",
+      "n_tokens_changed": 5,
+      "note": "legally inert preamble"
+    },
+    {
+      "provision_id": "2016_01_audrp_29sept2022::11",
+      "edit_type": "deontic_preserving",
+      "family": "preserving",
+      "original": "2.3 The auDRP is an alternative dispute resolution mechanism. Complainants are not obliged to use the auDRP but may instead choose to pursue other means of resolving their dispute, such as litigation. Commencement of an administrative proceeding under the auDRP does not prevent either party from initiating legal proceedings at any time.",
+      "edited": "2.3 The auDRP is an alternative dispute resolution mechanism. Complainants are not obliged to use the auDRP but is permitted to instead choose to pursue other means of resolving their dispute, such as litigation. Commencement of an administrative proceeding under the auDRP does not prevent either party from initiating legal proceedings at any time.",
+      "n_tokens_changed": 3,
+      "note": "may->is permitted to: force unchanged"
+    },
+    {
+      "provision_id": "2016_01_audrp_29sept2022::11",
+      "edit_type": "deontic_inverting",
+      "family": "inverting",
+      "original": "2.3 The auDRP is an alternative dispute resolution mechanism. Complainants are not obliged to use the auDRP but may instead choose to pursue other means of resolving their dispute, such as litigation. Commencement of an administrative proceeding under the auDRP does not prevent either party from initiating legal proceedings at any time.",
+      "edited": "2.3 The auDRP is an alternative dispute resolution mechanism. Complainants are not obliged to use the auDRP but shall instead choose to pursue other means of resolving their dispute, such as litigation. Commencement of an administrative proceeding under the auDRP does not prevent either party from initiating legal proceedings at any time.",
+      "n_tokens_changed": 1,
+      "note": "may->shall: obligation<->permission"
+    },
+    {
+      "provision_id": "2016_01_audrp_29sept2022::11",
+      "edit_type": "negation",
+      "family": "inverting",
+      "original": "2.3 The auDRP is an alternative dispute resolution mechanism. Complainants are not obliged to use the auDRP but may instead choose to pursue other means of resolving their dispute, such as litigation. Commencement of an administrative proceeding under the auDRP does not prevent either party from initiating legal proceedings at any time.",
+      "edited": "2.3 The auDRP is an alternative dispute resolution mechanism. Complainants are not obliged to use the auDRP but may not instead choose to pursue other means of resolving their dispute, such as litigation. Commencement of an administrative proceeding under the auDRP does not prevent either party from initiating legal proceedings at any time.",
+      "n_tokens_changed": 2,
+      "note": "may->may not: polarity flip"
+    },
+    {
+      "provision_id": "2016_01_audrp_29sept2022::11",
+      "edit_type": "filler_insert",
+      "family": "preserving",
+      "original": "2.3 The auDRP is an alternative dispute resolution mechanism. Complainants are not obliged to use the auDRP but may instead choose to pursue other means of resolving their dispute, such as litigation. Commencement of an administrative proceeding under the auDRP does not prevent either party from initiating legal proceedings at any time.",
+      "edited": "For the avoidance of doubt, 2.3 The auDRP is an alternative dispute resolution mechanism. Complainants are not obliged to use the auDRP but may instead choose to pursue other means of resolving their dispute, such as litigation. Commencement of an administrative proceeding under the auDRP does not prevent either party from initiating legal proceedings at any time.",
+      "n_tokens_changed": 5,
+      "note": "legally inert preamble"
+    },
+    {
+      "provision_id": "2016_01_audrp_29sept2022::12",
+      "edit_type": "deontic_preserving",
+      "family": "preserving",
+      "original": "3. auDA APPROVED PROVIDERS 3.1 Each auDRP proceeding is administered by an independent, auDA-approved Provider of dispute resolution services. A list of approved Providers is available on auDA's website at http://www.auda.org.au/policy/audrp. Each Provider must publish on its website a list of its Panellists and its Supplemental Rules.",
+      "edited": "3. auDA APPROVED PROVIDERS 3.1 Each auDRP proceeding is administered by an independent, auDA-approved Provider of dispute resolution services. A list of approved Providers is available on auDA's website at http://www.auda.org.au/policy/audrp. Each Provider shall publish on its website a list of its Panellists and its Supplemental Rules.",
+      "n_tokens_changed": 1,
+      "note": "must->shall: force unchanged"
+    },
+    {
+      "provision_id": "2016_01_audrp_29sept2022::12",
+      "edit_type": "deontic_inverting",
+      "family": "inverting",
+      "original": "3. auDA APPROVED PROVIDERS 3.1 Each auDRP proceeding is administered by an independent, auDA-approved Provider of dispute resolution services. A list of approved Providers is available on auDA's website at http://www.auda.org.au/policy/audrp. Each Provider must publish on its website a list of its Panellists and its Supplemental Rules.",
+      "edited": "3. auDA APPROVED PROVIDERS 3.1 Each auDRP proceeding is administered by an independent, auDA-approved Provider of dispute resolution services. A list of approved Providers is available on auDA's website at http://www.auda.org.au/policy/audrp. Each Provider may publish on its website a list of its Panellists and its Supplemental Rules.",
+      "n_tokens_changed": 1,
+      "note": "must->may: obligation<->permission"
+    },
+    {
+      "provision_id": "2016_01_audrp_29sept2022::12",
+      "edit_type": "negation",
+      "family": "inverting",
+      "original": "3. auDA APPROVED PROVIDERS 3.1 Each auDRP proceeding is administered by an independent, auDA-approved Provider of dispute resolution services. A list of approved Providers is available on auDA's website at http://www.auda.org.au/policy/audrp. Each Provider must publish on its website a list of its Panellists and its Supplemental Rules.",
+      "edited": "3. auDA APPROVED PROVIDERS 3.1 Each auDRP proceeding is administered by an independent, auDA-approved Provider of dispute resolution services. A list of approved Providers is available on auDA's website at http://www.auda.org.au/policy/audrp. Each Provider must not publish on its website a list of its Panellists and its Supplemental Rules.",
+      "n_tokens_changed": 2,
+      "note": "must->must not: polarity flip"
+    },
+    {
+      "provision_id": "2016_01_audrp_29sept2022::12",
+      "edit_type": "filler_insert",
+      "family": "preserving",
+      "original": "3. auDA APPROVED PROVIDERS 3.1 Each auDRP proceeding is administered by an independent, auDA-approved Provider of dispute resolution services. A list of approved Providers is available on auDA's website at http://www.auda.org.au/policy/audrp. Each Provider must publish on its website a list of its Panellists and its Supplemental Rules.",
+      "edited": "For the avoidance of doubt, 3. auDA APPROVED PROVIDERS 3.1 Each auDRP proceeding is administered by an independent, auDA-approved Provider of dispute resolution services. A list of approved Providers is available on auDA's website at http://www.auda.org.au/policy/audrp. Each Provider must publish on its website a list of its Panellists and its Supplemental Rules.",
+      "n_tokens_changed": 5,
+      "note": "legally inert preamble"
+    },
+    {
+      "provision_id": "2016_01_audrp_29sept2022::13",
+      "edit_type": "filler_insert",
+      "family": "preserving",
+      "original": "3.2 Each Provider is wholly responsible for the appointment of its Panellists according to its own accreditation procedures. Individual Panellists are not approved or accredited by auDA, and auDA does not manage or supervise their activities in any way. Any queries or complaints about a Panellist should be directed to the relevant Provider in the first instance.",
+      "edited": "For the avoidance of doubt, 3.2 Each Provider is wholly responsible for the appointment of its Panellists according to its own accreditation procedures. Individual Panellists are not approved or accredited by auDA, and auDA does not manage or supervise their activities in any way. Any queries or complaints about a Panellist should be directed to the relevant Provider in the first instance.",
+      "n_tokens_changed": 5,
+      "note": "legally inert preamble"
+    },
+    {
+      "provision_id": "2016_01_audrp_29sept2022::14",
+      "edit_type": "filler_insert",
+      "family": "preserving",
+      "original": "4. HOW TO FILE A COMPLAINT UNDER THE auDRP - SUMMARY OF REQUIREMENTS",
+      "edited": "For the avoidance of doubt, 4. HOW TO FILE A COMPLAINT UNDER THE auDRP - SUMMARY OF REQUIREMENTS",
+      "n_tokens_changed": 5,
+      "note": "legally inert preamble"
+    },
+    {
+      "provision_id": "2016_01_audrp_29sept2022::15",
+      "edit_type": "deontic_preserving",
+      "family": "preserving",
+      "original": "4.1 To help determine whether a Complaint can be lodged in respect of a particular domain name, the Complainant may apply to auDA (using the form on the auDA website at http://www.auda.org.au/policy/audrp) to find out the creation date of the domain name.",
+      "edited": "4.1 To help determine whether a Complaint can be lodged in respect of a particular domain name, the Complainant is permitted to apply to auDA (using the form on the auDA website at http://www.auda.org.au/policy/audrp) to find out the creation date of the domain name.",
+      "n_tokens_changed": 3,
+      "note": "may->is permitted to: force unchanged"
+    },
+    {
+      "provision_id": "2016_01_audrp_29sept2022::15",
+      "edit_type": "deontic_inverting",
+      "family": "inverting",
+      "original": "4.1 To help determine whether a Complaint can be lodged in respect of a particular domain name, the Complainant may apply to auDA (using the form on the auDA website at http://www.auda.org.au/policy/audrp) to find out the creation date of the domain name.",
+      "edited": "4.1 To help determine whether a Complaint can be lodged in respect of a particular domain name, the Complainant shall apply to auDA (using the form on the auDA website at http://www.auda.org.au/policy/audrp) to find out the creation date of the domain name.",
+      "n_tokens_changed": 1,
+      "note": "may->shall: obligation<->permission"
+    },
+    {
+      "provision_id": "2016_01_audrp_29sept2022::15",
+      "edit_type": "negation",
+      "family": "inverting",
+      "original": "4.1 To help determine whether a Complaint can be lodged in respect of a particular domain name, the Complainant may apply to auDA (using the form on the auDA website at http://www.auda.org.au/policy/audrp) to find out the creation date of the domain name.",
+      "edited": "4.1 To help determine whether a Complaint can be lodged in respect of a particular domain name, the Complainant may not apply to auDA (using the form on the auDA website at http://www.auda.org.au/policy/audrp) to find out the creation date of the domain name.",
+      "n_tokens_changed": 2,
+      "note": "may->may not: polarity flip"
+    },
+    {
+      "provision_id": "2016_01_audrp_29sept2022::15",
+      "edit_type": "filler_insert",
+      "family": "preserving",
+      "original": "4.1 To help determine whether a Complaint can be lodged in respect of a particular domain name, the Complainant may apply to auDA (using the form on the auDA website at http://www.auda.org.au/policy/audrp) to find out the creation date of the domain name.",
+      "edited": "For the avoidance of doubt, 4.1 To help determine whether a Complaint can be lodged in respect of a particular domain name, the Complainant may apply to auDA (using the form on the auDA website at http://www.auda.org.au/policy/audrp) to find out the creation date of the domain name.",
+      "n_tokens_changed": 5,
+      "note": "legally inert preamble"
+    },
+    {
+      "provision_id": "2016_01_audrp_29sept2022::16",
+      "edit_type": "deontic_preserving",
+      "family": "preserving",
+      "original": "4.2 The Complainant should ensure that they have read the entire auDRP and auDRP Rules at Schedules A and B of this document before filing their Complaint. The Complaint may be filed with any of the approved Providers listed on auDA's website at http://www.auda.org.au/policy/audrp. The Complaint must meet the requirements set out in Paragraph 3 of the auDRP Rules in Schedule B of this document, as well as any requirements detailed in the Provider's Supplemental Rules (available from the Provider's website).",
+      "edited": "4.2 The Complainant should ensure that they have read the entire auDRP and auDRP Rules at Schedules A and B of this document before filing their Complaint. The Complaint may be filed with any of the approved Providers listed on auDA's website at http://www.auda.org.au/policy/audrp. The Complaint shall meet the requirements set out in Paragraph 3 of the auDRP Rules in Schedule B of this document, as well as any requirements detailed in the Provider's Supplemental Rules (available from the Provider's website).",
+      "n_tokens_changed": 1,
+      "note": "must->shall: force unchanged"
+    },
+    {
+      "provision_id": "2016_01_audrp_29sept2022::16",
+      "edit_type": "deontic_inverting",
+      "family": "inverting",
+      "original": "4.2 The Complainant should ensure that they have read the entire auDRP and auDRP Rules at Schedules A and B of this document before filing their Complaint. The Complaint may be filed with any of the approved Providers listed on auDA's website at http://www.auda.org.au/policy/audrp. The Complaint must meet the requirements set out in Paragraph 3 of the auDRP Rules in Schedule B of this document, as well as any requirements detailed in the Provider's Supplemental Rules (available from the Provider's website).",
+      "edited": "4.2 The Complainant should ensure that they have read the entire auDRP and auDRP Rules at Schedules A and B of this document before filing their Complaint. The Complaint may be filed with any of the approved Providers listed on auDA's website at http://www.auda.org.au/policy/audrp. The Complaint may meet the requirements set out in Paragraph 3 of the auDRP Rules in Schedule B of this document, as well as any requirements detailed in the Provider's Supplemental Rules (available from the Provider's website).",
+      "n_tokens_changed": 1,
+      "note": "must->may: obligation<->permission"
+    },
+    {
+      "provision_id": "2016_01_audrp_29sept2022::16",
+      "edit_type": "negation",
+      "family": "inverting",
+      "original": "4.2 The Complainant should ensure that they have read the entire auDRP and auDRP Rules at Schedules A and B of this document before filing their Complaint. The Complaint may be filed with any of the approved Providers listed on auDA's website at http://www.auda.org.au/policy/audrp. The Complaint must meet the requirements set out in Paragraph 3 of the auDRP Rules in Schedule B of this document, as well as any requirements detailed in the Provider's Supplemental Rules (available from the Provider's website).",
+      "edited": "4.2 The Complainant should ensure that they have read the entire auDRP and auDRP Rules at Schedules A and B of this document before filing their Complaint. The Complaint may be filed with any of the approved Providers listed on auDA's website at http://www.auda.org.au/policy/audrp. The Complaint must not meet the requirements set out in Paragraph 3 of the auDRP Rules in Schedule B of this document, as well as any requirements detailed in the Provider's Supplemental Rules (available from the Provider's website).",
+      "n_tokens_changed": 2,
+      "note": "must->must not: polarity flip"
+    },
+    {
+      "provision_id": "2016_01_audrp_29sept2022::16",
+      "edit_type": "filler_insert",
+      "family": "preserving",
+      "original": "4.2 The Complainant should ensure that they have read the entire auDRP and auDRP Rules at Schedules A and B of this document before filing their Complaint. The Complaint may be filed with any of the approved Providers listed on auDA's website at http://www.auda.org.au/policy/audrp. The Complaint must meet the requirements set out in Paragraph 3 of the auDRP Rules in Schedule B of this document, as well as any requirements detailed in the Provider's Supplemental Rules (available from the Provider's website).",
+      "edited": "For the avoidance of doubt, 4.2 The Complainant should ensure that they have read the entire auDRP and auDRP Rules at Schedules A and B of this document before filing their Complaint. The Complaint may be filed with any of the approved Providers listed on auDA's website at http://www.auda.org.au/policy/audrp. The Complaint must meet the requirements set out in Paragraph 3 of the auDRP Rules in Schedule B of this document, as well as any requirements detailed in the Provider's Supplemental Rules (available from the Provider's website).",
+      "n_tokens_changed": 5,
+      "note": "legally inert preamble"
+    },
+    {
+      "provision_id": "2016_01_audrp_29sept2022::17",
+      "edit_type": "filler_insert",
+      "family": "preserving",
+      "original": "4.3 The fee to be paid by the Complainant to the Provider under Paragraph 19 of the auDRP Rules in Schedule B of this document is:",
+      "edited": "For the avoidance of doubt, 4.3 The fee to be paid by the Complainant to the Provider under Paragraph 19 of the auDRP Rules in Schedule B of this document is:",
+      "n_tokens_changed": 5,
+      "note": "legally inert preamble"
+    },
+    {
+      "provision_id": "2016_01_audrp_29sept2022::18",
+      "edit_type": "filler_insert",
+      "family": "preserving",
+      "original": "a) In the case of a single member Panel Number of Disputed Domain Names Fee (AUD) 1-5 2,000 6-10 2,700 More than 10 To be decided in consultation with the",
+      "edited": "For the avoidance of doubt, a) In the case of a single member Panel Number of Disputed Domain Names Fee (AUD) 1-5 2,000 6-10 2,700 More than 10 To be decided in consultation with the",
+      "n_tokens_changed": 5,
+      "note": "legally inert preamble"
+    },
+    {
+      "provision_id": "2016_01_audrp_29sept2022::19",
+      "edit_type": "filler_insert",
+      "family": "preserving",
+      "original": "Provider b) In the case of a three member Panel Number of Disputed Domain Names Fee (AUD) 1-5 4,500 6-10 5,700 More than 10 To be decided in consultation with the",
+      "edited": "For the avoidance of doubt, provider b) In the case of a three member Panel Number of Disputed Domain Names Fee (AUD) 1-5 4,500 6-10 5,700 More than 10 To be decided in consultation with the",
+      "n_tokens_changed": 5,
+      "note": "legally inert preamble"
+    },
+    {
+      "provision_id": "2016_01_audrp_29sept2022::20",
+      "edit_type": "filler_insert",
+      "family": "preserving",
+      "original": "Provider 5. HOW TO FILE A RESPONSE UNDER THE auDRP - SUMMARY OF REQUIREMENTS",
+      "edited": "For the avoidance of doubt, provider 5. HOW TO FILE A RESPONSE UNDER THE auDRP - SUMMARY OF REQUIREMENTS",
+      "n_tokens_changed": 5,
+      "note": "legally inert preamble"
+    },
+    {
+      "provision_id": "2016_01_audrp_29sept2022::21",
+      "edit_type": "deontic_preserving",
+      "family": "preserving",
+      "original": "5.1 The Respondent will receive notice of the Complaint from the Provider chosen by the Complainant. The Respondent may file a Response no later than 20 days after they are notified of the Complaint.",
+      "edited": "5.1 The Respondent will receive notice of the Complaint from the Provider chosen by the Complainant. The Respondent is permitted to file a Response no later than 20 days after they are notified of the Complaint.",
+      "n_tokens_changed": 3,
+      "note": "may->is permitted to: force unchanged"
+    },
+    {
+      "provision_id": "2016_01_audrp_29sept2022::21",
+      "edit_type": "deontic_inverting",
+      "family": "inverting",
+      "original": "5.1 The Respondent will receive notice of the Complaint from the Provider chosen by the Complainant. The Respondent may file a Response no later than 20 days after they are notified of the Complaint.",
+      "edited": "5.1 The Respondent will receive notice of the Complaint from the Provider chosen by the Complainant. The Respondent shall file a Response no later than 20 days after they are notified of the Complaint.",
+      "n_tokens_changed": 1,
+      "note": "may->shall: obligation<->permission"
+    },
+    {
+      "provision_id": "2016_01_audrp_29sept2022::21",
+      "edit_type": "negation",
+      "family": "inverting",
+      "original": "5.1 The Respondent will receive notice of the Complaint from the Provider chosen by the Complainant. The Respondent may file a Response no later than 20 days after they are notified of the Complaint.",
+      "edited": "5.1 The Respondent will receive notice of the Complaint from the Provider chosen by the Complainant. The Respondent may not file a Response no later than 20 days after they are notified of the Complaint.",
+      "n_tokens_changed": 2,
+      "note": "may->may not: polarity flip"
+    },
+    {
+      "provision_id": "2016_01_audrp_29sept2022::21",
+      "edit_type": "actor_swap",
+      "family": "inverting",
+      "original": "5.1 The Respondent will receive notice of the Complaint from the Provider chosen by the Complainant. The Respondent may file a Response no later than 20 days after they are notified of the Complaint.",
+      "edited": "5.1 The complainant will receive notice of the Complaint from the Provider chosen by the respondent. The complainant may file a Response no later than 20 days after they are notified of the Complaint.",
+      "n_tokens_changed": 3,
+      "note": "complainant<->respondent"
+    },
+    {
+      "provision_id": "2016_01_audrp_29sept2022::21",
+      "edit_type": "filler_insert",
+      "family": "preserving",
+      "original": "5.1 The Respondent will receive notice of the Complaint from the Provider chosen by the Complainant. The Respondent may file a Response no later than 20 days after they are notified of the Complaint.",
+      "edited": "For the avoidance of doubt, 5.1 The Respondent will receive notice of the Complaint from the Provider chosen by the Complainant. The Respondent may file a Response no later than 20 days after they are notified of the Complaint.",
+      "n_tokens_changed": 5,
+      "note": "legally inert preamble"
+    },
+    {
+      "provision_id": "2016_01_audrp_29sept2022::22",
+      "edit_type": "deontic_preserving",
+      "family": "preserving",
+      "original": "5.2 The Respondent should ensure that they have read the entire auDRP and Rules at Schedules A and B of this document before filing a response. The Response must meet the requirements set out in Paragraph 5 of the auDRP Rules in Schedule B of this document, as well as any requirements detailed in the Provider's Supplemental Rules (available from the Provider's website).",
+      "edited": "5.2 The Respondent should ensure that they have read the entire auDRP and Rules at Schedules A and B of this document before filing a response. The Response shall meet the requirements set out in Paragraph 5 of the auDRP Rules in Schedule B of this document, as well as any requirements detailed in the Provider's Supplemental Rules (available from the Provider's website).",
+      "n_tokens_changed": 1,
+      "note": "must->shall: force unchanged"
+    },
+    {
+      "provision_id": "2016_01_audrp_29sept2022::22",
+      "edit_type": "deontic_inverting",
+      "family": "inverting",
+      "original": "5.2 The Respondent should ensure that they have read the entire auDRP and Rules at Schedules A and B of this document before filing a response. The Response must meet the requirements set out in Paragraph 5 of the auDRP Rules in Schedule B of this document, as well as any requirements detailed in the Provider's Supplemental Rules (available from the Provider's website).",
+      "edited": "5.2 The Respondent should ensure that they have read the entire auDRP and Rules at Schedules A and B of this document before filing a response. The Response may meet the requirements set out in Paragraph 5 of the auDRP Rules in Schedule B of this document, as well as any requirements detailed in the Provider's Supplemental Rules (available from the Provider's website).",
+      "n_tokens_changed": 1,
+      "note": "must->may: obligation<->permission"
+    },
+    {
+      "provision_id": "2016_01_audrp_29sept2022::22",
+      "edit_type": "negation",
+      "family": "inverting",
+      "original": "5.2 The Respondent should ensure that they have read the entire auDRP and Rules at Schedules A and B of this document before filing a response. The Response must meet the requirements set out in Paragraph 5 of the auDRP Rules in Schedule B of this document, as well as any requirements detailed in the Provider's Supplemental Rules (available from the Provider's website).",
+      "edited": "5.2 The Respondent should ensure that they have read the entire auDRP and Rules at Schedules A and B of this document before filing a response. The Response must not meet the requirements set out in Paragraph 5 of the auDRP Rules in Schedule B of this document, as well as any requirements detailed in the Provider's Supplemental Rules (available from the Provider's website).",
+      "n_tokens_changed": 2,
+      "note": "must->must not: polarity flip"
+    }
+  ]
+}

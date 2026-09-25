@@ -1,0 +1,48 @@
+{
+  "model": "sentence-transformers/LaBSE",
+  "fitted_on": "ndrp",
+  "directions": [
+    "deontic",
+    "polarity"
+  ],
+  "results": [
+    {
+      "corpus": "NDRP (mechanism)",
+      "n_documents": 27,
+      "baseline_pooled_cosine": {
+        "auc": 0.6468,
+        "n_pairs": 325,
+        "mean_same": 0.8131,
+        "mean_diff": 0.7808,
+        "separation": 0.0323
+      },
+      "structural_readout": {
+        "auc": 0.5387,
+        "n_pairs": 325,
+        "mean_same": 0.1931,
+        "mean_diff": 0.1693,
+        "separation": 0.0239
+      },
+      "readout_dims": 2
+    },
+    {
+      "corpus": "DP (EU adequacy)",
+      "n_documents": 12,
+      "baseline_pooled_cosine": {
+        "auc": 0.5,
+        "n_pairs": 55,
+        "mean_same": 0.8689,
+        "mean_diff": 0.8651,
+        "separation": 0.0039
+      },
+      "structural_readout": {
+        "auc": 0.4587,
+        "n_pairs": 55,
+        "mean_same": 0.1781,
+        "mean_diff": 0.1778,
+        "separation": 0.0003
+      },
+      "readout_dims": 2
+    }
+  ]
+}

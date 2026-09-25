@@ -1,0 +1,617 @@
+[
+  {
+    "key": "I+Bdir",
+    "base_distance": 0.45,
+    "target": null,
+    "sim_floor": 0.55,
+    "n_folds": 27,
+    "n_pairs": 650,
+    "auc_union": 0.7986270387359837,
+    "same_union": 0.1151,
+    "cross_union": 0.055,
+    "delta_union": 0.0601,
+    "auc_conformity": 0.85,
+    "mean_dimensions": 155.7,
+    "folds": [
+      {
+        "held_out": "2016_01_audrp_29sept2022",
+        "n_dimensions": 143,
+        "n_dims_present_heldout": 75,
+        "mechanism": "admin",
+        "conformity": 0.4452
+      },
+      {
+        "held_out": "Dispute_Resolution_Policy_WIPO_1",
+        "n_dimensions": 160,
+        "n_dims_present_heldout": 12,
+        "mechanism": "admin",
+        "conformity": 0.1119
+      },
+      {
+        "held_out": "Dispute_Resolution_Regulations_for_nl_Domain_Names",
+        "n_dimensions": 144,
+        "n_dims_present_heldout": 44,
+        "mechanism": "admin",
+        "conformity": 0.1471
+      },
+      {
+        "held_out": "Dispute_Resolution_Service_Policy_post_1st_Oct_2016",
+        "n_dimensions": 145,
+        "n_dims_present_heldout": 65,
+        "mechanism": null,
+        "conformity": 0.2739
+      },
+      {
+        "held_out": "Taiwan_Domain_Name_Dispute_Resolution_Policy_EN",
+        "n_dimensions": 155,
+        "n_dims_present_heldout": 64,
+        "mechanism": "admin",
+        "conformity": 0.3236
+      },
+      {
+        "held_out": "UDRP_Policy_ICANN_2024",
+        "n_dimensions": 159,
+        "n_dims_present_heldout": 23,
+        "mechanism": "admin",
+        "conformity": null
+      },
+      {
+        "held_out": "cdrppolicy_en",
+        "n_dimensions": 154,
+        "n_dims_present_heldout": 25,
+        "mechanism": "admin",
+        "conformity": 0.2515
+      },
+      {
+        "held_out": "dominica_dmdrp",
+        "n_dimensions": 161,
+        "n_dims_present_heldout": 11,
+        "mechanism": "judicial",
+        "conformity": 0.0863
+      },
+      {
+        "held_out": "estonia_eerdr",
+        "n_dimensions": 153,
+        "n_dims_present_heldout": 49,
+        "mechanism": "admin",
+        "conformity": 0.1069
+      },
+      {
+        "held_out": "hongkong_hkdrp_policy",
+        "n_dimensions": 163,
+        "n_dims_present_heldout": 25,
+        "mechanism": "admin",
+        "conformity": 0.3393
+      },
+      {
+        "held_out": "iceland_isdrp",
+        "n_dimensions": 156,
+        "n_dims_present_heldout": 42,
+        "mechanism": "admin",
+        "conformity": 0.1491
+      },
+      {
+        "held_out": "india_indrp",
+        "n_dimensions": 161,
+        "n_dims_present_heldout": 16,
+        "mechanism": "admin",
+        "conformity": 0.122
+      },
+      {
+        "held_out": "isleoeman_iomdrp",
+        "n_dimensions": 146,
+        "n_dims_present_heldout": 41,
+        "mechanism": "admin",
+        "conformity": 0.2126
+      },
+      {
+        "held_out": "italy_itdrp",
+        "n_dimensions": 150,
+        "n_dims_present_heldout": 58,
+        "mechanism": "admin",
+        "conformity": 0.212
+      },
+      {
+        "held_out": "kazakhstan_kzdrp",
+        "n_dimensions": 161,
+        "n_dims_present_heldout": 21,
+        "mechanism": "judicial",
+        "conformity": 0.2602
+      },
+      {
+        "held_out": "kuwait_complaints",
+        "n_dimensions": 158,
+        "n_dims_present_heldout": 11,
+        "mechanism": "judicial",
+        "conformity": 0.0505
+      },
+      {
+        "held_out": "malaysia_mydrp",
+        "n_dimensions": 158,
+        "n_dims_present_heldout": 26,
+        "mechanism": "admin",
+        "conformity": 0.2406
+      },
+      {
+        "held_out": "poland_pldrp",
+        "n_dimensions": 159,
+        "n_dims_present_heldout": 47,
+        "mechanism": "arbitration",
+        "conformity": 0.1155
+      },
+      {
+        "held_out": "saudi_sdrp",
+        "n_dimensions": 162,
+        "n_dims_present_heldout": 28,
+        "mechanism": "admin",
+        "conformity": 0.3798
+      },
+      {
+        "held_out": "serbia_rs_pravilnik",
+        "n_dimensions": 157,
+        "n_dims_present_heldout": 48,
+        "mechanism": "admin",
+        "conformity": 0.2418
+      },
+      {
+        "held_out": "slovenia_sidrp",
+        "n_dimensions": 162,
+        "n_dims_present_heldout": 46,
+        "mechanism": "admin",
+        "conformity": 0.2936
+      },
+      {
+        "held_out": "southafrica_zadna_adr_ocr",
+        "n_dimensions": 153,
+        "n_dims_present_heldout": 68,
+        "mechanism": "admin",
+        "conformity": 0.2839
+      },
+      {
+        "held_out": "switzerland_chdrp",
+        "n_dimensions": 158,
+        "n_dims_present_heldout": 39,
+        "mechanism": "admin",
+        "conformity": 0.1573
+      },
+      {
+        "held_out": "turkey_iaaucm",
+        "n_dimensions": 156,
+        "n_dims_present_heldout": 47,
+        "mechanism": "admin",
+        "conformity": 0.1115
+      },
+      {
+        "held_out": "uae_aedrp",
+        "n_dimensions": 161,
+        "n_dims_present_heldout": 20,
+        "mechanism": "admin",
+        "conformity": 0.3073
+      },
+      {
+        "held_out": "usa_usdrp",
+        "n_dimensions": 148,
+        "n_dims_present_heldout": 82,
+        "mechanism": "admin",
+        "conformity": 0.5438
+      },
+      {
+        "held_out": "vietnam_vndrp",
+        "n_dimensions": 162,
+        "n_dims_present_heldout": 4,
+        "mechanism": "judicial",
+        "conformity": 0.0807
+      }
+    ]
+  },
+  {
+    "key": "I+Bdir",
+    "base_distance": 0.3,
+    "target": 35,
+    "sim_floor": 0.55,
+    "n_folds": 27,
+    "n_pairs": 650,
+    "auc_union": 0.7973793747876317,
+    "same_union": 0.2561,
+    "cross_union": 0.1363,
+    "delta_union": 0.1198,
+    "auc_conformity": 0.96,
+    "mean_dimensions": 35.0,
+    "folds": [
+      {
+        "held_out": "2016_01_audrp_29sept2022",
+        "n_dimensions": 35,
+        "n_dims_present_heldout": 29,
+        "mechanism": "admin",
+        "conformity": 0.6597
+      },
+      {
+        "held_out": "Dispute_Resolution_Policy_WIPO_1",
+        "n_dimensions": 35,
+        "n_dims_present_heldout": 7,
+        "mechanism": "admin",
+        "conformity": 0.1784
+      },
+      {
+        "held_out": "Dispute_Resolution_Regulations_for_nl_Domain_Names",
+        "n_dimensions": 35,
+        "n_dims_present_heldout": 21,
+        "mechanism": "admin",
+        "conformity": 0.5498
+      },
+      {
+        "held_out": "Dispute_Resolution_Service_Policy_post_1st_Oct_2016",
+        "n_dimensions": 35,
+        "n_dims_present_heldout": 24,
+        "mechanism": null,
+        "conformity": 0.5771
+      },
+      {
+        "held_out": "Taiwan_Domain_Name_Dispute_Resolution_Policy_EN",
+        "n_dimensions": 35,
+        "n_dims_present_heldout": 26,
+        "mechanism": "admin",
+        "conformity": 0.622
+      },
+      {
+        "held_out": "UDRP_Policy_ICANN_2024",
+        "n_dimensions": 35,
+        "n_dims_present_heldout": 11,
+        "mechanism": "admin",
+        "conformity": null
+      },
+      {
+        "held_out": "cdrppolicy_en",
+        "n_dimensions": 35,
+        "n_dims_present_heldout": 10,
+        "mechanism": "admin",
+        "conformity": 0.426
+      },
+      {
+        "held_out": "dominica_dmdrp",
+        "n_dimensions": 35,
+        "n_dims_present_heldout": 5,
+        "mechanism": "judicial",
+        "conformity": 0.1808
+      },
+      {
+        "held_out": "estonia_eerdr",
+        "n_dimensions": 35,
+        "n_dims_present_heldout": 21,
+        "mechanism": "admin",
+        "conformity": 0.3223
+      },
+      {
+        "held_out": "hongkong_hkdrp_policy",
+        "n_dimensions": 35,
+        "n_dims_present_heldout": 10,
+        "mechanism": "admin",
+        "conformity": 0.4575
+      },
+      {
+        "held_out": "iceland_isdrp",
+        "n_dimensions": 35,
+        "n_dims_present_heldout": 13,
+        "mechanism": "admin",
+        "conformity": 0.3544
+      },
+      {
+        "held_out": "india_indrp",
+        "n_dimensions": 35,
+        "n_dims_present_heldout": 9,
+        "mechanism": "admin",
+        "conformity": 0.4291
+      },
+      {
+        "held_out": "isleoeman_iomdrp",
+        "n_dimensions": 35,
+        "n_dims_present_heldout": 18,
+        "mechanism": "admin",
+        "conformity": 0.3783
+      },
+      {
+        "held_out": "italy_itdrp",
+        "n_dimensions": 35,
+        "n_dims_present_heldout": 16,
+        "mechanism": "admin",
+        "conformity": 0.4595
+      },
+      {
+        "held_out": "kazakhstan_kzdrp",
+        "n_dimensions": 35,
+        "n_dims_present_heldout": 7,
+        "mechanism": "judicial",
+        "conformity": 0.2023
+      },
+      {
+        "held_out": "kuwait_complaints",
+        "n_dimensions": 35,
+        "n_dims_present_heldout": 7,
+        "mechanism": "judicial",
+        "conformity": 0.2366
+      },
+      {
+        "held_out": "malaysia_mydrp",
+        "n_dimensions": 35,
+        "n_dims_present_heldout": 12,
+        "mechanism": "admin",
+        "conformity": 0.3394
+      },
+      {
+        "held_out": "poland_pldrp",
+        "n_dimensions": 35,
+        "n_dims_present_heldout": 16,
+        "mechanism": "arbitration",
+        "conformity": 0.2904
+      },
+      {
+        "held_out": "saudi_sdrp",
+        "n_dimensions": 35,
+        "n_dims_present_heldout": 10,
+        "mechanism": "admin",
+        "conformity": 0.5247
+      },
+      {
+        "held_out": "serbia_rs_pravilnik",
+        "n_dimensions": 35,
+        "n_dims_present_heldout": 20,
+        "mechanism": "admin",
+        "conformity": 0.3584
+      },
+      {
+        "held_out": "slovenia_sidrp",
+        "n_dimensions": 35,
+        "n_dims_present_heldout": 15,
+        "mechanism": "admin",
+        "conformity": 0.4341
+      },
+      {
+        "held_out": "southafrica_zadna_adr_ocr",
+        "n_dimensions": 35,
+        "n_dims_present_heldout": 26,
+        "mechanism": "admin",
+        "conformity": 0.6466
+      },
+      {
+        "held_out": "switzerland_chdrp",
+        "n_dimensions": 35,
+        "n_dims_present_heldout": 18,
+        "mechanism": "admin",
+        "conformity": 0.3634
+      },
+      {
+        "held_out": "turkey_iaaucm",
+        "n_dimensions": 35,
+        "n_dims_present_heldout": 15,
+        "mechanism": "admin",
+        "conformity": 0.3029
+      },
+      {
+        "held_out": "uae_aedrp",
+        "n_dimensions": 35,
+        "n_dims_present_heldout": 10,
+        "mechanism": "admin",
+        "conformity": 0.3661
+      },
+      {
+        "held_out": "usa_usdrp",
+        "n_dimensions": 35,
+        "n_dims_present_heldout": 29,
+        "mechanism": "admin",
+        "conformity": 0.7166
+      },
+      {
+        "held_out": "vietnam_vndrp",
+        "n_dimensions": 35,
+        "n_dims_present_heldout": 1,
+        "mechanism": "judicial",
+        "conformity": 0.0
+      }
+    ]
+  },
+  {
+    "key": "I+Bdir",
+    "base_distance": 0.35,
+    "target": 45,
+    "sim_floor": 0.55,
+    "n_folds": 27,
+    "n_pairs": 650,
+    "auc_union": 0.7826410125722052,
+    "same_union": 0.2237,
+    "cross_union": 0.125,
+    "delta_union": 0.0987,
+    "auc_conformity": 0.93,
+    "mean_dimensions": 45.0,
+    "folds": [
+      {
+        "held_out": "2016_01_audrp_29sept2022",
+        "n_dimensions": 45,
+        "n_dims_present_heldout": 39,
+        "mechanism": "admin",
+        "conformity": 0.5568
+      },
+      {
+        "held_out": "Dispute_Resolution_Policy_WIPO_1",
+        "n_dimensions": 45,
+        "n_dims_present_heldout": 6,
+        "mechanism": "admin",
+        "conformity": 0.0839
+      },
+      {
+        "held_out": "Dispute_Resolution_Regulations_for_nl_Domain_Names",
+        "n_dimensions": 45,
+        "n_dims_present_heldout": 25,
+        "mechanism": "admin",
+        "conformity": 0.3964
+      },
+      {
+        "held_out": "Dispute_Resolution_Service_Policy_post_1st_Oct_2016",
+        "n_dimensions": 45,
+        "n_dims_present_heldout": 31,
+        "mechanism": null,
+        "conformity": 0.591
+      },
+      {
+        "held_out": "Taiwan_Domain_Name_Dispute_Resolution_Policy_EN",
+        "n_dimensions": 45,
+        "n_dims_present_heldout": 29,
+        "mechanism": "admin",
+        "conformity": 0.6568
+      },
+      {
+        "held_out": "UDRP_Policy_ICANN_2024",
+        "n_dimensions": 45,
+        "n_dims_present_heldout": 14,
+        "mechanism": "admin",
+        "conformity": null
+      },
+      {
+        "held_out": "cdrppolicy_en",
+        "n_dimensions": 45,
+        "n_dims_present_heldout": 13,
+        "mechanism": "admin",
+        "conformity": 0.401
+      },
+      {
+        "held_out": "dominica_dmdrp",
+        "n_dimensions": 45,
+        "n_dims_present_heldout": 6,
+        "mechanism": "judicial",
+        "conformity": 0.1339
+      },
+      {
+        "held_out": "estonia_eerdr",
+        "n_dimensions": 45,
+        "n_dims_present_heldout": 23,
+        "mechanism": "admin",
+        "conformity": 0.3364
+      },
+      {
+        "held_out": "hongkong_hkdrp_policy",
+        "n_dimensions": 45,
+        "n_dims_present_heldout": 13,
+        "mechanism": "admin",
+        "conformity": 0.325
+      },
+      {
+        "held_out": "iceland_isdrp",
+        "n_dimensions": 45,
+        "n_dims_present_heldout": 16,
+        "mechanism": "admin",
+        "conformity": 0.3284
+      },
+      {
+        "held_out": "india_indrp",
+        "n_dimensions": 45,
+        "n_dims_present_heldout": 9,
+        "mechanism": "admin",
+        "conformity": 0.3983
+      },
+      {
+        "held_out": "isleoeman_iomdrp",
+        "n_dimensions": 45,
+        "n_dims_present_heldout": 22,
+        "mechanism": "admin",
+        "conformity": 0.3806
+      },
+      {
+        "held_out": "italy_itdrp",
+        "n_dimensions": 45,
+        "n_dims_present_heldout": 24,
+        "mechanism": "admin",
+        "conformity": 0.4194
+      },
+      {
+        "held_out": "kazakhstan_kzdrp",
+        "n_dimensions": 45,
+        "n_dims_present_heldout": 9,
+        "mechanism": "judicial",
+        "conformity": 0.1942
+      },
+      {
+        "held_out": "kuwait_complaints",
+        "n_dimensions": 45,
+        "n_dims_present_heldout": 8,
+        "mechanism": "judicial",
+        "conformity": 0.1573
+      },
+      {
+        "held_out": "malaysia_mydrp",
+        "n_dimensions": 45,
+        "n_dims_present_heldout": 14,
+        "mechanism": "admin",
+        "conformity": 0.2538
+      },
+      {
+        "held_out": "poland_pldrp",
+        "n_dimensions": 45,
+        "n_dims_present_heldout": 23,
+        "mechanism": "arbitration",
+        "conformity": 0.3028
+      },
+      {
+        "held_out": "saudi_sdrp",
+        "n_dimensions": 45,
+        "n_dims_present_heldout": 13,
+        "mechanism": "admin",
+        "conformity": 0.3946
+      },
+      {
+        "held_out": "serbia_rs_pravilnik",
+        "n_dimensions": 45,
+        "n_dims_present_heldout": 22,
+        "mechanism": "admin",
+        "conformity": 0.3216
+      },
+      {
+        "held_out": "slovenia_sidrp",
+        "n_dimensions": 45,
+        "n_dims_present_heldout": 18,
+        "mechanism": "admin",
+        "conformity": 0.4592
+      },
+      {
+        "held_out": "southafrica_zadna_adr_ocr",
+        "n_dimensions": 45,
+        "n_dims_present_heldout": 34,
+        "mechanism": "admin",
+        "conformity": 0.6546
+      },
+      {
+        "held_out": "switzerland_chdrp",
+        "n_dimensions": 45,
+        "n_dims_present_heldout": 21,
+        "mechanism": "admin",
+        "conformity": 0.2796
+      },
+      {
+        "held_out": "turkey_iaaucm",
+        "n_dimensions": 45,
+        "n_dims_present_heldout": 16,
+        "mechanism": "admin",
+        "conformity": 0.2639
+      },
+      {
+        "held_out": "uae_aedrp",
+        "n_dimensions": 45,
+        "n_dims_present_heldout": 12,
+        "mechanism": "admin",
+        "conformity": 0.3569
+      },
+      {
+        "held_out": "usa_usdrp",
+        "n_dimensions": 45,
+        "n_dims_present_heldout": 35,
+        "mechanism": "admin",
+        "conformity": 0.6417
+      },
+      {
+        "held_out": "vietnam_vndrp",
+        "n_dimensions": 45,
+        "n_dims_present_heldout": 1,
+        "mechanism": "judicial",
+        "conformity": 0.0
+      }
+    ]
+  }
+]

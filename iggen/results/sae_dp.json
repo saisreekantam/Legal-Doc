@@ -1,0 +1,200 @@
+[
+  {
+    "n_features": 256,
+    "k": 8,
+    "final_loss": 0.19605,
+    "explained_variance": 0.6867,
+    "alive_features": 256,
+    "mean_features_per_doc": 210.9,
+    "union": {
+      "auc": 0.4827,
+      "n_pairs": 55,
+      "mean_same": 0.6924,
+      "mean_diff": 0.701,
+      "separation": -0.0086
+    },
+    "fixed_slot": {
+      "auc": 0.46,
+      "n_pairs": 55,
+      "mean_same": 0.7078,
+      "mean_diff": 0.7188,
+      "separation": -0.0109
+    }
+  },
+  {
+    "n_features": 256,
+    "k": 16,
+    "final_loss": 0.14937,
+    "explained_variance": 0.7617,
+    "alive_features": 256,
+    "mean_features_per_doc": 242.2,
+    "union": {
+      "auc": 0.4767,
+      "n_pairs": 55,
+      "mean_same": 0.8876,
+      "mean_diff": 0.8942,
+      "separation": -0.0066
+    },
+    "fixed_slot": {
+      "auc": 0.4727,
+      "n_pairs": 55,
+      "mean_same": 0.8881,
+      "mean_diff": 0.8951,
+      "separation": -0.0069
+    }
+  },
+  {
+    "n_features": 256,
+    "k": 32,
+    "final_loss": 0.10672,
+    "explained_variance": 0.8299,
+    "alive_features": 256,
+    "mean_features_per_doc": 254.8,
+    "union": {
+      "auc": 0.4747,
+      "n_pairs": 55,
+      "mean_same": 0.9889,
+      "mean_diff": 0.99,
+      "separation": -0.0011
+    },
+    "fixed_slot": {
+      "auc": 0.4747,
+      "n_pairs": 55,
+      "mean_same": 0.9889,
+      "mean_diff": 0.99,
+      "separation": -0.0011
+    }
+  },
+  {
+    "n_features": 512,
+    "k": 8,
+    "final_loss": 0.13527,
+    "explained_variance": 0.7848,
+    "alive_features": 504,
+    "mean_features_per_doc": 327.6,
+    "union": {
+      "auc": 0.5067,
+      "n_pairs": 55,
+      "mean_same": 0.4815,
+      "mean_diff": 0.481,
+      "separation": 0.0006
+    },
+    "fixed_slot": {
+      "auc": 0.476,
+      "n_pairs": 55,
+      "mean_same": 0.568,
+      "mean_diff": 0.5705,
+      "separation": -0.0025
+    }
+  },
+  {
+    "n_features": 512,
+    "k": 16,
+    "final_loss": 0.09683,
+    "explained_variance": 0.8461,
+    "alive_features": 512,
+    "mean_features_per_doc": 426.8,
+    "union": {
+      "auc": 0.484,
+      "n_pairs": 55,
+      "mean_same": 0.7038,
+      "mean_diff": 0.7114,
+      "separation": -0.0076
+    },
+    "fixed_slot": {
+      "auc": 0.482,
+      "n_pairs": 55,
+      "mean_same": 0.7166,
+      "mean_diff": 0.7256,
+      "separation": -0.0089
+    }
+  },
+  {
+    "n_features": 512,
+    "k": 32,
+    "final_loss": 0.06482,
+    "explained_variance": 0.8971,
+    "alive_features": 512,
+    "mean_features_per_doc": 488.5,
+    "union": {
+      "auc": 0.4827,
+      "n_pairs": 55,
+      "mean_same": 0.9054,
+      "mean_diff": 0.9085,
+      "separation": -0.0031
+    },
+    "fixed_slot": {
+      "auc": 0.4827,
+      "n_pairs": 55,
+      "mean_same": 0.9059,
+      "mean_diff": 0.909,
+      "separation": -0.0032
+    }
+  },
+  {
+    "n_features": 1024,
+    "k": 8,
+    "final_loss": 0.0737,
+    "explained_variance": 0.8834,
+    "alive_features": 937,
+    "mean_features_per_doc": 438.7,
+    "union": {
+      "auc": 0.4893,
+      "n_pairs": 55,
+      "mean_same": 0.311,
+      "mean_diff": 0.3116,
+      "separation": -0.0006
+    },
+    "fixed_slot": {
+      "auc": 0.48,
+      "n_pairs": 55,
+      "mean_same": 0.5683,
+      "mean_diff": 0.5743,
+      "separation": -0.006
+    }
+  },
+  {
+    "n_features": 1024,
+    "k": 16,
+    "final_loss": 0.04442,
+    "explained_variance": 0.9299,
+    "alive_features": 1012,
+    "mean_features_per_doc": 659.9,
+    "union": {
+      "auc": 0.4853,
+      "n_pairs": 55,
+      "mean_same": 0.4897,
+      "mean_diff": 0.4968,
+      "separation": -0.0071
+    },
+    "fixed_slot": {
+      "auc": 0.428,
+      "n_pairs": 55,
+      "mean_same": 0.5741,
+      "mean_diff": 0.5852,
+      "separation": -0.0111
+    }
+  },
+  {
+    "n_features": 1024,
+    "k": 32,
+    "final_loss": 0.02701,
+    "explained_variance": 0.9575,
+    "alive_features": 1023,
+    "mean_features_per_doc": 849.9,
+    "union": {
+      "auc": 0.4973,
+      "n_pairs": 55,
+      "mean_same": 0.7066,
+      "mean_diff": 0.7122,
+      "separation": -0.0055
+    },
+    "fixed_slot": {
+      "auc": 0.4967,
+      "n_pairs": 55,
+      "mean_same": 0.7212,
+      "mean_diff": 0.7277,
+      "separation": -0.0065
+    }
+  }
+]

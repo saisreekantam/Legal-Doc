@@ -1,0 +1,90 @@
+{
+  "baseline": {
+    "deontic_auc": 0.9006,
+    "actor_swap": 0.00179,
+    "deontic_inverting": 0.00911,
+    "deontic_preserving": 0.00575,
+    "filler_insert": 0.05571,
+    "negation": 0.01809,
+    "SSR": 0.3152
+  },
+  "abtt_k1": {
+    "deontic_auc": 0.8895,
+    "actor_swap": 0.00224,
+    "deontic_inverting": 0.00934,
+    "deontic_preserving": 0.00595,
+    "filler_insert": 0.05533,
+    "negation": 0.01894,
+    "SSR": 0.3301
+  },
+  "abtt_k3": {
+    "deontic_auc": 0.8895,
+    "actor_swap": 0.00251,
+    "deontic_inverting": 0.01015,
+    "deontic_preserving": 0.00643,
+    "filler_insert": 0.06022,
+    "negation": 0.02058,
+    "SSR": 0.3299
+  },
+  "abtt_k8": {
+    "deontic_auc": 0.8818,
+    "actor_swap": 0.00282,
+    "deontic_inverting": 0.01174,
+    "deontic_preserving": 0.00745,
+    "filler_insert": 0.06709,
+    "negation": 0.02147,
+    "SSR": 0.3195
+  },
+  "abtt_k16": {
+    "deontic_auc": 0.876,
+    "actor_swap": 0.0031,
+    "deontic_inverting": 0.01378,
+    "deontic_preserving": 0.00872,
+    "filler_insert": 0.06944,
+    "negation": 0.02092,
+    "SSR": 0.3209
+  },
+  "inlp_filler": {
+    "deontic_auc": 0.8974,
+    "trace": [
+      0.9880843263061412,
+      0.8377635197066912,
+      0.7461044912923923,
+      0.6718606782768103,
+      0.620531622364803,
+      0.5957836846929423
+    ],
+    "actor_swap": 0.00183,
+    "deontic_inverting": 0.00934,
+    "deontic_preserving": 0.00599,
+    "filler_insert": 0.01734,
+    "negation": 0.01757,
+    "SSR": 0.9073
+  },
+  "inlp_document": {
+    "deontic_auc": 0.8106,
+    "trace": [
+      0.7252747252747253,
+      0.32783882783882784,
+      0.16666666666666666,
+      0.11904761904761904,
+      0.1227106227106227,
+      0.1227106227106227
+    ],
+    "actor_swap": 0.00676,
+    "deontic_inverting": 0.02258,
+    "deontic_preserving": 0.01869,
+    "filler_insert": 0.1293,
+    "negation": 0.03561,
+    "SSR": 0.2879
+  },
+  "inlp_combined": {
+    "deontic_auc": 0.8149,
+    "actor_swap": 0.00589,
+    "deontic_inverting": 0.02149,
+    "deontic_preserving": 0.01745,
+    "filler_insert": 0.04992,
+    "negation": 0.03541,
+    "SSR": 0.6695
+  }
+}
