@@ -1,0 +1,85 @@
+{
+  "country1": "EU",
+  "country2": "India",
+  "run_timestamp": "2026-10-01 18:12:55",
+  "mdcs_result": {
+    "mdcs": 0.9202,
+    "mdcs_raw": 0.9202,
+    "dimensions": {
+      "fe": 1.0,
+      "ps": 0.8,
+      "os": 0.975,
+      "cc": 0.8529,
+      "nf": 0.8993
+    },
+    "mechanism_guard_fired": false,
+    "mechanism_penalty": 1.0,
+    "wang_cosine": 0.656,
+    "fpr": 0.0,
+    "is_semantic_false_positive": false,
+    "severity": "none",
+    "dimension_detail": {
+      "fe": {
+        "dispute_provider_type": 1.0,
+        "three_element_conjunctive_test": 1.0,
+        "binding_on_registrar": 1.0,
+        "mandatory_submission_for_registrant": 1.0,
+        "complainant_must_have_trademark": 1.0,
+        "panel_decides": 1.0,
+        "arbitration_rules_apply": 1.0,
+        "scope_ccTLD_only": 1.0
+      },
+      "ps": {
+        "response_deadline_days": 0.5,
+        "panel_decision_days": 0.5,
+        "single_member_panel_available": 1.0,
+        "three_member_panel_available": 1.0,
+        "complainant_can_select_size": 1.0,
+        "respondent_can_select_size": 1.0,
+        "filing_method_online": 1.0,
+        "registrar_lockdown_during_proceeding": 1.0
+      },
+      "os": {
+        "remedy_transfer": 1.0,
+        "remedy_cancellation": 1.0,
+        "court_appeal_available": 1.0,
+        "mutual_jurisdiction_clause": 1.0,
+        "remedy_financial_penalty": 1.0,
+        "remedy_costs_awarded": 1.0,
+        "default_decision_if_no_response": 1.0,
+        "implementation_waiting_period_days": 0.5
+      },
+      "cc": {
+        "bad_faith_factors_enumerated": 1.0,
+        "legitimate_interest_defenses_listed": 1.0,
+        "bona_fide_offering_defense": 1.0,
+        "commonly_known_by_name_defense": 1.0,
+        "noncommercial_fair_use_defense": 1.0,
+        "reverse_domain_hijacking_provision": 1.0,
+        "abuse_of_process_provision": 1.0,
+        "coverage_ratio": 0.3636,
+        "direct_mean_score": 0.656,
+        "semantic_cc": 0.5098,
+        "attr_cc": 1.0
+      },
+      "nf": {
+        "doc1_SHALL": 0.313,
+        "doc1_MAY": 0.0921,
+        "doc1_MUST_NOT": 0.036,
+        "doc2_SHALL": 0.1429,
+        "doc2_MAY": 0.1266,
+        "doc2_MUST_NOT": 0.0193,
+        "euclidean_distance": 0.1744
+      }
+    }
+  },
+  "explanation": "The MDCS score of 0.9202 demonstrates strong structural convergence between EU and Indian domain name dispute resolution policies, indicating near-identical alignment across key dimensions. This high score (0.9202) reflects exceptional functional equivalence (1.000), procedural similarity (0.800), outcome similarity (0.975), conceptual coverage (0.853), and normative force (0.899), confirming minimal substantive divergence in dispute resolution mechanics.\n\nThe two most critical structural similarities are the mandatory application of the UDRP three-element conjunctive test framework and the shared administrative panel proceedings structure, including both single-member and three-member panel options. These elements form the core procedural and substantive bedrock of dispute resolution in both systems.\n\nThe most significant divergences lie in the underlying regulatory architecture and enforcement mechanisms: India operates within a statutory framework (IT Act) requiring court appeals for panel decisions, whereas the EU relies on regulatory compliance with the UDRP through registrars, permitting more flexible administrative channels. This distinction impacts judicial oversight and the practical implementation of panel rulings. (198 words)\n\n---\n\nMALDCA Convergence Report: EU vs India\n============================================================\n\nMDCS Score:   0.9202  (strong convergence)\nRaw Score:    0.9202\nWang Cosine:  0.6560  (section-level LaBSE baseline)\nFPR:          0.0000\nSeverity:     NONE\n\nDimension Breakdown:\n  Functional Equivalence  (w=0.35): 1.000  [high]\n  Procedural Similarity   (w=0.25): 0.800  [high]\n  Outcome Similarity      (w=0.20): 0.975  [high]\n  Conceptual Coverage     (w=0.10): 0.853  [high]\n  Normative Force         (w=0.10): 0.899  [high]\n\nKey Policy Convergences:\n  \u2713 Both require the UDRP three-element conjunctive test\n  \u2713 Both use administrative/arbitration panel proceedings\n  \u2713 Both offer domain transfer as a remedy\n  \u2713 Both offer domain cancellation as a remedy\n  \u2713 Both enumerate specific bad faith factors\n  \u2713 Both list legitimate interest defenses\n  \u2713 Both recognize bona fide offering as a defense\n  \u2713 Both allow court appeal of panel decisions\n  \u2713 Both use a panel/arbitrator (not court) for decisions\n  \u2713 Both bind the domain registrar to implement decisions\n  \u2713 Both offer single-member panel option\n  \u2713 Both offer three-member panel option\n  \u2713 Both publish decisions publicly\n",
+  "run_config": {
+    "model": "qwen3:4b",
+    "device": "cpu (12 cores) - GPU unavailable",
+    "ollama_timeout_s": 1200,
+    "wall_time": "77m56.795s",
+    "doc1": "GDPR - Regulation (EU) 2016/679, 99 articles, 214733 chars, 34156 words",
+    "doc2": "DPDP Act 2023 (India), 63612 chars, 10670 words"
+  }
+}

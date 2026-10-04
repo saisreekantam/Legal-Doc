@@ -1,0 +1,172 @@
+22:25:02  INFO      __main__ — Starting MALDCA pipeline: (EU, India)
+22:25:02  INFO      agents.orchestrator — === Orchestrator === pair: (EU, India)
+22:25:02  INFO      agents.ingestion — === Ingestion Agent ===
+22:25:02  INFO      agents.ingestion — [doc1] Document cache hit — skipping fetch/translate
+22:25:02  WARNING   agents.ingestion — Unknown mechanism for 'EU' — inferred 'administrative' from URL
+22:25:02  INFO      agents.ingestion — [doc2] Document cache hit — skipping fetch/translate
+22:25:02  INFO      agents.parser — === Parser Agent — doc1 (EU) ===
+22:25:02  INFO      agents.parser — === Parser Agent — doc2 (India) ===
+22:25:04  INFO      agents.parser — Pass3 (LLM): 7 labels still missing after P1+P2: ['eligibility_requirements', 'bad_faith_criteria', 'legitimate_interest_criteria', 'panel_structure', 'available_remedies', 'fee_structure', 'dispute_mechanism_type']
+22:25:04  INFO      core.llm — Ollama ready — model: qwen3:4b
+22:25:05  INFO      agents.parser — Pass3 (LLM): 6 labels still missing after P1+P2: ['eligibility_requirements', 'bad_faith_criteria', 'legitimate_interest_criteria', 'panel_structure', 'fee_structure', 'dispute_mechanism_type']
+22:39:37  INFO      agents.parser — Parser final: 5/11 sections found: ['appeals_process', 'available_remedies', 'communication_requirements', 'evidence_requirements', 'procedural_steps']
+22:43:07  INFO      agents.parser — Pass3 (LLM): recovered 2 sections: ['panel_structure', 'fee_structure']
+22:43:07  INFO      agents.parser — Parser final: 6/11 sections found: ['appeals_process', 'communication_requirements', 'evidence_requirements', 'fee_structure', 'panel_structure', 'procedural_steps']
+22:43:08  INFO      agents.orchestrator — parser_barrier: doc1=5 sections, doc2=6 sections
+22:43:08  INFO      agents.section_mapper — === Section Mapper Agent (EU ↔ India) ===
+22:43:15  INFO      agents.section_mapper — Loading LaBSE model (first load may take a minute) …
+22:43:15  INFO      sentence_transformers.base.model — No device provided, using cpu
+22:43:16  INFO      httpx — HTTP Request: GET https://huggingface.co/api/agent-harnesses "HTTP/1.1 200 OK"
+22:43:16  INFO      httpx — HTTP Request: HEAD https://huggingface.co/sentence-transformers/LaBSE/resolve/main/modules.json "HTTP/1.1 307 Temporary Redirect"
+Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+22:43:16  WARNING   huggingface_hub.utils._http — Warning: You are sending unauthenticated requests to the HF Hub. Please set a HF_TOKEN to enable higher rate limits and faster downloads.
+22:43:16  INFO      httpx — HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/LaBSE/836121a0533e5664b21c7aacc5d22951f2b8b25b/modules.json?%2Fsentence-transformers%2FLaBSE%2Fresolve%2Fmain%2Fmodules.json=&etag=%22678c8bb71e6e7258ef1338d8439a42c4f0a54ac4%22 "HTTP/1.1 200 OK"
+22:43:16  INFO      httpx — HTTP Request: GET https://huggingface.co/api/resolve-cache/models/sentence-transformers/LaBSE/836121a0533e5664b21c7aacc5d22951f2b8b25b/modules.json?%2Fsentence-transformers%2FLaBSE%2Fresolve%2Fmain%2Fmodules.json=&etag=%22678c8bb71e6e7258ef1338d8439a42c4f0a54ac4%22 "HTTP/1.1 200 OK"
+22:43:16  INFO      httpx — HTTP Request: HEAD https://huggingface.co/sentence-transformers/LaBSE/resolve/main/config_sentence_transformers.json "HTTP/1.1 307 Temporary Redirect"
+22:43:16  INFO      httpx — HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/LaBSE/836121a0533e5664b21c7aacc5d22951f2b8b25b/config_sentence_transformers.json?%2Fsentence-transformers%2FLaBSE%2Fresolve%2Fmain%2Fconfig_sentence_transformers.json=&etag=%22b974b349cb2d419ada11181750a733ff82f291ad%22 "HTTP/1.1 200 OK"
+22:43:16  INFO      httpx — HTTP Request: GET https://huggingface.co/api/resolve-cache/models/sentence-transformers/LaBSE/836121a0533e5664b21c7aacc5d22951f2b8b25b/config_sentence_transformers.json?%2Fsentence-transformers%2FLaBSE%2Fresolve%2Fmain%2Fconfig_sentence_transformers.json=&etag=%22b974b349cb2d419ada11181750a733ff82f291ad%22 "HTTP/1.1 200 OK"
+22:43:16  INFO      sentence_transformers.base.model — Loading SentenceTransformer model from sentence-transformers/LaBSE.
+22:43:16  INFO      httpx — HTTP Request: HEAD https://huggingface.co/sentence-transformers/LaBSE/resolve/main/config_sentence_transformers.json "HTTP/1.1 307 Temporary Redirect"
+22:43:16  INFO      httpx — HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/LaBSE/836121a0533e5664b21c7aacc5d22951f2b8b25b/config_sentence_transformers.json?%2Fsentence-transformers%2FLaBSE%2Fresolve%2Fmain%2Fconfig_sentence_transformers.json=&etag=%22b974b349cb2d419ada11181750a733ff82f291ad%22 "HTTP/1.1 200 OK"
+22:43:17  INFO      httpx — HTTP Request: HEAD https://huggingface.co/sentence-transformers/LaBSE/resolve/main/README.md "HTTP/1.1 307 Temporary Redirect"
+22:43:17  INFO      httpx — HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/LaBSE/836121a0533e5664b21c7aacc5d22951f2b8b25b/README.md?%2Fsentence-transformers%2FLaBSE%2Fresolve%2Fmain%2FREADME.md=&etag=%22a5945d6ea40c7c2491f5108cf24bf51375fce0c9%22 "HTTP/1.1 200 OK"
+22:43:17  INFO      httpx — HTTP Request: GET https://huggingface.co/api/resolve-cache/models/sentence-transformers/LaBSE/836121a0533e5664b21c7aacc5d22951f2b8b25b/README.md?%2Fsentence-transformers%2FLaBSE%2Fresolve%2Fmain%2FREADME.md=&etag=%22a5945d6ea40c7c2491f5108cf24bf51375fce0c9%22 "HTTP/1.1 200 OK"
+22:43:17  INFO      httpx — HTTP Request: HEAD https://huggingface.co/sentence-transformers/LaBSE/resolve/main/modules.json "HTTP/1.1 307 Temporary Redirect"
+22:43:17  INFO      httpx — HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/LaBSE/836121a0533e5664b21c7aacc5d22951f2b8b25b/modules.json?%2Fsentence-transformers%2FLaBSE%2Fresolve%2Fmain%2Fmodules.json=&etag=%22678c8bb71e6e7258ef1338d8439a42c4f0a54ac4%22 "HTTP/1.1 200 OK"
+22:43:17  INFO      httpx — HTTP Request: HEAD https://huggingface.co/sentence-transformers/LaBSE/resolve/main/sentence_bert_config.json "HTTP/1.1 307 Temporary Redirect"
+22:43:17  INFO      httpx — HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/LaBSE/836121a0533e5664b21c7aacc5d22951f2b8b25b/sentence_bert_config.json?%2Fsentence-transformers%2FLaBSE%2Fresolve%2Fmain%2Fsentence_bert_config.json=&etag=%2259d594003bf59880a884c574bf88ef7555bb0202%22 "HTTP/1.1 200 OK"
+22:43:17  INFO      httpx — HTTP Request: GET https://huggingface.co/api/resolve-cache/models/sentence-transformers/LaBSE/836121a0533e5664b21c7aacc5d22951f2b8b25b/sentence_bert_config.json?%2Fsentence-transformers%2FLaBSE%2Fresolve%2Fmain%2Fsentence_bert_config.json=&etag=%2259d594003bf59880a884c574bf88ef7555bb0202%22 "HTTP/1.1 200 OK"
+22:43:17  INFO      httpx — HTTP Request: HEAD https://huggingface.co/sentence-transformers/LaBSE/resolve/main/adapter_config.json "HTTP/1.1 404 Not Found"
+22:43:18  INFO      httpx — HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/LaBSE "HTTP/1.1 200 OK"
+22:43:18  INFO      httpx — HTTP Request: HEAD https://huggingface.co/sentence-transformers/LaBSE/resolve/836121a0533e5664b21c7aacc5d22951f2b8b25b/config.json "HTTP/1.1 307 Temporary Redirect"
+22:43:18  INFO      httpx — HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/LaBSE/836121a0533e5664b21c7aacc5d22951f2b8b25b/config.json?%2Fsentence-transformers%2FLaBSE%2Fresolve%2F836121a0533e5664b21c7aacc5d22951f2b8b25b%2Fconfig.json=&etag=%22298eca026c5ea9979542dd8bd200ab1b439c4795%22 "HTTP/1.1 200 OK"
+22:43:18  INFO      httpx — HTTP Request: GET https://huggingface.co/api/resolve-cache/models/sentence-transformers/LaBSE/836121a0533e5664b21c7aacc5d22951f2b8b25b/config.json?%2Fsentence-transformers%2FLaBSE%2Fresolve%2F836121a0533e5664b21c7aacc5d22951f2b8b25b%2Fconfig.json=&etag=%22298eca026c5ea9979542dd8bd200ab1b439c4795%22 "HTTP/1.1 200 OK"
+22:43:18  INFO      httpx — HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/LaBSE "HTTP/1.1 200 OK"
+22:43:19  INFO      httpx — HTTP Request: HEAD https://huggingface.co/sentence-transformers/LaBSE/resolve/836121a0533e5664b21c7aacc5d22951f2b8b25b/model.safetensors "HTTP/1.1 302 Found"
+22:43:19  INFO      httpx — HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/LaBSE/xet-read-token/836121a0533e5664b21c7aacc5d22951f2b8b25b "HTTP/1.1 200 OK"
+Loading weights:   0%|          | 0/199 [00:00<?, ?it/s]Loading weights: 100%|██████████| 199/199 [00:00<00:00, 2360.27it/s]
+22:46:26  INFO      httpx — HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/LaBSE "HTTP/1.1 200 OK"
+22:46:26  INFO      httpx — HTTP Request: HEAD https://huggingface.co/sentence-transformers/LaBSE/resolve/836121a0533e5664b21c7aacc5d22951f2b8b25b/processor_config.json "HTTP/1.1 404 Not Found"
+22:46:26  INFO      httpx — HTTP Request: HEAD https://huggingface.co/sentence-transformers/LaBSE/resolve/836121a0533e5664b21c7aacc5d22951f2b8b25b/preprocessor_config.json "HTTP/1.1 404 Not Found"
+22:46:26  INFO      httpx — HTTP Request: HEAD https://huggingface.co/sentence-transformers/LaBSE/resolve/836121a0533e5664b21c7aacc5d22951f2b8b25b/video_preprocessor_config.json "HTTP/1.1 404 Not Found"
+22:46:26  INFO      httpx — HTTP Request: HEAD https://huggingface.co/sentence-transformers/LaBSE/resolve/836121a0533e5664b21c7aacc5d22951f2b8b25b/tokenizer_config.json "HTTP/1.1 307 Temporary Redirect"
+22:46:26  INFO      httpx — HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/LaBSE/836121a0533e5664b21c7aacc5d22951f2b8b25b/tokenizer_config.json?%2Fsentence-transformers%2FLaBSE%2Fresolve%2F836121a0533e5664b21c7aacc5d22951f2b8b25b%2Ftokenizer_config.json=&etag=%22da9dfd6c9a5b9b2c866c0374059f6168414ecc2f%22 "HTTP/1.1 200 OK"
+22:46:26  INFO      httpx — HTTP Request: GET https://huggingface.co/api/resolve-cache/models/sentence-transformers/LaBSE/836121a0533e5664b21c7aacc5d22951f2b8b25b/tokenizer_config.json?%2Fsentence-transformers%2FLaBSE%2Fresolve%2F836121a0533e5664b21c7aacc5d22951f2b8b25b%2Ftokenizer_config.json=&etag=%22da9dfd6c9a5b9b2c866c0374059f6168414ecc2f%22 "HTTP/1.1 200 OK"
+22:46:27  INFO      httpx — HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/LaBSE/tree/main/additional_chat_templates?recursive=false&expand=false "HTTP/1.1 404 Not Found"
+22:46:27  INFO      httpx — HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/LaBSE/tree/main?recursive=true&expand=false "HTTP/1.1 200 OK"
+22:46:27  INFO      httpx — HTTP Request: HEAD https://huggingface.co/sentence-transformers/LaBSE/resolve/836121a0533e5664b21c7aacc5d22951f2b8b25b/vocab.txt "HTTP/1.1 307 Temporary Redirect"
+22:46:27  INFO      httpx — HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/LaBSE/836121a0533e5664b21c7aacc5d22951f2b8b25b/vocab.txt?%2Fsentence-transformers%2FLaBSE%2Fresolve%2F836121a0533e5664b21c7aacc5d22951f2b8b25b%2Fvocab.txt=&etag=%22295793cf5b9bd9b768f85febc637a12f02f3b72c%22 "HTTP/1.1 200 OK"
+22:46:27  INFO      httpx — HTTP Request: GET https://huggingface.co/api/resolve-cache/models/sentence-transformers/LaBSE/836121a0533e5664b21c7aacc5d22951f2b8b25b/vocab.txt?%2Fsentence-transformers%2FLaBSE%2Fresolve%2F836121a0533e5664b21c7aacc5d22951f2b8b25b%2Fvocab.txt=&etag=%22295793cf5b9bd9b768f85febc637a12f02f3b72c%22 "HTTP/1.1 200 OK"
+22:46:28  INFO      httpx — HTTP Request: HEAD https://huggingface.co/sentence-transformers/LaBSE/resolve/836121a0533e5664b21c7aacc5d22951f2b8b25b/tokenizer.json "HTTP/1.1 307 Temporary Redirect"
+22:46:28  INFO      httpx — HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/LaBSE/836121a0533e5664b21c7aacc5d22951f2b8b25b/tokenizer.json?%2Fsentence-transformers%2FLaBSE%2Fresolve%2F836121a0533e5664b21c7aacc5d22951f2b8b25b%2Ftokenizer.json=&etag=%22b57dd663f5054671fd9c98f9247331f97596d12d%22 "HTTP/1.1 200 OK"
+22:46:28  INFO      httpx — HTTP Request: GET https://huggingface.co/api/resolve-cache/models/sentence-transformers/LaBSE/836121a0533e5664b21c7aacc5d22951f2b8b25b/tokenizer.json?%2Fsentence-transformers%2FLaBSE%2Fresolve%2F836121a0533e5664b21c7aacc5d22951f2b8b25b%2Ftokenizer.json=&etag=%22b57dd663f5054671fd9c98f9247331f97596d12d%22 "HTTP/1.1 200 OK"
+22:46:28  INFO      httpx — HTTP Request: HEAD https://huggingface.co/sentence-transformers/LaBSE/resolve/836121a0533e5664b21c7aacc5d22951f2b8b25b/added_tokens.json "HTTP/1.1 404 Not Found"
+22:46:29  INFO      httpx — HTTP Request: HEAD https://huggingface.co/sentence-transformers/LaBSE/resolve/836121a0533e5664b21c7aacc5d22951f2b8b25b/special_tokens_map.json "HTTP/1.1 307 Temporary Redirect"
+22:46:29  INFO      httpx — HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/LaBSE/836121a0533e5664b21c7aacc5d22951f2b8b25b/special_tokens_map.json?%2Fsentence-transformers%2FLaBSE%2Fresolve%2F836121a0533e5664b21c7aacc5d22951f2b8b25b%2Fspecial_tokens_map.json=&etag=%22e7b0375001f109a6b8873d756ad4f7bbb15fbaa5%22 "HTTP/1.1 200 OK"
+22:46:29  INFO      httpx — HTTP Request: GET https://huggingface.co/api/resolve-cache/models/sentence-transformers/LaBSE/836121a0533e5664b21c7aacc5d22951f2b8b25b/special_tokens_map.json?%2Fsentence-transformers%2FLaBSE%2Fresolve%2F836121a0533e5664b21c7aacc5d22951f2b8b25b%2Fspecial_tokens_map.json=&etag=%22e7b0375001f109a6b8873d756ad4f7bbb15fbaa5%22 "HTTP/1.1 200 OK"
+22:46:29  INFO      httpx — HTTP Request: HEAD https://huggingface.co/sentence-transformers/LaBSE/resolve/836121a0533e5664b21c7aacc5d22951f2b8b25b/chat_template.jinja "HTTP/1.1 404 Not Found"
+22:46:32  INFO      httpx — HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/LaBSE "HTTP/1.1 200 OK"
+22:46:32  INFO      httpx — HTTP Request: HEAD https://huggingface.co/sentence-transformers/LaBSE/resolve/main/1_Pooling/config.json "HTTP/1.1 307 Temporary Redirect"
+22:46:32  INFO      httpx — HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/LaBSE/836121a0533e5664b21c7aacc5d22951f2b8b25b/1_Pooling%2Fconfig.json?%2Fsentence-transformers%2FLaBSE%2Fresolve%2Fmain%2F1_Pooling%2Fconfig.json=&etag=%22da5bfd57e34ca45582e4bdbaa3e6deb9efffa08d%22 "HTTP/1.1 200 OK"
+22:46:32  INFO      httpx — HTTP Request: GET https://huggingface.co/api/resolve-cache/models/sentence-transformers/LaBSE/836121a0533e5664b21c7aacc5d22951f2b8b25b/1_Pooling%2Fconfig.json?%2Fsentence-transformers%2FLaBSE%2Fresolve%2Fmain%2F1_Pooling%2Fconfig.json=&etag=%22da5bfd57e34ca45582e4bdbaa3e6deb9efffa08d%22 "HTTP/1.1 200 OK"
+22:46:32  INFO      httpx — HTTP Request: HEAD https://huggingface.co/sentence-transformers/LaBSE/resolve/main/2_Dense/config.json "HTTP/1.1 307 Temporary Redirect"
+22:46:33  INFO      httpx — HTTP Request: HEAD https://huggingface.co/api/resolve-cache/models/sentence-transformers/LaBSE/836121a0533e5664b21c7aacc5d22951f2b8b25b/2_Dense%2Fconfig.json?%2Fsentence-transformers%2FLaBSE%2Fresolve%2Fmain%2F2_Dense%2Fconfig.json=&etag=%22b0085edb93d8c1b1f4e4e04b60eb6cb6f292443b%22 "HTTP/1.1 200 OK"
+22:46:33  INFO      httpx — HTTP Request: GET https://huggingface.co/api/resolve-cache/models/sentence-transformers/LaBSE/836121a0533e5664b21c7aacc5d22951f2b8b25b/2_Dense%2Fconfig.json?%2Fsentence-transformers%2FLaBSE%2Fresolve%2Fmain%2F2_Dense%2Fconfig.json=&etag=%22b0085edb93d8c1b1f4e4e04b60eb6cb6f292443b%22 "HTTP/1.1 200 OK"
+22:46:33  INFO      httpx — HTTP Request: HEAD https://huggingface.co/sentence-transformers/LaBSE/resolve/main/2_Dense/model.safetensors "HTTP/1.1 302 Found"
+22:46:35  INFO      httpx — HTTP Request: HEAD https://huggingface.co/sentence-transformers/LaBSE/resolve/main/3_Normalize/config.json "HTTP/1.1 404 Not Found"
+22:46:35  INFO      httpx — HTTP Request: GET https://huggingface.co/api/models/sentence-transformers/LaBSE "HTTP/1.1 200 OK"
+22:46:35  INFO      agents.section_mapper — LaBSE model loaded.
+22:46:35  INFO      agents.section_mapper — SectionMapper: encoding 5 (EU) + 6 (India) sections with LaBSE
+22:46:39  INFO      agents.section_mapper — SectionMapper (EU ↔ India): 4 direct, 0 direct_weak, 0 cross_label, 1 unmatched_a, 2 unmatched_b  (total=7)
+22:46:39  INFO      agents.section_mapper — section_mapper: coverage={'total_canonical': 11, 'matched': 4, 'unmatched_a': 1, 'unmatched_b': 2, 'coverage_ratio': 0.3636, 'direct_mean_score': 0.656}
+22:46:39  INFO      agents.attribute_extractor — === Attribute Extractor Agent (EU, India) ===
+23:40:35  INFO      agents.attribute_extractor — Attribute extractor done: 44 doc1 attrs, 44 doc2 attrs, 0 flags
+23:40:35  INFO      agents.comparison — === Comparison Agent (EU vs India) ===
+23:40:35  INFO      agents.comparison — MDCS(EU, India): 0.9202 (fe=1.000 ps=0.800 os=0.975 cc=0.853 nf=0.899) guard=False wang=0.656 fpr=0.000 severity=none
+23:40:35  INFO      agents.reasoning — === Reasoning Agent (EU vs India) ===
+23:42:55  INFO      agents.reasoning — reasoning: LLM narrative generated
+23:42:55  INFO      agents.reasoning — Reasoning done for (EU, India): MDCS=0.9202 tier=strong convergence
+23:42:56  INFO      agents.orchestrator — Cached result for (EU, India)
+{
+  "country1": "EU",
+  "country2": "India",
+  "mdcs_result": {
+    "mdcs": 0.9202,
+    "mdcs_raw": 0.9202,
+    "dimensions": {
+      "fe": 1.0,
+      "ps": 0.8,
+      "os": 0.975,
+      "cc": 0.8529,
+      "nf": 0.8993
+    },
+    "mechanism_guard_fired": false,
+    "mechanism_penalty": 1.0,
+    "wang_cosine": 0.656,
+    "fpr": 0.0,
+    "is_semantic_false_positive": false,
+    "severity": "none",
+    "dimension_detail": {
+      "fe": {
+        "dispute_provider_type": 1.0,
+        "three_element_conjunctive_test": 1.0,
+        "binding_on_registrar": 1.0,
+        "mandatory_submission_for_registrant": 1.0,
+        "complainant_must_have_trademark": 1.0,
+        "panel_decides": 1.0,
+        "arbitration_rules_apply": 1.0,
+        "scope_ccTLD_only": 1.0
+      },
+      "ps": {
+        "response_deadline_days": 0.5,
+        "panel_decision_days": 0.5,
+        "single_member_panel_available": 1.0,
+        "three_member_panel_available": 1.0,
+        "complainant_can_select_size": 1.0,
+        "respondent_can_select_size": 1.0,
+        "filing_method_online": 1.0,
+        "registrar_lockdown_during_proceeding": 1.0
+      },
+      "os": {
+        "remedy_transfer": 1.0,
+        "remedy_cancellation": 1.0,
+        "court_appeal_available": 1.0,
+        "mutual_jurisdiction_clause": 1.0,
+        "remedy_financial_penalty": 1.0,
+        "remedy_costs_awarded": 1.0,
+        "default_decision_if_no_response": 1.0,
+        "implementation_waiting_period_days": 0.5
+      },
+      "cc": {
+        "bad_faith_factors_enumerated": 1.0,
+        "legitimate_interest_defenses_listed": 1.0,
+        "bona_fide_offering_defense": 1.0,
+        "commonly_known_by_name_defense": 1.0,
+        "noncommercial_fair_use_defense": 1.0,
+        "reverse_domain_hijacking_provision": 1.0,
+        "abuse_of_process_provision": 1.0,
+        "coverage_ratio": 0.3636,
+        "direct_mean_score": 0.656,
+        "semantic_cc": 0.5098,
+        "attr_cc": 1.0
+      },
+      "nf": {
+        "doc1_SHALL": 0.313,
+        "doc1_MAY": 0.0921,
+        "doc1_MUST_NOT": 0.036,
+        "doc2_SHALL": 0.1429,
+        "doc2_MAY": 0.1266,
+        "doc2_MUST_NOT": 0.0193,
+        "euclidean_distance": 0.1744
+      }
+    }
+  },
+  "explanation": "The MDCS score of 0.9202 demonstrates strong structural convergence between EU and Indian domain name dispute resolution policies, indicating near-identical alignment across key dimensions. This high score (0.9202) reflects exceptional functional equivalence (1.000), procedural similarity (0.800), outcome similarity (0.975), conceptual coverage (0.853), and normative force (0.899), confirming minimal substantive divergence in dispute resolution mechanics.\n\nThe two most critical structural similarities are the mandatory application of the UDRP three-element conjunctive test framework and the shared administrative panel proceedings structure, including both single-member and three-member panel options. These elements form the core procedural and substantive bedrock of dispute resolution in both systems.\n\nThe most significant divergences lie in the underlying regulatory architecture and enforcement mechanisms: India operates within a statutory framework (IT Act) requiring court appeals for panel decisions, whereas the EU relies on regulatory compliance with the UDRP through registrars, permitting more flexible administrative channels. This distinction impacts judicial oversight and the practical implementation of panel rulings. (198 words)\n\n---\n\nMALDCA Convergence Report: EU vs India\n============================================================\n\nMDCS Score:   0.9202  (strong convergence)\nRaw Score:    0.9202\nWang Cosine:  0.6560  (section-level LaBSE baseline)\nFPR:          0.0000\nSeverity:     NONE\n\nDimension Breakdown:\n  Functional Equivalence  (w=0.35): 1.000  [high]\n  Procedural Similarity   (w=0.25): 0.800  [high]\n  Outcome Similarity      (w=0.20): 0.975  [high]\n  Conceptual Coverage     (w=0.10): 0.853  [high]\n  Normative Force         (w=0.10): 0.899  [high]\n\nKey Policy Convergences:\n  \u2713 Both require the UDRP three-element conjunctive test\n  \u2713 Both use administrative/arbitration panel proceedings\n  \u2713 Both offer domain transfer as a remedy\n  \u2713 Both offer domain cancellation as a remedy\n  \u2713 Both enumerate specific bad faith factors\n  \u2713 Both list legitimate interest defenses\n  \u2713 Both recognize bona fide offering as a defense\n  \u2713 Both allow court appeal of panel decisions\n  \u2713 Both use a panel/arbitrator (not court) for decisions\n  \u2713 Both bind the domain registrar to implement decisions\n  \u2713 Both offer single-member panel option\n  \u2713 Both offer three-member panel option\n  \u2713 Both publish decisions publicly\n",
+  "errors": [],
+  "cache_hit": false
+}
+
+real	77m56.795s
+user	0m49.257s
+sys	0m12.503s
+PIPELINE_FINISHED exit=0
