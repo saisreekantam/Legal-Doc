@@ -1,0 +1,217 @@
+{
+  "section_label": "ITA-79",
+  "chunks": [
+    {
+      "chunk_id": "ITA-79(1)",
+      "cross_references": [
+        "ITA-79(2)",
+        "ITA-79(3)"
+      ],
+      "cross_reference_relation": "exception",
+      "horizontal_nesting": null,
+      "statements": [
+        {
+          "statement_id": "ITA-79(1).1",
+          "statement_type": "regulative",
+          "components": {
+            "A": "an intermediary",
+            "D": "shall not",
+            "I": "be liable",
+            "Bdir": "for any third party information, data, or communication link made available or hosted by him",
+            "Bind": null,
+            "Cac": "Notwithstanding anything contained in any law for the time being in force but subject to the provisions of sub-sections (2) and (3)",
+            "Cex": null,
+            "O": null,
+            "E": null,
+            "F": null,
+            "P": null,
+            "M": null
+          },
+          "context_type": "tmp",
+          "notation": "A(an intermediary) D(shall not) I(be liable) Bdir(for any third party information, data, or communication link made available or hosted by him) Cac(Notwithstanding anything contained in any law for the time being in force but subject to the provisions of sub-sections (2) and (3))",
+          "reasoning": "The statement is regulative because it prescribes an action (or inaction) for an actor ('an intermediary') using a deontic ('shall not'). The Cac clause is identified as a temporal and procedural context that activates the statement, as it sets the scope and exceptions under which the statement applies. The direct object ('for any third party information...') is clearly specified, and no consequence or further constraint is attached.",
+          "confidence": "high"
+        }
+      ],
+      "source_text": "(1) Notwithstanding anything contained in any law for the time being in force but subject to the provisions of sub-sections (2) and (3), an intermediary shall not be liable for any third party information, data, or communication link made available or hosted by him.",
+      "validation_flags": []
+    },
+    {
+      "chunk_id": "ITA-79(2)",
+      "cross_references": [
+        "ITA-79(1)"
+      ],
+      "cross_reference_relation": "definition_reference",
+      "horizontal_nesting": "ITA-79(2).1 AND ITA-79(2).2 AND ITA-79(2).3",
+      "statements": [
+        {
+          "statement_id": "ITA-79(2).1",
+          "statement_type": "regulative",
+          "components": {
+            "A": null,
+            "D": null,
+            "I": null,
+            "Bdir": null,
+            "Bind": null,
+            "Cac": "(a) the function of the intermediary is limited to providing access to a communication system over which information made available by third parties is transmitted or temporarily stored or hosted",
+            "Cex": null,
+            "O": null,
+            "E": null,
+            "F": null,
+            "P": null,
+            "M": null
+          },
+          "context_type": "tmp",
+          "notation": "Cac((a) the function of the intermediary is limited to providing access to a communication system over which information made available by third parties is transmitted or temporarily stored or hosted)",
+          "reasoning": "This clause is a conditional activation (Cac) that qualifies the applicability of the provisions of sub-section (1). It does not prescribe an action or define an entity, so it is not regulative or constitutive on its own. The clause is part of a larger conditional structure that activates the provisions of sub-section (1) under specific conditions.",
+          "confidence": "high"
+        },
+        {
+          "statement_id": "ITA-79(2).2",
+          "statement_type": "regulative",
+          "components": {
+            "A": null,
+            "D": null,
+            "I": null,
+            "Bdir": null,
+            "Bind": null,
+            "Cac": "(b) the intermediary does not\u2013 (i) initiate the transmission, (ii) select the receiver of the transmission, and (iii) select or modify the information contained in the transmission",
+            "Cex": null,
+            "O": null,
+            "E": null,
+            "F": null,
+            "P": null,
+            "M": null
+          },
+          "context_type": "tmp",
+          "notation": "Cac((b) the intermediary does not\u2013 (i) initiate the transmission, (ii) select the receiver of the transmission, and (iii) select or modify the information contained in the transmission)",
+          "reasoning": "This clause is another conditional activation (Cac) that qualifies the applicability of the provisions of sub-section (1). It is structured as a list of conditions that must not be met for the provisions to apply. It is not a regulative or constitutive statement on its own but functions as a gate to the activation of the referenced provision.",
+          "confidence": "high"
+        },
+        {
+          "statement_id": "ITA-79(2).3",
+          "statement_type": "regulative",
+          "components": {
+            "A": null,
+            "D": null,
+            "I": null,
+            "Bdir": null,
+            "Bind": null,
+            "Cac": "(c) the intermediary observes due diligence while discharging his duties under this Act and also observes such other guidelines as the Central Government may prescribe in this behalf",
+            "Cex": null,
+            "O": null,
+            "E": null,
+            "F": null,
+            "P": null,
+            "M": null
+          },
+          "context_type": "tmp",
+          "notation": "Cac((c) the intermediary observes due diligence while discharging his duties under this Act and also observes such other guidelines as the Central Government may prescribe in this behalf)",
+          "reasoning": "This clause is a third conditional activation (Cac) that qualifies the applicability of the provisions of sub-section (1). It outlines a requirement that must be met for the provisions to apply. It is not a regulative or constitutive statement on its own but functions as a gate to the activation of the referenced provision.",
+          "confidence": "high"
+        }
+      ],
+      "source_text": "(2) The provisions of sub-section (1) shall apply if\u2013 (a) the function of the intermediary is limited to providing access to a communication system over which information made available by third parties is transmitted or temporarily stored or hosted; or (b) the intermediary does not\u2013 (i) initiate the transmission, (ii) select the receiver of the transmission, and (iii) select or modify the information contained in the transmission; (c) the intermediary observes due diligence while discharging his duties under this Act and also observes such other guidelines as the Central Government may prescribe in this behalf.",
+      "validation_flags": [
+        {
+          "statement_id": "ITA-79(2).1",
+          "issue": "missing_necessary_component",
+          "missing": [
+            "A",
+            "D",
+            "I"
+          ]
+        },
+        {
+          "statement_id": "ITA-79(2).2",
+          "issue": "missing_necessary_component",
+          "missing": [
+            "A",
+            "D",
+            "I"
+          ]
+        },
+        {
+          "statement_id": "ITA-79(2).3",
+          "issue": "missing_necessary_component",
+          "missing": [
+            "A",
+            "D",
+            "I"
+          ]
+        }
+      ]
+    },
+    {
+      "chunk_id": "ITA-79(3)",
+      "cross_references": [
+        "ITA-79(1)"
+      ],
+      "cross_reference_relation": "exception",
+      "horizontal_nesting": "ITA-79(3).1 AND ITA-79(3).2",
+      "statements": [
+        {
+          "statement_id": "ITA-79(3).1",
+          "statement_type": "regulative",
+          "components": {
+            "A": null,
+            "D": "shall not",
+            "I": "apply",
+            "Bdir": "the provisions of sub-section (1)",
+            "Bind": null,
+            "Cac": "(a) the intermediary has conspired or abetted or aided or induced, whether by threats or promise or otherwise in the commission of the unlawful act",
+            "Cex": null,
+            "O": null,
+            "E": null,
+            "F": null,
+            "P": null,
+            "M": null
+          },
+          "context_type": "ste",
+          "notation": "D(shall not) I(apply) Bdir(the provisions of sub-section (1)) Cac((a) the intermediary has conspired or abetted or aided or induced, whether by threats or promise or otherwise in the commission of the unlawful act)",
+          "reasoning": "The statement is regulative because it uses the deontic 'shall not' to prohibit the application of sub-section (1) under a specific condition. The condition in (a) is treated as an activation condition (Cac) because it gates whether the statement applies at all. The statement does not involve constitutive elements such as defining or creating an entity or function.",
+          "confidence": "high"
+        },
+        {
+          "statement_id": "ITA-79(3).2",
+          "statement_type": "regulative",
+          "components": {
+            "A": null,
+            "D": "shall not",
+            "I": "apply",
+            "Bdir": "the provisions of sub-section (1)",
+            "Bind": null,
+            "Cac": "(b) upon receiving actual knowledge, or on being notified by the appropriate Government or its agency that any information, data or communication link residing in or connected to a computer resource controlled by the intermediary is being used to commit the unlawful act, the intermediary fails to expeditiously remove or disable access to that material on that resource without vitiating the evidence in any manner",
+            "Cex": null,
+            "O": null,
+            "E": null,
+            "F": null,
+            "P": null,
+            "M": null
+          },
+          "context_type": "prc",
+          "notation": "D(shall not) I(apply) Bdir(the provisions of sub-section (1)) Cac((b) upon receiving actual knowledge, or on being notified by the appropriate Government or its agency that any information, data or communication link residing in or connected to a computer resource controlled by the intermediary is being used to commit the unlawful act, the intermediary fails to expeditiously remove or disable access to that material on that resource without vitiating the evidence in any manner)",
+          "reasoning": "This is a regulative statement with the same structure as the first part. The condition in (b) is treated as an activation condition (Cac) because it determines whether the statement applies. The clause is procedural in nature (prc) as it describes the steps the intermediary must take upon receiving knowledge.",
+          "confidence": "high"
+        }
+      ],
+      "source_text": "(3) The provisions of sub-section (1) shall not apply if\u2013 (a) the intermediary has conspired or abetted or aided or induced, whether by threats or promise or otherwise in the commission of the unlawful act; (b) upon receiving actual knowledge, or on being notified by the appropriate Government or its agency that any information, data or communication link residing in or connected to a computer resource controlled by the intermediary is being used to commit the unlawful act, the intermediary fails to expeditiously remove or disable access to that material on that resource without vitiating the evidence in any manner.\n\nExplanation.\u2013For the purposes of this section, the expression \"third party information\" means any information dealt with by an intermediary in his capacity as an intermediary.",
+      "validation_flags": [
+        {
+          "statement_id": "ITA-79(3).1",
+          "issue": "missing_necessary_component",
+          "missing": [
+            "A"
+          ]
+        },
+        {
+          "statement_id": "ITA-79(3).2",
+          "issue": "missing_necessary_component",
+          "missing": [
+            "A"
+          ]
+        }
+      ]
+    }
+  ]
+}
