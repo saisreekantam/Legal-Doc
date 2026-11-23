@@ -1,0 +1,32 @@
+dimension,attribute,type,question_asked_of_the_model,gdpr_answer,dpdp_answer,similarity,weight_in_dimension,contribution,correct_for_gdpr__YN,correct_for_dpdp__YN,reviewer_notes
+FE,dispute_provider_type,str_enum,"What type of body resolves the dispute? administrative_body = UDRP-style panel/arbitration, court = civil/judicial court, hybrid = either or both.",same value,same value,1.0,0.25,0.25,,,"equal, but exact enum not recoverable"
+FE,three_element_conjunctive_test,bool,Must ALL three elements be proven (confusingly similar + no legit interest + bad faith)? True only if the policy explicitly requires all three together.,True,True,1.0,0.2,0.2,,,
+FE,binding_on_registrar,bool,Is the registrar contractually required to implement the panel's decision?,True,True,1.0,0.1,0.1,,,
+FE,mandatory_submission_for_registrant,bool,"By registering the domain, did the registrant agree to mandatory dispute submission?",True,True,1.0,0.1,0.1,,,
+FE,complainant_must_have_trademark,bool,Must the complainant hold a registered trademark or service mark to file?,True,True,1.0,0.1,0.1,,,
+FE,panel_decides,bool,Is the decision made by a panel or arbitrator (not a court judge)?,True,True,1.0,0.1,0.1,,,
+FE,arbitration_rules_apply,bool,Does the policy explicitly apply arbitration or administrative panel rules?,True,True,1.0,0.1,0.1,,,
+FE,scope_ccTLD_only,bool,Does the policy cover ONLY a specific country-code TLD (ccTLD) — not all domains?,True,True,1.0,0.05,0.05,,,
+PS,response_deadline_days,int_or_null,"How many calendar days does the respondent have to file a response after receiving the complaint? Return the number, or null if not stated.",None,None,0.5,0.2,0.1,,,neither document gave a number
+PS,panel_decision_days,int_or_null,"How many calendar days does the panel have to issue its decision after appointment? Return the number, or null if not stated.",None,None,0.5,0.2,0.1,,,neither document gave a number
+PS,single_member_panel_available,bool,Can a single-member panel (one arbitrator/panelist) be appointed?,True,True,1.0,0.15,0.15,,,
+PS,three_member_panel_available,bool,Can a three-member panel (three arbitrators/panelists) be appointed?,True,True,1.0,0.15,0.15,,,
+PS,complainant_can_select_size,bool,Can the complainant choose between a 1-member and 3-member panel?,True,True,1.0,0.1,0.1,,,
+PS,respondent_can_select_size,bool,Can the respondent upgrade to a 3-member panel even if complainant chose 1-member?,True,True,1.0,0.1,0.1,,,
+PS,filing_method_online,bool,Is online or electronic filing of the complaint supported or required?,True,True,1.0,0.05,0.05,,,
+PS,registrar_lockdown_during_proceeding,bool,Is the registrar required to lock (freeze) the domain registration during the pendency of the dispute proceeding?,True,True,1.0,0.05,0.05,,,
+OS,remedy_transfer,bool,Is transfer of the domain name to the complainant an available remedy?,True,True,1.0,0.25,0.25,,,
+OS,remedy_cancellation,bool,Is cancellation of the domain name registration an available remedy?,True,True,1.0,0.25,0.25,,,
+OS,court_appeal_available,bool,Can either party challenge the panel decision in a court of law?,True,True,1.0,0.2,0.2,,,
+OS,mutual_jurisdiction_clause,bool,Is there a mutual jurisdiction clause requiring the complainant to submit to the same court jurisdiction as the registrar for any legal challenges?,True,True,1.0,0.1,0.1,,,
+OS,remedy_financial_penalty,bool,"Can the panel award financial damages, fines, or monetary penalties?",True,True,1.0,0.05,0.05,,,
+OS,remedy_costs_awarded,bool,Can the panel order one party to pay the other's costs or fees?,True,True,1.0,0.05,0.05,,,
+OS,default_decision_if_no_response,bool,"If the respondent fails to respond, can the panel still decide (default proceedings)?",True,True,1.0,0.05,0.05,,,
+OS,implementation_waiting_period_days,int_or_null,"How many calendar days after the decision must the registrar wait before implementing it (to allow court challenge)? Return the number, or null if not specified.",None,None,0.5,0.05,0.025,,,neither document gave a number
+CC,bad_faith_factors_enumerated,bool,Does the policy list specific factors or circumstances that constitute bad faith?,True,True,1.0,0.25,0.25,,,
+CC,legitimate_interest_defenses_listed,bool,Does the policy list specific defenses the respondent can use to show legitimate interest?,True,True,1.0,0.25,0.25,,,
+CC,bona_fide_offering_defense,bool,Is a bona fide offering of goods/services before notice of the dispute an explicit legitimate interest defense?,True,True,1.0,0.15,0.15,,,
+CC,commonly_known_by_name_defense,bool,Is being commonly known by the domain name an explicit legitimate interest defense?,True,True,1.0,0.15,0.15,,,
+CC,noncommercial_fair_use_defense,bool,Is non-commercial or fair use an explicit legitimate interest defense?,True,True,1.0,0.1,0.1,,,
+CC,reverse_domain_hijacking_provision,bool,Does the policy mention or define reverse domain name hijacking (abuse of proceedings)?,True,True,1.0,0.05,0.05,,,
+CC,abuse_of_process_provision,bool,Is there any provision allowing sanctions or findings against a party for filing a complaint in bad faith or abusing the process?,True,True,1.0,0.05,0.05,,,
